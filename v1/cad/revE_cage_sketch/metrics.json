@@ -1,0 +1,1117 @@
+{
+  "date": "2026-11-22",
+  "params": {
+    "revD": {
+      "outline": {
+        "a": 190.0,
+        "b": 135.0,
+        "n": 5.0
+      },
+      "rim": 15.0,
+      "bite_fillet": 10.0,
+      "web": 12.0,
+      "web_load": 15.0,
+      "win_r": 8.0,
+      "side_joint_x": [
+        50.0,
+        95.0
+      ],
+      "top": {
+        "slot_w": 20.0,
+        "slot_rows": [
+          0.0,
+          32.0,
+          64.0,
+          96.0
+        ],
+        "center_rib_half": 20.0,
+        "min_piece": 30.0
+      },
+      "corner": {
+        "mount_y": 132.7,
+        "travel": 20.0,
+        "pilot_offset": 15.0
+      },
+      "bottom": {
+        "pitches": [
+          56.0,
+          60.0,
+          64.0,
+          68.0,
+          72.0,
+          76.0,
+          80.0
+        ],
+        "min_cells": 7,
+        "end_slot_w": 22.0,
+        "end_slot_x": [
+          128.0,
+          162.0
+        ],
+        "min_piece": 30.0
+      },
+      "side": {
+        "half_len": 120.0,
+        "rail": 34.0,
+        "end_post": 15.0,
+        "post_half": 24.0,
+        "mid_rail": 20.0,
+        "corner_r": 15.0,
+        "win_r": 12.0
+      }
+    },
+    "revE": {
+      "outline": {
+        "w": 380.0,
+        "h": 270.0,
+        "corner_r": 60.0,
+        "scallop_r": 60.0,
+        "scallop_cz": 179.0,
+        "blend_r": 10.0
+      },
+      "win_r": 15.0,
+      "bars_x": 90.0,
+      "bar_w": 30.0,
+      "top": {
+        "x": [
+          20.0,
+          75.0,
+          105.0,
+          155.0
+        ],
+        "z_inner": 95.0,
+        "z_outer": 64.0
+      },
+      "bottom": {
+        "x": [
+          15.0,
+          75.0,
+          105.0,
+          155.0
+        ],
+        "z_inner": 69.0,
+        "z_outer": 90.0
+      },
+      "foam_bolt": [
+        120.0,
+        80.0
+      ]
+    }
+  },
+  "outline": {
+    "corner_face_overhang_min_mm": 12.11,
+    "corner_face_overhang_max_mm": 17.57,
+    "side_panel_covered": true,
+    "side_panel_uncovered_at_scallop_abs_x_below_mm": 50.8,
+    "outline_min_radius_mm": 10.0,
+    "corner_radius_mm": 60.0,
+    "footprint": [
+      380.0,
+      270.0
+    ],
+    "area_mm2": 97710.0
+  },
+  "corridors": {
+    "plate_in_vertical_corridor_S_mm2": 0.0,
+    "plate_in_vertical_corridor_P_mm2": 0.0,
+    "vertical_duct_to_side_panel_face_mm": 0.7,
+    "corner_corridor_to_side_panel_min_radial_mm": 59.5,
+    "corner_corridor_radius_mm": 60.0,
+    "corner_duct_y_range": [
+      84.4,
+      181.0
+    ],
+    "plates_y_ranges": [
+      [
+        0,
+        12.7
+      ],
+      [
+        252.7,
+        265.4
+      ]
+    ]
+  },
+  "vent_top_loop_mm2_outside_foam": {
+    "W1": 1805,
+    "W2": 1805,
+    "W3": 811,
+    "W4": 811
+  },
+  "parts": {
+    "P2_TopLoop": {
+      "area_mm2": 64155.0,
+      "mass_kg": 0.778,
+      "outline_area_mm2": 97710.0,
+      "open_pct": 34.3,
+      "cutouts": 4,
+      "holes": 28,
+      "thin_regions_under_web": [],
+      "hole_edge_fail": [],
+      "hole_edge_min": 11.35,
+      "dxf": {
+        "entities": 33,
+        "dxf_area_mm2": 64161.0,
+        "model_area_mm2": 64155.4,
+        "area_diff_pct": 0.009,
+        "outline_max_deviation_mm": 0.018
+      },
+      "notes": {
+        "chain_x": [
+          35.0,
+          50.0,
+          30.0,
+          55.0,
+          40.0,
+          55.0,
+          30.0,
+          50.0,
+          35.0
+        ],
+        "chain_z_inner": [
+          40.0,
+          190.0,
+          40.0
+        ],
+        "chain_z_outer": [
+          71.0,
+          128.0,
+          71.0
+        ],
+        "outline": {
+          "blend_centre": [
+            44.54,
+            125.0
+          ],
+          "scallop_tangent": [
+            38.18,
+            132.71
+          ],
+          "scallop_depth": 16.0,
+          "scallop_chord_at_edge": 81.6
+        },
+        "foam_bolt": [
+          120.0,
+          80.0
+        ]
+      },
+      "cut_list": [
+        {
+          "name": "H1",
+          "kind": "hole",
+          "x": 50.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H2",
+          "kind": "hole",
+          "x": 50.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H3",
+          "kind": "hole",
+          "x": -50.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H4",
+          "kind": "hole",
+          "x": -50.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H5",
+          "kind": "hole",
+          "x": 95.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H6",
+          "kind": "hole",
+          "x": 95.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H7",
+          "kind": "hole",
+          "x": -95.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H8",
+          "kind": "hole",
+          "x": -95.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H9",
+          "kind": "hole",
+          "x": 166.12,
+          "z": 89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H10",
+          "kind": "hole",
+          "x": 166.12,
+          "z": -89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H11",
+          "kind": "hole",
+          "x": -166.12,
+          "z": 89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H12",
+          "kind": "hole",
+          "x": -166.12,
+          "z": -89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H13",
+          "kind": "hole",
+          "x": 144.9,
+          "z": 111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H14",
+          "kind": "hole",
+          "x": 144.9,
+          "z": -111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H15",
+          "kind": "hole",
+          "x": -144.9,
+          "z": 111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H16",
+          "kind": "hole",
+          "x": -144.9,
+          "z": -111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H17",
+          "kind": "hole",
+          "x": 90.0,
+          "z": 90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H18",
+          "kind": "hole",
+          "x": 90.0,
+          "z": -90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H19",
+          "kind": "hole",
+          "x": -90.0,
+          "z": 90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H20",
+          "kind": "hole",
+          "x": -90.0,
+          "z": -90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H21",
+          "kind": "hole",
+          "x": 120.0,
+          "z": 80.0,
+          "d": 6.6,
+          "use": "foam_bolt"
+        },
+        {
+          "name": "H22",
+          "kind": "hole",
+          "x": 120.0,
+          "z": -80.0,
+          "d": 6.6,
+          "use": "foam_bolt"
+        },
+        {
+          "name": "H23",
+          "kind": "hole",
+          "x": -120.0,
+          "z": 80.0,
+          "d": 6.6,
+          "use": "foam_bolt"
+        },
+        {
+          "name": "H24",
+          "kind": "hole",
+          "x": -120.0,
+          "z": -80.0,
+          "d": 6.6,
+          "use": "foam_bolt"
+        },
+        {
+          "name": "H25",
+          "kind": "hole",
+          "x": 0.0,
+          "z": 65.0,
+          "d": 6.6,
+          "use": "handle_bolt"
+        },
+        {
+          "name": "H26",
+          "kind": "hole",
+          "x": 0.0,
+          "z": -65.0,
+          "d": 6.6,
+          "use": "handle_bolt"
+        },
+        {
+          "name": "H27",
+          "kind": "hole",
+          "x": -172.0,
+          "z": 40.0,
+          "d": 6.6,
+          "use": "tether_bolt"
+        },
+        {
+          "name": "H28",
+          "kind": "hole",
+          "x": -172.0,
+          "z": -40.0,
+          "d": 6.6,
+          "use": "tether_bolt"
+        },
+        {
+          "name": "W1",
+          "kind": "window",
+          "x0": 20.0,
+          "x1": 75.0,
+          "z0": -95.0,
+          "z1": 95.0,
+          "w": 55.0,
+          "h": 190.0,
+          "where": "fore inner",
+          "fillet_min": 15.0
+        },
+        {
+          "name": "W2",
+          "kind": "window",
+          "x0": -75.0,
+          "x1": -20.0,
+          "z0": -95.0,
+          "z1": 95.0,
+          "w": 55.0,
+          "h": 190.0,
+          "where": "aft inner",
+          "fillet_min": 15.0
+        },
+        {
+          "name": "W3",
+          "kind": "window",
+          "x0": 105.0,
+          "x1": 155.0,
+          "z0": -64.0,
+          "z1": 64.0,
+          "w": 50.0,
+          "h": 128.0,
+          "where": "fore outer",
+          "fillet_min": 15.0
+        },
+        {
+          "name": "W4",
+          "kind": "window",
+          "x0": -155.0,
+          "x1": -105.0,
+          "z0": -64.0,
+          "z1": 64.0,
+          "w": 50.0,
+          "h": 128.0,
+          "where": "aft outer",
+          "fillet_min": 15.0
+        }
+      ],
+      "windows": {
+        "min_web_window_to_hole_mm": 12.7,
+        "min_rim_mm": 30.03
+      }
+    },
+    "P1_BottomLadder": {
+      "area_mm2": 62041.0,
+      "mass_kg": 0.752,
+      "outline_area_mm2": 97710.0,
+      "open_pct": 36.5,
+      "cutouts": 6,
+      "holes": 24,
+      "thin_regions_under_web": [],
+      "hole_edge_fail": [],
+      "hole_edge_min": 11.35,
+      "dxf": {
+        "entities": 31,
+        "dxf_area_mm2": 62045.7,
+        "model_area_mm2": 62040.9,
+        "area_diff_pct": 0.008,
+        "outline_max_deviation_mm": 0.018
+      },
+      "notes": {
+        "chain_x": [
+          35.0,
+          50.0,
+          30.0,
+          60.0,
+          30.0,
+          60.0,
+          30.0,
+          50.0,
+          35.0
+        ],
+        "chain_z_inner": [
+          66.0,
+          138.0,
+          66.0
+        ],
+        "chain_z_outer": [
+          45.0,
+          180.0,
+          45.0
+        ],
+        "outline": {
+          "blend_centre": [
+            44.54,
+            125.0
+          ],
+          "scallop_tangent": [
+            38.18,
+            132.71
+          ],
+          "scallop_depth": 16.0,
+          "scallop_chord_at_edge": 81.6
+        },
+        "strips": [
+          82.0,
+          70.0
+        ]
+      },
+      "cut_list": [
+        {
+          "name": "H1",
+          "kind": "hole",
+          "x": 50.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H2",
+          "kind": "hole",
+          "x": 50.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H3",
+          "kind": "hole",
+          "x": -50.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H4",
+          "kind": "hole",
+          "x": -50.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H5",
+          "kind": "hole",
+          "x": 95.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H6",
+          "kind": "hole",
+          "x": 95.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H7",
+          "kind": "hole",
+          "x": -95.0,
+          "z": 123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H8",
+          "kind": "hole",
+          "x": -95.0,
+          "z": -123.65,
+          "d": 4.8,
+          "use": "joint_side"
+        },
+        {
+          "name": "H9",
+          "kind": "hole",
+          "x": 166.12,
+          "z": 89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H10",
+          "kind": "hole",
+          "x": 166.12,
+          "z": -89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H11",
+          "kind": "hole",
+          "x": -166.12,
+          "z": 89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H12",
+          "kind": "hole",
+          "x": -166.12,
+          "z": -89.9,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H13",
+          "kind": "hole",
+          "x": 144.9,
+          "z": 111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H14",
+          "kind": "hole",
+          "x": 144.9,
+          "z": -111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H15",
+          "kind": "hole",
+          "x": -144.9,
+          "z": 111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H16",
+          "kind": "hole",
+          "x": -144.9,
+          "z": -111.12,
+          "d": 4.8,
+          "use": "joint_corner"
+        },
+        {
+          "name": "H17",
+          "kind": "hole",
+          "x": 90.0,
+          "z": 90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H18",
+          "kind": "hole",
+          "x": 90.0,
+          "z": -90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H19",
+          "kind": "hole",
+          "x": -90.0,
+          "z": 90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H20",
+          "kind": "hole",
+          "x": -90.0,
+          "z": -90.0,
+          "d": 4.8,
+          "use": "joint_cradle"
+        },
+        {
+          "name": "H21",
+          "kind": "hole",
+          "x": 70.0,
+          "z": 105.0,
+          "d": 5.5,
+          "use": "skid"
+        },
+        {
+          "name": "H22",
+          "kind": "hole",
+          "x": 70.0,
+          "z": -105.0,
+          "d": 5.5,
+          "use": "skid"
+        },
+        {
+          "name": "H23",
+          "kind": "hole",
+          "x": -70.0,
+          "z": 105.0,
+          "d": 5.5,
+          "use": "skid"
+        },
+        {
+          "name": "H24",
+          "kind": "hole",
+          "x": -70.0,
+          "z": -105.0,
+          "d": 5.5,
+          "use": "skid"
+        },
+        {
+          "name": "BS1",
+          "kind": "ballast_slot",
+          "x0": -55.0,
+          "x1": 55.0,
+          "z": 85.0,
+          "w": 6.6,
+          "fillet_min": 3.3
+        },
+        {
+          "name": "BS2",
+          "kind": "ballast_slot",
+          "x0": -55.0,
+          "x1": 55.0,
+          "z": -85.0,
+          "w": 6.6,
+          "fillet_min": 3.3
+        },
+        {
+          "name": "W1",
+          "kind": "window",
+          "x0": 15.0,
+          "x1": 75.0,
+          "z0": -69.0,
+          "z1": 69.0,
+          "w": 60.0,
+          "h": 138.0,
+          "where": "fore inner",
+          "fillet_min": 15.0
+        },
+        {
+          "name": "W2",
+          "kind": "window",
+          "x0": -75.0,
+          "x1": -15.0,
+          "z0": -69.0,
+          "z1": 69.0,
+          "w": 60.0,
+          "h": 138.0,
+          "where": "aft inner",
+          "fillet_min": 15.0
+        },
+        {
+          "name": "W3",
+          "kind": "window",
+          "x0": 105.0,
+          "x1": 155.0,
+          "z0": -90.0,
+          "z1": 90.0,
+          "w": 50.0,
+          "h": 180.0,
+          "where": "fore outer",
+          "fillet_min": 15.0
+        },
+        {
+          "name": "W4",
+          "kind": "window",
+          "x0": -155.0,
+          "x1": -105.0,
+          "z0": -90.0,
+          "z1": 90.0,
+          "w": 50.0,
+          "h": 180.0,
+          "where": "aft outer",
+          "fillet_min": 15.0
+        }
+      ],
+      "windows": {
+        "min_web_window_to_hole_mm": 12.67,
+        "min_rim_mm": 35.0
+      }
+    },
+    "P3_SidePanel": {
+      "area_mm2": 33210.0,
+      "mass_kg": 0.403,
+      "outline_area_mm2": 57405.0,
+      "open_pct": 42.1,
+      "cutouts": 4,
+      "holes": 5,
+      "thin_regions_under_web": [],
+      "hole_edge_fail": [],
+      "hole_edge_min": 14.93,
+      "dxf": {
+        "entities": 10,
+        "dxf_area_mm2": 33209.4,
+        "model_area_mm2": 33209.9,
+        "area_diff_pct": -0.002,
+        "outline_max_deviation_mm": 0.035
+      },
+      "notes": {
+        "pilots": [
+          [
+            50.0,
+            "bottom/top"
+          ],
+          [
+            -50.0,
+            "bottom/top"
+          ],
+          [
+            95.0,
+            "bottom/top"
+          ],
+          [
+            -95.0,
+            "bottom/top"
+          ]
+        ],
+        "window": {
+          "w": 81.0,
+          "h": 76.0,
+          "r": 12.0
+        }
+      },
+      "cut_list": [
+        {
+          "name": "M0",
+          "kind": "hole",
+          "x": 0.0,
+          "z": 137.3,
+          "d": 6.6,
+          "use": "T200 centre"
+        },
+        {
+          "name": "M1",
+          "kind": "hole",
+          "x": 9.5,
+          "z": 137.3,
+          "d": 3.4,
+          "use": "T200 M3"
+        },
+        {
+          "name": "M2",
+          "kind": "hole",
+          "x": -9.5,
+          "z": 137.3,
+          "d": 3.4,
+          "use": "T200 M3"
+        },
+        {
+          "name": "M3",
+          "kind": "hole",
+          "x": 0,
+          "z": 146.8,
+          "d": 3.4,
+          "use": "T200 M3"
+        },
+        {
+          "name": "M4",
+          "kind": "hole",
+          "x": 0,
+          "z": 127.8,
+          "d": 3.4,
+          "use": "T200 M3"
+        },
+        {
+          "name": "W1",
+          "kind": "window",
+          "x0": -105.0,
+          "x1": -24.0,
+          "y0": 130.0,
+          "y1": 206.0,
+          "fillet_min": 12.0
+        },
+        {
+          "name": "W2",
+          "kind": "window",
+          "x0": 24.0,
+          "x1": 105.0,
+          "y0": 130.0,
+          "y1": 206.0,
+          "fillet_min": 12.0
+        },
+        {
+          "name": "W3",
+          "kind": "window",
+          "x0": -105.0,
+          "x1": -24.0,
+          "y0": 34.0,
+          "y1": 110.0,
+          "fillet_min": 12.0
+        },
+        {
+          "name": "W4",
+          "kind": "window",
+          "x0": 24.0,
+          "x1": 105.0,
+          "y0": 34.0,
+          "y1": 110.0,
+          "fillet_min": 12.0
+        }
+      ]
+    },
+    "P4_CornerPanel": {
+      "area_mm2": 11704.0,
+      "mass_kg": 0.142,
+      "outline_area_mm2": 12000.0,
+      "open_pct": 2.5,
+      "cutouts": 3,
+      "holes": 0,
+      "thin_regions_under_web": [],
+      "hole_edge_fail": [],
+      "hole_edge_min": 999,
+      "dxf": {
+        "entities": 4,
+        "dxf_area_mm2": 11704.6,
+        "model_area_mm2": 11704.2,
+        "area_diff_pct": 0.003,
+        "outline_max_deviation_mm": 0.0
+      },
+      "notes": {
+        "pilots": [
+          [
+            15.0,
+            "bottom/top"
+          ],
+          [
+            -15.0,
+            "bottom/top"
+          ]
+        ],
+        "pad": [
+          44.0,
+          64.0,
+          130.0
+        ],
+        "travel": [
+          132.7,
+          152.7
+        ]
+      },
+      "cut_list": [
+        {
+          "name": "SF",
+          "kind": "mount_slot",
+          "x": 9.5,
+          "z0": 118.3,
+          "z1": 141.7,
+          "w": 3.4,
+          "axis": "z",
+          "use": "fore/aft M3, travel 20",
+          "fillet_min": 1.7
+        },
+        {
+          "name": "SA",
+          "kind": "mount_slot",
+          "x": -9.5,
+          "z0": 118.3,
+          "z1": 141.7,
+          "w": 3.4,
+          "axis": "z",
+          "use": "fore/aft M3, travel 20",
+          "fillet_min": 1.7
+        },
+        {
+          "name": "C",
+          "kind": "mount_slot",
+          "x": 0.0,
+          "z0": 108.8,
+          "z1": 151.2,
+          "w": 3.4,
+          "axis": "z",
+          "use": "upper/lower M3, travel 20",
+          "fillet_min": 1.7
+        }
+      ]
+    },
+    "P5_Cradle": {
+      "area_mm2": 16161.0,
+      "mass_kg": 0.196,
+      "outline_area_mm2": 50400.0,
+      "open_pct": 67.9,
+      "cutouts": 2,
+      "holes": 2,
+      "thin_regions_under_web": [
+        [
+          317.8,
+          0.0,
+          235.9
+        ],
+        [
+          253.7,
+          0.0,
+          4.4
+        ]
+      ],
+      "hole_edge_fail": [],
+      "hole_edge_min": 999,
+      "dxf": {
+        "entities": 5,
+        "dxf_area_mm2": 16160.4,
+        "model_area_mm2": 16161.4,
+        "area_diff_pct": -0.006,
+        "outline_max_deviation_mm": 0.0
+      },
+      "notes": {
+        "pilots": [
+          [
+            90.0,
+            "bottom/top"
+          ],
+          [
+            -90.0,
+            "bottom/top"
+          ]
+        ]
+      },
+      "cut_list": [
+        {
+          "name": "T_4in",
+          "kind": "hole",
+          "x": 0.0,
+          "z": 174.3,
+          "d": 117.0,
+          "use": "4in tube"
+        },
+        {
+          "name": "T_3in",
+          "kind": "hole",
+          "x": 0.0,
+          "z": 54.3,
+          "d": 92.0,
+          "use": "3in tube"
+        },
+        {
+          "name": "NS",
+          "kind": "notch"
+        },
+        {
+          "name": "NP",
+          "kind": "notch"
+        }
+      ]
+    }
+  },
+  "mass_table": [
+    {
+      "part": "P1_BottomLadder",
+      "qty": 1,
+      "revE_each_kg": 0.752,
+      "revD_each_kg": 0.839,
+      "revC_each_kg": 0.696,
+      "delta_vs_D_total_kg": -0.087
+    },
+    {
+      "part": "P2_TopLoop",
+      "qty": 1,
+      "revE_each_kg": 0.778,
+      "revD_each_kg": 0.785,
+      "revC_each_kg": 0.637,
+      "delta_vs_D_total_kg": -0.007
+    },
+    {
+      "part": "P3_SidePanel",
+      "qty": 2,
+      "revE_each_kg": 0.403,
+      "revD_each_kg": 0.403,
+      "revC_each_kg": 0.365,
+      "delta_vs_D_total_kg": -0.0
+    },
+    {
+      "part": "P4_CornerPanel",
+      "qty": 4,
+      "revE_each_kg": 0.142,
+      "revD_each_kg": 0.14,
+      "revC_each_kg": 0.144,
+      "delta_vs_D_total_kg": 0.008
+    },
+    {
+      "part": "P5_Cradle",
+      "qty": 2,
+      "revE_each_kg": 0.196,
+      "revD_each_kg": 0.196,
+      "revC_each_kg": 0.195,
+      "delta_vs_D_total_kg": 0.0
+    },
+    {
+      "part": "P9_Skid",
+      "qty": 2,
+      "revE_each_kg": 0.049,
+      "revD_each_kg": 0.049,
+      "revC_each_kg": 0.049,
+      "delta_vs_D_total_kg": 0.0
+    }
+  ],
+  "frame_hdpe_kg": {
+    "revE": 3.39,
+    "revD": 3.48,
+    "revC": 3.13,
+    "revB": 4.75
+  }
+}

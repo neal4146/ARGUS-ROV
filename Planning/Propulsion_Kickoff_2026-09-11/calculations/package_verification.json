@@ -1,0 +1,47 @@
+{
+  "internal_links_checked": 27,
+  "PDFs": {
+    "ARGUS_Propulsion_Review.pdf": {
+      "pages": 14,
+      "characters": 65986,
+      "links": 115
+    },
+    "Decision_Memo.pdf": {
+      "pages": 1,
+      "characters": 3536,
+      "links": 5
+    },
+    "Electrical_Budget_v1.pdf": {
+      "pages": 2,
+      "characters": 4824,
+      "links": 22
+    },
+    "Hull_Interface_v1.pdf": {
+      "pages": 1,
+      "characters": 2918,
+      "links": 5
+    }
+  },
+  "Word_files": {
+    "ARGUS_Propulsion_Review.docx": {
+      "zip_integrity": "pass",
+      "document_xml_bytes": 171446
+    },
+    "Decision_Memo.docx": {
+      "zip_integrity": "pass",
+      "document_xml_bytes": 12083
+    },
+    "Electrical_Budget_v1.docx": {
+      "zip_integrity": "pass",
+      "document_xml_bytes": 16921
+    },
+    "Hull_Interface_v1.docx": {
+      "zip_integrity": "pass",
+      "document_xml_bytes": 8848
+    }
+  },
+  "macro_procedures": 24,
+  "macro_longest_line": 257,
+  "errors": [],
+  "macro_runtime": "NOT RUN: no available SolidWorks session/compiler"
+}

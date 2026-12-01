@@ -1,0 +1,184 @@
+{
+  "solids": 413,
+  "expected_solids": 413,
+  "invalid_solids": [],
+  "bbox_difference_mm": 1.1652900866465643e-12,
+  "volume_difference_mm3": 0.9238912034779787,
+  "volume_diagnostics": [],
+  "adaptive_volume_integration": {
+    "M1_FP_T200_Propeller": 1e-08,
+    "M2_FS_T200_Propeller": 1e-08,
+    "M3_RP_T200_Propeller": 1e-08,
+    "M4_RS_T200_Propeller": 1e-08,
+    "M5_VP_T200_Propeller": 1e-08,
+    "M6_VS_T200_Propeller": 1e-08
+  },
+  "material_definitions": [
+    {
+      "name": "HDPE sheet, black",
+      "density_g_cm3": 0.955
+    },
+    {
+      "name": "R-3312 rigid buoyancy foam",
+      "density_g_cm3": 0.192
+    },
+    {
+      "name": "Lead ballast",
+      "density_g_cm3": 11.34
+    },
+    {
+      "name": "316 stainless steel",
+      "density_g_cm3": 8.0
+    },
+    {
+      "name": "Supplier component, mixed materials",
+      "density_g_cm3": 0.0
+    },
+    {
+      "name": "Polycarbonate, 10% glass filled",
+      "density_g_cm3": 0.0
+    },
+    {
+      "name": "Polycarbonate propeller",
+      "density_g_cm3": 0.0
+    },
+    {
+      "name": "Cast acrylic (PMMA)",
+      "density_g_cm3": 1.18
+    },
+    {
+      "name": "6061-T6 aluminum, anodized",
+      "density_g_cm3": 2.7
+    },
+    {
+      "name": "Neoprene liner, compressed fit",
+      "density_g_cm3": 1.23
+    },
+    {
+      "name": "Nylon 6/6 foam fasteners",
+      "density_g_cm3": 1.14
+    },
+    {
+      "name": "ABS electronics tray",
+      "density_g_cm3": 1.04
+    },
+    {
+      "name": "FR-4 PCB with electronic components",
+      "density_g_cm3": 0.0
+    },
+    {
+      "name": "4S6P Li-ion battery pack, mixed materials",
+      "density_g_cm3": 0.0
+    },
+    {
+      "name": "7075-T6 aluminum, hard anodized",
+      "density_g_cm3": 2.81
+    },
+    {
+      "name": "Buna-N elastomer, 70A",
+      "density_g_cm3": 0.0
+    },
+    {
+      "name": "Vent assembly, supplier controlled materials",
+      "density_g_cm3": 0.0
+    }
+  ],
+  "missing_materials": [],
+  "density_errors": [],
+  "drawings": [
+    {
+      "file": "P1_BottomPlate.dxf",
+      "units": 4,
+      "area_difference_mm2": 2.9103830456733704e-11,
+      "passed": true
+    },
+    {
+      "file": "P2_TopPlate.dxf",
+      "units": 4,
+      "area_difference_mm2": 2.9103830456733704e-11,
+      "passed": true
+    },
+    {
+      "file": "P3_SidePanel.dxf",
+      "units": 4,
+      "area_difference_mm2": 4.3655745685100555e-11,
+      "passed": true
+    },
+    {
+      "file": "P4_CornerPanel.dxf",
+      "units": 4,
+      "area_difference_mm2": 5.4569682106375694e-12,
+      "passed": true
+    },
+    {
+      "file": "P5_Bulkhead.dxf",
+      "units": 4,
+      "area_difference_mm2": 0.0,
+      "passed": true
+    },
+    {
+      "file": "P9_Skid_ThroughProfile.dxf",
+      "units": 4,
+      "area_difference_mm2": 4.547473508864641e-13,
+      "passed": true
+    }
+  ],
+  "custom_parts": [
+    {
+      "file": "P1_BottomPlate.step",
+      "bbox_difference_mm": 0.0,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P2_TopPlate.step",
+      "bbox_difference_mm": 5.684341886080802e-14,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P3_SidePanel_Starboard.step",
+      "bbox_difference_mm": 0.0,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P4_CornerPanel_FS.step",
+      "bbox_difference_mm": 7.16227077646181e-12,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P5_Bulkhead_Fore.step",
+      "bbox_difference_mm": 0.0,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P6_Foam_Fore.step",
+      "bbox_difference_mm": 2.4584778657299466e-12,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P7_Ballast_Starboard.step",
+      "bbox_difference_mm": 0.0,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P8_FormedHandle.step",
+      "bbox_difference_mm": 0.0,
+      "material_present": true,
+      "passed": true
+    },
+    {
+      "file": "P9_Skid_Starboard.step",
+      "bbox_difference_mm": 0.0,
+      "material_present": true,
+      "passed": true
+    }
+  ],
+  "elapsed_seconds": 430.31,
+  "passed": true
+}

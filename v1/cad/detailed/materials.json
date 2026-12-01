@@ -1,0 +1,129 @@
+{
+  "HDPE": {
+    "name": "HDPE sheet, black",
+    "density": 955.0,
+    "color": "#334956",
+    "status": "Rev A specified / Rev B cutouts proposed",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "foam": {
+    "name": "R-3312 rigid buoyancy foam",
+    "density": 192.0,
+    "color": "#eac955",
+    "status": "Rev A specified",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "lead": {
+    "name": "Lead ballast",
+    "density": 11340.0,
+    "color": "#555c66",
+    "status": "Rev A specified",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "acrylic": {
+    "name": "Cast acrylic (PMMA)",
+    "density": 1180.0,
+    "color": "#92dbe8",
+    "alpha": 0.24,
+    "status": "Manufacturer material; nominal density",
+    "source": "https://bluerobotics.com/learn/technical-reference/"
+  },
+  "aluminum": {
+    "name": "6061-T6 aluminum, anodized",
+    "density": 2700.0,
+    "color": "#293f4c",
+    "status": "Manufacturer material; nominal density",
+    "source": "https://bluerobotics.com/learn/technical-reference/"
+  },
+  "SS316": {
+    "name": "316 stainless steel",
+    "density": 8000.0,
+    "color": "#bdc9d0",
+    "status": "Specified external hardware; nominal density",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "PCGF": {
+    "name": "Polycarbonate, 10% glass filled",
+    "density": null,
+    "color": "#242d34",
+    "status": "T200 nozzle/nose material from revision history",
+    "source": "https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t200-thruster-r2-rp/"
+  },
+  "PC": {
+    "name": "Polycarbonate propeller",
+    "density": null,
+    "color": "#338ecc",
+    "status": "Current propeller material per May 2026 change notice",
+    "source": "https://bluerobotics.com/wp-content/uploads/2026/05/BLUE-ROBOTICS-PCN-THR-2026-001.pdf"
+  },
+  "motor": {
+    "name": "Supplier component, mixed materials",
+    "density": null,
+    "color": "#485862",
+    "status": "Supplier assembly; no single bulk material assigned",
+    "source": "https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t200-thruster-r2-rp/"
+  },
+  "neoprene": {
+    "name": "Neoprene liner, compressed fit",
+    "density": 1230.0,
+    "color": "#30383a",
+    "status": "Proposed nominal density; compressed thickness modeled",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "ABS": {
+    "name": "ABS electronics tray",
+    "density": 1040.0,
+    "color": "#536573",
+    "status": "Proposed custom tray; nominal density",
+    "source": "https://bluerobotics.com/learn/technical-reference/"
+  },
+  "FR4": {
+    "name": "FR-4 PCB with electronic components",
+    "density": null,
+    "color": "#319783",
+    "status": "Layout representation; mixed assembly, dimensions provisional",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "battery": {
+    "name": "4S6P Li-ion battery pack, mixed materials",
+    "density": null,
+    "color": "#27629b",
+    "status": "Specified pack envelope; 1.15 kg included in enclosure budget",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "polyurethane": {
+    "name": "Polyurethane cable jacket",
+    "density": null,
+    "color": "#222c33",
+    "status": "Routing representation; cable included in supplier mass",
+    "source": "https://bluerobotics.com/store/thrusters/t100-t200-thrusters/t200-thruster-r2-rp/"
+  },
+  "nylon": {
+    "name": "Nylon 6/6 foam fasteners",
+    "density": 1140.0,
+    "color": "#e4e8df",
+    "status": "Rev A specified foam bolts; nominal density",
+    "source": "../../ARGUS_V1_Design_Guide.md"
+  },
+  "Al7075": {
+    "name": "7075-T6 aluminum, hard anodized",
+    "density": 2810.0,
+    "color": "#2d3b44",
+    "status": "WetLink body/plug material; nominal density",
+    "source": "https://bluerobotics.com/wp-content/uploads/2025/11/WLP-DATASHEET-v1.4-AUG2025.pdf"
+  },
+  "BunaN": {
+    "name": "Buna-N elastomer, 70A",
+    "density": null,
+    "color": "#192329",
+    "status": "Vendor seal material; uncompressed seal geometry",
+    "source": "https://bluerobotics.com/learn/technical-reference/"
+  },
+  "vent_mixed": {
+    "name": "Vent assembly, supplier controlled materials",
+    "density": null,
+    "color": "#455865",
+    "status": "Supplier assembly; individual metal grades not inferred",
+    "source": "https://bluerobotics.com/learn/technical-reference/"
+  }
+}

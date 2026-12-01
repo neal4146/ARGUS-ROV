@@ -1,0 +1,30 @@
+{
+  "frame_hdpe_kg_3d": 3.395,
+  "clashes_over_1mm3": [],
+  "clash_selftest_mm3": 477717,
+  "solids_valid": true,
+  "nut_envelope_clashes": [],
+  "rejected_foam_bolt_90_60_nut_vs_cradle_mm3": 1685.2,
+  "parts": {
+    "P1": 0.752,
+    "P2": 0.778,
+    "P3s": 0.403,
+    "P5f": 0.196,
+    "P3p": 0.403,
+    "P5a": 0.196,
+    "P4FS": 0.142,
+    "P4FP": 0.142,
+    "P4RS": 0.142,
+    "P4RP": 0.142,
+    "P9s": 0.049,
+    "P9p": 0.049
+  },
+  "bbox": [
+    -190.0,
+    190.0,
+    -12.7,
+    265.4,
+    -135.0,
+    135.0
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "keepout_vs_component_clashes_mm3": [],
+  "corner_travel_mm": 20.0,
+  "camera_min_angle_deg_at_top_of_travel": 37.0,
+  "step_MB": 99.6
+}

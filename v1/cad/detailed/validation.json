@@ -1,0 +1,167 @@
+{
+  "component_count": 413,
+  "solid_count": 413,
+  "sum_solid_volumes_mm3": 10191140.907151842,
+  "envelope_xyz_mm": [
+    488.27957983698036,
+    318.1000001,
+    454.6071004605431
+  ],
+  "bbox": [
+    -238.5748696428546,
+    -12.7,
+    -227.30355023027155,
+    249.70471019412577,
+    305.4000001,
+    227.30355023027155
+  ],
+  "mass_kg": 12.81034325972442,
+  "hdpe_mass_kg": 4.745121527156682,
+  "cg_mm": [
+    0.3096116569353041,
+    129.4740993352059,
+    3.976198365056847e-07
+  ],
+  "interference_pairs_tested": 608,
+  "vendor_internal_pairs_excluded": 362,
+  "collisions": [],
+  "expected_uncompressed_seal_contacts": [
+    {
+      "a": "E4_Rear_EndCap",
+      "b": "E4_Port07_Tether_BulkheadSeal",
+      "uncompressed_seal_intersection_mm3": 24.447166626133694
+    }
+  ],
+  "service_keepouts": [
+    {
+      "enclosure": "4",
+      "conservative_radius_mm": 60.15,
+      "collisions": []
+    },
+    {
+      "enclosure": "3",
+      "conservative_radius_mm": 47.5,
+      "collisions": []
+    }
+  ],
+  "horizontal_side_clearance_mm": {
+    "M1_FP": 24.97608069598723,
+    "M2_FS": 24.976080695996572,
+    "M3_RP": 16.933575255681433,
+    "M4_RS": 16.933575255681433
+  },
+  "purchased_mass_policy": "T200 supplier mass 0.427 kg each. Rev A estimated electronics enclosure 1.99 kg and battery enclosure 2.07 kg (+/-20%); internals, ports and enclosure fasteners included once. CG uses geometric T200 centers and assumed enclosure centers, not measured mass distributions.",
+  "limitations": [
+    "Frame cutouts and handle/skids are proposed; structural verification is pending.",
+    "Thread helices are simplified to root cylinders; nominal thread sizes in BOM.",
+    "Enclosure O-rings, locking cords, retention straps and final cable routing still require integration.",
+    "6.5 mm cable fittings are proposed interface solids because public vendor CAD has open shells. Internal cable seals and final cable-size selection are not resolved.",
+    "CW/CCW propeller allocation and provisional internal electronics require subteam confirmation."
+  ],
+  "passed": true,
+  "material_labels_written": 413,
+  "duct_normalization": {
+    "changed_components": [
+      "M2_FS_T200_DuctAndFoot",
+      "M3_RP_T200_DuctAndFoot",
+      "M4_RS_T200_DuctAndFoot"
+    ],
+    "additional_pairs_tested": 15,
+    "separating_plane_checks": [
+      {
+        "a": "M2_FS_T200_DuctAndFoot",
+        "b": "P4_CornerPanel_FS",
+        "duct_min_normal_mm": -1.0000929389898374e-07,
+        "other_max_normal_mm": 0.0
+      },
+      {
+        "a": "M2_FS_T200_DuctAndFoot",
+        "b": "M2_FS_MountWasher_0",
+        "duct_min_normal_mm": -1.0000929389898374e-07,
+        "other_max_normal_mm": -12.699999999999779
+      },
+      {
+        "a": "M2_FS_T200_DuctAndFoot",
+        "b": "M2_FS_MountWasher_1",
+        "duct_min_normal_mm": -1.0000929389898374e-07,
+        "other_max_normal_mm": -12.700000000001213
+      },
+      {
+        "a": "M2_FS_T200_DuctAndFoot",
+        "b": "M2_FS_MountWasher_3",
+        "duct_min_normal_mm": -1.0000929389898374e-07,
+        "other_max_normal_mm": -12.700000000000472
+      },
+      {
+        "a": "M2_FS_T200_DuctAndFoot",
+        "b": "M2_FS_MountWasher_4",
+        "duct_min_normal_mm": -1.0000929389898374e-07,
+        "other_max_normal_mm": -12.700000000000472
+      },
+      {
+        "a": "M3_RP_T200_DuctAndFoot",
+        "b": "P4_CornerPanel_RP",
+        "duct_min_normal_mm": -1.0013193357517593e-07,
+        "other_max_normal_mm": 0.0
+      },
+      {
+        "a": "M3_RP_T200_DuctAndFoot",
+        "b": "M3_RP_MountWasher_0",
+        "duct_min_normal_mm": -1.0013193357517593e-07,
+        "other_max_normal_mm": -12.700000000022381
+      },
+      {
+        "a": "M3_RP_T200_DuctAndFoot",
+        "b": "M3_RP_MountWasher_1",
+        "duct_min_normal_mm": -1.0013193357517593e-07,
+        "other_max_normal_mm": -12.700000000043612
+      },
+      {
+        "a": "M3_RP_T200_DuctAndFoot",
+        "b": "M3_RP_MountWasher_3",
+        "duct_min_normal_mm": -1.0013193357517593e-07,
+        "other_max_normal_mm": -12.700000000022396
+      },
+      {
+        "a": "M3_RP_T200_DuctAndFoot",
+        "b": "M3_RP_MountWasher_4",
+        "duct_min_normal_mm": -1.0013193357517593e-07,
+        "other_max_normal_mm": -12.700000000022396
+      },
+      {
+        "a": "M4_RS_T200_DuctAndFoot",
+        "b": "P4_CornerPanel_RS",
+        "duct_min_normal_mm": -1.0007290168468898e-07,
+        "other_max_normal_mm": 0.0
+      },
+      {
+        "a": "M4_RS_T200_DuctAndFoot",
+        "b": "M4_RS_MountWasher_0",
+        "duct_min_normal_mm": -1.0007290168468898e-07,
+        "other_max_normal_mm": -12.70000000000827
+      },
+      {
+        "a": "M4_RS_T200_DuctAndFoot",
+        "b": "M4_RS_MountWasher_1",
+        "duct_min_normal_mm": -1.0007290168468898e-07,
+        "other_max_normal_mm": -12.700000000008247
+      },
+      {
+        "a": "M4_RS_T200_DuctAndFoot",
+        "b": "M4_RS_MountWasher_3",
+        "duct_min_normal_mm": -1.0007290168468898e-07,
+        "other_max_normal_mm": -12.700000000021731
+      },
+      {
+        "a": "M4_RS_T200_DuctAndFoot",
+        "b": "M4_RS_MountWasher_4",
+        "duct_min_normal_mm": -1.0007290168468898e-07,
+        "other_max_normal_mm": -12.700000000021731
+      }
+    ],
+    "boolean_fuzzy_tolerance_mm": 1e-05,
+    "collisions": [],
+    "max_component_bbox_change_mm": 0.027566638214594263,
+    "note": "Purchased T200 mass budgets retained; changes to computed local bounds are recorded."
+  }
+}

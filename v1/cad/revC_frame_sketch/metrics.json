@@ -1,0 +1,147 @@
+{
+  "revB": {
+    "hdpe_kg": 4.75,
+    "side panel open %": 18.3,
+    "top plate open %": 10.2,
+    "bottom plate open %": 11.7,
+    "bulkhead/cradle open % (tubes in)": 3.7,
+    "middle bay walls open % (tubes in, foam counted)": 14.3
+  },
+  "revC": {
+    "hdpe_kg": 3.13,
+    "side panel open %": 49.9,
+    "top plate open %": 42.4,
+    "bottom plate open %": 37.1,
+    "bulkhead/cradle open % (tubes in)": 42.2,
+    "middle bay walls open % (tubes in, foam counted)": 43.6,
+    "collars_kg_if_PETG": 0.155
+  },
+  "part_masses_kg": {
+    "P1_BottomPlate": 0.696,
+    "P2_TopPlate": 0.637,
+    "P3_SidePanel_Starboard": 0.365,
+    "P3_SidePanel_Port": 0.365,
+    "P5_Cradle_Fore": 0.195,
+    "P5_Cradle_Aft": 0.195,
+    "P4_CornerPanel_FS": 0.144,
+    "P4_CornerPanel_FP": 0.144,
+    "P4_CornerPanel_RS": 0.144,
+    "P4_CornerPanel_RP": 0.144,
+    "P9_Skid_Starboard": 0.049,
+    "P9_Skid_Port": 0.049
+  },
+  "revB_part_masses_kg": {
+    "P1_BottomPlate": 0.977,
+    "P2_TopPlate": 0.993,
+    "P3_SidePanel_Starboard": 0.594,
+    "P3_SidePanel_Port": 0.594,
+    "P4_CornerPanel_FS": 0.144,
+    "P4_CornerPanel_FP": 0.144,
+    "P4_CornerPanel_RS": 0.144,
+    "P4_CornerPanel_RP": 0.144,
+    "P5_Bulkhead_Fore": 0.458,
+    "P5_Bulkhead_Aft": 0.458,
+    "P9_Skid_Starboard": 0.049,
+    "P9_Skid_Port": 0.049
+  },
+  "clashes_over_1mm3": [],
+  "dxf_roundtrip": {
+    "P1_BottomPlate": {
+      "valid": true,
+      "faces": 1,
+      "area_mm2": 57388.3
+    },
+    "P2_TopPlate": {
+      "valid": true,
+      "faces": 1,
+      "area_mm2": 52513.5
+    },
+    "P3_SidePanel": {
+      "valid": true,
+      "faces": 1,
+      "area_mm2": 30181.2
+    },
+    "P5_Cradle": {
+      "valid": true,
+      "faces": 1,
+      "area_mm2": 16160.5
+    }
+  },
+  "params": {
+    "rail": 32.0,
+    "side_post_half": 20.0,
+    "side_end_x": 105.0,
+    "side_window_r": 10.0,
+    "cradle_half_width": 105.0,
+    "ring": 12.0,
+    "cradle_notch_r": 8.0,
+    "plate_window_r": 10.0,
+    "collar_radial": 6.0,
+    "collar_width": 15.0
+  },
+  "top_windows": [
+    [
+      -76,
+      76,
+      -46,
+      46
+    ],
+    [
+      22,
+      76,
+      58,
+      106
+    ],
+    [
+      22,
+      76,
+      -58,
+      -106
+    ],
+    [
+      -22,
+      -76,
+      58,
+      106
+    ],
+    [
+      -22,
+      -76,
+      -58,
+      -106
+    ],
+    [
+      102,
+      158,
+      -64,
+      64
+    ],
+    [
+      -102,
+      -158,
+      -64,
+      64
+    ]
+  ],
+  "bottom_windows": [
+    [
+      -76,
+      76,
+      -60,
+      60
+    ],
+    [
+      102,
+      158,
+      -62,
+      62
+    ],
+    [
+      -102,
+      -158,
+      -62,
+      62
+    ]
+  ],
+  "pilot_depth_mm": 24.0
+}

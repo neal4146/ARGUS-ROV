@@ -1,0 +1,18 @@
+{
+  "components": 413,
+  "triangles": 3031809,
+  "materials": 18,
+  "passed": true,
+  "errors": [],
+  "checks": [
+    "Offline load",
+    "CAD mesh rendering",
+    "Camera presets",
+    "Interior view",
+    "Visibility",
+    "Search",
+    "Explode/reset",
+    "Section/reset",
+    "PNG export"
+  ]
+}

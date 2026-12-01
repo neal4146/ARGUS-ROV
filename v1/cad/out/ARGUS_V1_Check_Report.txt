@@ -1,0 +1,152 @@
+ARGUS V1 CAD -- Python 3.12.1, CadQuery 2.6.1
+Dimensions from GPT_Prompt_V1_CAD.md / ARGUS_V1_Design_Guide.md Rev A.
+Building 23 parts, including all specified through-holes and edge pilots...
+Exporting named/color assembly, seven unique STEP parts and five router DXFs...
+
+EDGE DRILLING NOTES -- mm; omitted from the router DXFs, present in STEP.
+All edge pilots: diameter 3.2, depth 30.0 from edge; flat-bottom model.
+P3 qty 2: from Y=12.7 toward +Y and Y=252.7 toward -Y,
+  at X=(-100.0, 0.0, 100.0), Z=+/-123.65 (6 pilots per panel).
+P4 qty 4: same top/bottom Y edges; thickness midpoint, width +/-15.0.
+  FS: (X,Z)=(144.903270,111.116474), (166.116474,89.903270) (4 pilots per panel).
+  FP: (X,Z)=(144.903270,-111.116474), (166.116474,-89.903270) (4 pilots per panel).
+  RS: (X,Z)=(-166.116474,89.903270), (-144.903270,111.116474) (4 pilots per panel).
+  RP: (X,Z)=(-166.116474,-89.903270), (-144.903270,-111.116474) (4 pilots per panel).
+P5 qty 2: X=+/-90.0, top/bottom at Z=+/-90.0.
+  Side edges Z=(-117.3, 117.3), inward along Z, at Y=(50.0, 130.0, 210.0).
+  10 pilots per bulkhead. Total edge pilots in assembly: 48.
+DXF frames: P1/P2=(X,Z), P3=(X,Y-bottom), P4=(width,Y-bottom), P5=(Z,Y-bottom).
+DXF units are mm. Unique-part STEP representatives retain assembly world coordinates.
+P3/P7 representative: starboard; P4: FS; P5/P6: fore. Other instances are rigid placements.
+
+SOLID VALIDITY
+PASS P1_BottomPlate: 1 solid, volume 1134793.968 mm^3
+PASS P2_TopPlate: 1 solid, volume 1150627.418 mm^3
+PASS P3_SidePanel_Starboard: 1 solid, volume 758277.756 mm^3
+PASS P3_SidePanel_Port: 1 solid, volume 758277.756 mm^3
+PASS P4_CornerPanel_FS: 1 solid, volume 150539.188 mm^3
+PASS P4_CornerPanel_FP: 1 solid, volume 150539.188 mm^3
+PASS P4_CornerPanel_RS: 1 solid, volume 150539.188 mm^3
+PASS P4_CornerPanel_RP: 1 solid, volume 150539.188 mm^3
+PASS P5_Bulkhead_Fore: 1 solid, volume 479213.507 mm^3
+PASS P6_Foam_Fore: 1 solid, volume 812147.283 mm^3
+PASS P5_Bulkhead_Aft: 1 solid, volume 479213.507 mm^3
+PASS P6_Foam_Aft: 1 solid, volume 812147.283 mm^3
+PASS P7_Ballast_Starboard: 1 solid, volume 26747.337 mm^3
+PASS P7_Ballast_Port: 1 solid, volume 26747.337 mm^3
+PASS P8_Handle: 1 solid, volume 120000.000 mm^3
+PASS Enclosure4_Electronics: 1 solid, volume 3473289.754 mm^3
+PASS Enclosure3_Battery: 1 solid, volume 2053330.718 mm^3
+PASS M1_FP: 1 solid, volume 678355.521 mm^3
+PASS M2_FS: 1 solid, volume 678355.521 mm^3
+PASS M3_RP: 1 solid, volume 678355.521 mm^3
+PASS M4_RS: 1 solid, volume 678355.521 mm^3
+PASS M5_VP: 1 solid, volume 678355.521 mm^3
+PASS M6_VS: 1 solid, volume 678355.521 mm^3
+
+1. PAIRWISE INTERFERENCE (every pair, touching is allowed)
+PASS No interference: 253 pairs; maximum 0.000000000 mm^3 (none)
+
+2. REAR SERVICE KEEP-OUTS
+PASS Enclosure4_Electronics service: 16 parts; maximum 0.000000000 mm^3 (P5_Bulkhead_Fore)
+PASS Enclosure3_Battery service: 16 parts; maximum 0.000000000 mm^3 (P5_Bulkhead_Fore)
+
+3. ASSEMBLY ENVELOPE
+  X [-257.630233, 262.212285], Y [0.000000, 305.400000], Z [-227.300000, 227.300000] mm
+PASS X length: 519.842518 mm; target 519.0 +/- 5.0
+PASS Z width: 454.600000 mm; target 455.0 +/- 3.0
+PASS Y limits: 0.000000 .. 305.400000 mm
+
+4. THRUSTER GEOMETRY (measured from the placed cylinder faces)
+PASS M1_FP geometry: axis (194.64823, 132.70000, -139.64823), nose (0.70711, -0.00000, 0.70711); errors 0.068211 mm / 0.00000455
+PASS M2_FS geometry: axis (194.64823, 132.70000, 139.64823), nose (0.70711, -0.00000, -0.70711); errors 0.068211 mm / 0.00000455
+PASS M3_RP geometry: axis (-194.64823, 132.70000, -139.64823), nose (0.70711, -0.00000, -0.70711); errors 0.068211 mm / 0.00000455
+PASS M4_RS geometry: axis (-194.64823, 132.70000, 139.64823), nose (0.70711, -0.00000, 0.70711); errors 0.068211 mm / 0.00000455
+PASS M5_VP geometry: axis (0.00000, 150.00000, -179.00000), nose (-0.00000, -1.00000, -0.00000); errors 0.000000 mm / 0.00000000
+PASS M6_VS geometry: axis (0.00000, 150.00000, 179.00000), nose (-0.00000, -1.00000, -0.00000); errors 0.000000 mm / 0.00000000
+
+5. MASS AND CENTER OF GRAVITY
+  Stand-ins use assigned masses at solid centroids; material parts use net solid volume.
+  Fasteners, cables, straps, neoprene and internal equipment geometry are not modeled.
+  Part                                Mass kg      CG X mm      CG Y mm      CG Z mm
+  P1_BottomPlate                     1.083728      0.00000      6.35000      0.00000
+  P2_TopPlate                        1.098849      0.12990    259.05000      0.00000
+  P3_SidePanel_Starboard             0.724155      0.00000    132.68447    123.65000
+  P3_SidePanel_Port                  0.724155      0.00000    132.68447   -123.65000
+  P4_CornerPanel_FS                  0.143765    155.50987    132.70000    100.50987
+  P4_CornerPanel_FP                  0.143765    155.50987    132.70000   -100.50987
+  P4_CornerPanel_RS                  0.143765   -155.50987    132.70000    100.50987
+  P4_CornerPanel_RP                  0.143765   -155.50987    132.70000   -100.50987
+  P5_Bulkhead_Fore                   0.457649     90.00000    127.39833      0.00000
+  P6_Foam_Fore                       0.155932     88.92165    280.40000     -0.00000
+  P5_Bulkhead_Aft                    0.457649    -90.00000    127.39833      0.00000
+  P6_Foam_Aft                        0.155932    -88.92165    280.40000     -0.00000
+  P7_Ballast_Starboard               0.303315      0.00000     23.70000     85.00000
+  P7_Ballast_Port                    0.303315      0.00000     23.70000    -85.00000
+  P8_Handle                          0.120000      0.00000    285.40000      0.00000
+  Enclosure4_Electronics             1.990000      0.00000    187.00000     -0.00000
+  Enclosure3_Battery                 2.070000      0.00000     67.00000     -0.00000
+  M1_FP                              0.427000    198.75443    132.70000   -135.40778
+  M2_FS                              0.427000    198.75443    132.70000    135.40778
+  M3_RP                              0.427000   -190.40778    132.70000   -143.75443
+  M4_RS                              0.427000   -190.40778    132.70000    143.75443
+  M5_VP                              0.427000      0.00000    144.09803   -178.90507
+  M6_VS                              0.427000     -0.00000    144.09803    178.90507
+  HDPE 5.121245 kg (approximately (5.1, 5.2) kg expected)
+  TOTAL 12.781740 kg (approximately 12.9 kg expected)
+PASS CG Y: combined CG (0.56884, 130.90769, -0.00000) mm
+
+6. HORIZONTAL THRUSTER DISTANCE TO BOTH SIDE PANELS
+PASS M1_FP side clearance: minimum 7.945639 mm (P3_SidePanel_Port); P3_SidePanel_Starboard 201.530079; P3_SidePanel_Port 7.945639
+PASS M2_FS side clearance: minimum 7.945639 mm (P3_SidePanel_Starboard); P3_SidePanel_Starboard 7.945639; P3_SidePanel_Port 201.530079
+PASS M3_RP side clearance: minimum 7.771068 mm (P3_SidePanel_Port); P3_SidePanel_Starboard 204.353712; P3_SidePanel_Port 7.771068
+PASS M4_RS side clearance: minimum 7.771068 mm (P3_SidePanel_Starboard); P3_SidePanel_Starboard 7.771068; P3_SidePanel_Port 204.353712
+
+DXF ROUND-TRIP CHECKS (closed outline, through-holes only, local XY)
+PASS P1_BottomPlate DXF: 21 closed contours; area error 0.000000000 mm^2; Z [0.000000000, 0.000000000]
+PASS P2_TopPlate DXF: 27 closed contours; area error 0.000000000 mm^2; Z [0.000000000, 0.000000000]
+PASS P3_SidePanel DXF: 12 closed contours; area error 0.000000000 mm^2; Z [0.000000000, 0.000000000]
+PASS P4_CornerPanel DXF: 6 closed contours; area error 0.000000000 mm^2; Z [-0.000000000, 0.000000000]
+PASS P5_Bulkhead DXF: 5 closed contours; area error 0.000000000 mm^2; Z [0.000000000, 0.000000000]
+
+STEP ROUND-TRIP CHECKS (solid validity, placement, names and colors)
+PASS Assembly STEP: 23 named/color parts; world centroids and volumes preserved
+PASS P1_BottomPlate STEP: one valid solid; volume error 0.000000001 mm^3
+PASS P2_TopPlate STEP: one valid solid; volume error 0.000000002 mm^3
+PASS P3_SidePanel STEP: one valid solid; volume error 0.000000000 mm^3
+PASS P4_CornerPanel STEP: one valid solid; volume error 0.000000021 mm^3
+PASS P5_Bulkhead STEP: one valid solid; volume error 0.000000009 mm^3
+PASS P6_Foam STEP: one valid solid; volume error 0.000000000 mm^3
+PASS P7_Ballast STEP: one valid solid; volume error 0.000000000 mm^3
+
+CONCERNS / INTERPRETATION NOTES
+  The printed 0.70711 directions are normalized because the specification calls them unit vectors.
+  Corner plate-hole coordinates are rounded in the prompt; pilot center mismatch is 0.004809 mm.
+  Fixed-mass purchased parts use stand-in solid centroids; this is an approximate assembly CG.
+  Exact modeled mass is 12.781740 kg versus the approximate 12.9 kg estimate; dimensions were preserved.
+  Enclosures are solid envelopes; their geometric volumes are not material or buoyancy estimates.
+  Service checks cover the specified frame/thrusters; unmodeled cables and hardware require a later check.
+  Exact minimum clearance 7.771068 mm is below the approximate 7.8 mm expectation.
+  Windows: after all checks succeed and files close, the CLI flushes streams and exits directly.
+  This avoids the installed CasADi/NLopt shutdown crash, reproduced with imports alone.
+
+SUMMARY
+  Files written in C:\Users\Acer\Desktop\ARGUS_ROV\v1\cad\out:
+    ARGUS_V1_Assembly.step
+    P1_BottomPlate.step
+    P2_TopPlate.step
+    P3_SidePanel.step
+    P4_CornerPanel.step
+    P5_Bulkhead.step
+    P6_Foam.step
+    P7_Ballast.step
+    P1_BottomPlate.dxf
+    P2_TopPlate.dxf
+    P3_SidePanel.dxf
+    P4_CornerPanel.dxf
+    P5_Bulkhead.dxf
+    ARGUS_V1_Drilling_Notes.txt
+    ARGUS_V1_Check_Report.txt
+  Checks: 53/53 passed; PASS
+  Total mass 12.781740 kg; HDPE 5.121245 kg; CG (0.56884, 130.90769, -0.00000) mm.
+  Bounding box: X length 519.842518, Z width 454.600000, Y 0.000000 .. 305.400000 mm.

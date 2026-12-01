@@ -1,0 +1,15 @@
+EDGE DRILLING NOTES -- mm; omitted from the router DXFs, present in STEP.
+All edge pilots: diameter 3.2, depth 30.0 from edge; flat-bottom model.
+P3 qty 2: from Y=12.7 toward +Y and Y=252.7 toward -Y,
+  at X=(-100.0, 0.0, 100.0), Z=+/-123.65 (6 pilots per panel).
+P4 qty 4: same top/bottom Y edges; thickness midpoint, width +/-15.0.
+  FS: (X,Z)=(144.903270,111.116474), (166.116474,89.903270) (4 pilots per panel).
+  FP: (X,Z)=(144.903270,-111.116474), (166.116474,-89.903270) (4 pilots per panel).
+  RS: (X,Z)=(-166.116474,89.903270), (-144.903270,111.116474) (4 pilots per panel).
+  RP: (X,Z)=(-166.116474,-89.903270), (-144.903270,-111.116474) (4 pilots per panel).
+P5 qty 2: X=+/-90.0, top/bottom at Z=+/-90.0.
+  Side edges Z=(-117.3, 117.3), inward along Z, at Y=(50.0, 130.0, 210.0).
+  10 pilots per bulkhead. Total edge pilots in assembly: 48.
+DXF frames: P1/P2=(X,Z), P3=(X,Y-bottom), P4=(width,Y-bottom), P5=(Z,Y-bottom).
+DXF units are mm. Unique-part STEP representatives retain assembly world coordinates.
+P3/P7 representative: starboard; P4: FS; P5/P6: fore. Other instances are rigid placements.

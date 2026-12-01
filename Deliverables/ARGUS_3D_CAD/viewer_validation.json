@@ -1,0 +1,21 @@
+{
+  "parts": 160,
+  "triangles": 1122998,
+  "thrusters": 6,
+  "dimensions": [
+    498.983,
+    430.4,
+    260
+  ],
+  "passed": true,
+  "javascript_errors": [],
+  "checks": [
+    "Offline file load",
+    "3D triangle rendering",
+    "Four orthographic-direction camera presets",
+    "Layer visibility",
+    "Source rotor suppression",
+    "Explode and exact reset",
+    "PNG export"
+  ]
+}

@@ -1,0 +1,414 @@
+﻿name,group,material,density_kg_m3,mass_kg,mass_included_in,source,status
+P1_BottomPlate,frame,"HDPE sheet, black",955.0,0.9766923227681514,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P2_TopPlate,frame,"HDPE sheet, black",955.0,0.9929658772880994,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P3_SidePanel_Starboard,frame,"HDPE sheet, black",955.0,0.5944743307082195,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P3_SidePanel_Port,frame,"HDPE sheet, black",955.0,0.5944743307082195,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P4_CornerPanel_FS,frame,"HDPE sheet, black",955.0,0.14376492410775638,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P4_CornerPanel_FP,frame,"HDPE sheet, black",955.0,0.1437649241077564,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P4_CornerPanel_RS,frame,"HDPE sheet, black",955.0,0.14376492410775638,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P4_CornerPanel_RP,frame,"HDPE sheet, black",955.0,0.14376492410775638,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P5_Bulkhead_Fore,frame,"HDPE sheet, black",955.0,0.45764889915975315,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P5_Bulkhead_Aft,frame,"HDPE sheet, black",955.0,0.45764889915975315,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P6_Foam_Fore,buoyancy,R-3312 rigid buoyancy foam,192.0,0.1556448702685877,,Custom Rev B,Rev A specified
+P6_Foam_Aft,buoyancy,R-3312 rigid buoyancy foam,192.0,0.1556448702685879,,Custom Rev B,Rev A specified
+P7_Ballast_Starboard,ballast,Lead ballast,11340.0,0.3033148042114806,,Custom Rev B,Rev A specified
+P9_Skid_Starboard,frame,"HDPE sheet, black",955.0,0.04807858546672996,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P7_Ballast_Port,ballast,Lead ballast,11340.0,0.3033148042114806,,Custom Rev B,Rev A specified
+P9_Skid_Port,frame,"HDPE sheet, black",955.0,0.04807858546672996,,Custom Rev B,Rev A specified / Rev B cutouts proposed
+P8_FormedHandle,hardware,316 stainless steel,8000.0,0.1565544785388615,,Proposed formed handle; strength rating not established,Specified external hardware; nominal density
+M1_FP_T200_StatorBase,thrusters,"Supplier component, mixed materials",,,M1_FP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M1_FP_T200_BaseInsert_1,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_BaseInsert_2,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_PottedStator,thrusters,"Supplier component, mixed materials",,,M1_FP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M1_FP_T200_Retainer,thrusters,"Supplier component, mixed materials",,,M1_FP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M1_FP_T200_DuctAndFoot,thrusters,"Polycarbonate, 10% glass filled",,,M1_FP,Manufacturer T200.STEP; placed cylindrical boundary wires healed,T200 nozzle/nose material from revision history
+M1_FP_T200_M3Insert_1,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_M3Insert_2,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_M3Insert_3,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_M3Insert_4,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_M6Insert,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_NoseCone,thrusters,"Polycarbonate, 10% glass filled",,,M1_FP,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M1_FP_T200_NoseScrew,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_Propeller,thrusters,Polycarbonate propeller,,,M1_FP,Manufacturer T200.STEP; repaired blade topology,Current propeller material per May 2026 change notice
+M1_FP_T200_PropellerScrew,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_CoreScrew_1,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_CoreScrew_2,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_DuctScrew_1,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_DuctScrew_2,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_DuctScrew_3,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_T200_DuctScrew_4,thrusters,316 stainless steel,8000.0,,M1_FP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M1_FP_MountWasher_0,hardware,316 stainless steel,8000.0,0.0010358710624828553,,Custom Rev B,Specified external hardware; nominal density
+M1_FP_MountScrew_0_M6x20,hardware,316 stainless steel,8000.0,0.0061125681233305754,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M1_FP_MountWasher_1,hardware,316 stainless steel,8000.0,0.00012176813125314078,,Custom Rev B,Specified external hardware; nominal density
+M1_FP_MountScrew_1_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M1_FP_MountWasher_2,hardware,316 stainless steel,8000.0,0.00012176813125314078,,Custom Rev B,Specified external hardware; nominal density
+M1_FP_MountScrew_2_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210666,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M1_FP_MountWasher_3,hardware,316 stainless steel,8000.0,0.00012176813125314072,,Custom Rev B,Specified external hardware; nominal density
+M1_FP_MountScrew_3_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M1_FP_MountWasher_4,hardware,316 stainless steel,8000.0,0.00012176813125314078,,Custom Rev B,Specified external hardware; nominal density
+M1_FP_MountScrew_4_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M2_FS_T200_StatorBase,thrusters,"Supplier component, mixed materials",,,M2_FS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M2_FS_T200_BaseInsert_1,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_BaseInsert_2,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_PottedStator,thrusters,"Supplier component, mixed materials",,,M2_FS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M2_FS_T200_Retainer,thrusters,"Supplier component, mixed materials",,,M2_FS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M2_FS_T200_DuctAndFoot,thrusters,"Polycarbonate, 10% glass filled",,,M2_FS,Manufacturer T200.STEP; mounting rotation baked through standalone STEP pcurve normalization,T200 nozzle/nose material from revision history
+M2_FS_T200_M3Insert_1,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_M3Insert_2,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_M3Insert_3,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_M3Insert_4,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_M6Insert,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_NoseCone,thrusters,"Polycarbonate, 10% glass filled",,,M2_FS,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M2_FS_T200_NoseScrew,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_Propeller,thrusters,Polycarbonate propeller,,,M2_FS,Manufacturer T200.STEP; repaired blade topology,Current propeller material per May 2026 change notice
+M2_FS_T200_PropellerScrew,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_CoreScrew_1,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_CoreScrew_2,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_DuctScrew_1,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_DuctScrew_2,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_DuctScrew_3,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_T200_DuctScrew_4,thrusters,316 stainless steel,8000.0,,M2_FS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M2_FS_MountWasher_0,hardware,316 stainless steel,8000.0,0.0010358710624828553,,Custom Rev B,Specified external hardware; nominal density
+M2_FS_MountScrew_0_M6x20,hardware,316 stainless steel,8000.0,0.0061125681233305754,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M2_FS_MountWasher_1,hardware,316 stainless steel,8000.0,0.0001217681312531408,,Custom Rev B,Specified external hardware; nominal density
+M2_FS_MountScrew_1_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M2_FS_MountWasher_2,hardware,316 stainless steel,8000.0,0.0001217681312531408,,Custom Rev B,Specified external hardware; nominal density
+M2_FS_MountScrew_2_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210666,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M2_FS_MountWasher_3,hardware,316 stainless steel,8000.0,0.0001217681312531408,,Custom Rev B,Specified external hardware; nominal density
+M2_FS_MountScrew_3_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M2_FS_MountWasher_4,hardware,316 stainless steel,8000.0,0.00012176813125314072,,Custom Rev B,Specified external hardware; nominal density
+M2_FS_MountScrew_4_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M3_RP_T200_StatorBase,thrusters,"Supplier component, mixed materials",,,M3_RP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M3_RP_T200_BaseInsert_1,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_BaseInsert_2,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_PottedStator,thrusters,"Supplier component, mixed materials",,,M3_RP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M3_RP_T200_Retainer,thrusters,"Supplier component, mixed materials",,,M3_RP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M3_RP_T200_DuctAndFoot,thrusters,"Polycarbonate, 10% glass filled",,,M3_RP,Manufacturer T200.STEP; mounting rotation baked through standalone STEP pcurve normalization,T200 nozzle/nose material from revision history
+M3_RP_T200_M3Insert_1,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_M3Insert_2,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_M3Insert_3,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_M3Insert_4,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_M6Insert,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_NoseCone,thrusters,"Polycarbonate, 10% glass filled",,,M3_RP,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M3_RP_T200_NoseScrew,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_Propeller,thrusters,Polycarbonate propeller,,,M3_RP,Manufacturer T200.STEP; repaired blade topology,Current propeller material per May 2026 change notice
+M3_RP_T200_PropellerScrew,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_CoreScrew_1,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_CoreScrew_2,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_DuctScrew_1,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_DuctScrew_2,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_DuctScrew_3,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_T200_DuctScrew_4,thrusters,316 stainless steel,8000.0,,M3_RP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M3_RP_MountWasher_0,hardware,316 stainless steel,8000.0,0.0010358710624828553,,Custom Rev B,Specified external hardware; nominal density
+M3_RP_MountScrew_0_M6x20,hardware,316 stainless steel,8000.0,0.0061125681233305754,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M3_RP_MountWasher_1,hardware,316 stainless steel,8000.0,0.0001217681312531408,,Custom Rev B,Specified external hardware; nominal density
+M3_RP_MountScrew_1_M3x18,hardware,316 stainless steel,8000.0,0.001215068090621066,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M3_RP_MountWasher_2,hardware,316 stainless steel,8000.0,0.0001217681312531408,,Custom Rev B,Specified external hardware; nominal density
+M3_RP_MountScrew_2_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M3_RP_MountWasher_3,hardware,316 stainless steel,8000.0,0.00012176813125314072,,Custom Rev B,Specified external hardware; nominal density
+M3_RP_MountScrew_3_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M3_RP_MountWasher_4,hardware,316 stainless steel,8000.0,0.0001217681312531408,,Custom Rev B,Specified external hardware; nominal density
+M3_RP_MountScrew_4_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M4_RS_T200_StatorBase,thrusters,"Supplier component, mixed materials",,,M4_RS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M4_RS_T200_BaseInsert_1,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_BaseInsert_2,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_PottedStator,thrusters,"Supplier component, mixed materials",,,M4_RS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M4_RS_T200_Retainer,thrusters,"Supplier component, mixed materials",,,M4_RS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M4_RS_T200_DuctAndFoot,thrusters,"Polycarbonate, 10% glass filled",,,M4_RS,Manufacturer T200.STEP; mounting rotation baked through standalone STEP pcurve normalization,T200 nozzle/nose material from revision history
+M4_RS_T200_M3Insert_1,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_M3Insert_2,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_M3Insert_3,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_M3Insert_4,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_M6Insert,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_NoseCone,thrusters,"Polycarbonate, 10% glass filled",,,M4_RS,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M4_RS_T200_NoseScrew,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_Propeller,thrusters,Polycarbonate propeller,,,M4_RS,Manufacturer T200.STEP; repaired blade topology,Current propeller material per May 2026 change notice
+M4_RS_T200_PropellerScrew,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_CoreScrew_1,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_CoreScrew_2,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_DuctScrew_1,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_DuctScrew_2,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_DuctScrew_3,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_T200_DuctScrew_4,thrusters,316 stainless steel,8000.0,,M4_RS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M4_RS_MountWasher_0,hardware,316 stainless steel,8000.0,0.0010358710624828553,,Custom Rev B,Specified external hardware; nominal density
+M4_RS_MountScrew_0_M6x20,hardware,316 stainless steel,8000.0,0.0061125681233305754,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M4_RS_MountWasher_1,hardware,316 stainless steel,8000.0,0.00012176813125314078,,Custom Rev B,Specified external hardware; nominal density
+M4_RS_MountScrew_1_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M4_RS_MountWasher_2,hardware,316 stainless steel,8000.0,0.00012176813125314078,,Custom Rev B,Specified external hardware; nominal density
+M4_RS_MountScrew_2_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M4_RS_MountWasher_3,hardware,316 stainless steel,8000.0,0.00012176813125314078,,Custom Rev B,Specified external hardware; nominal density
+M4_RS_MountScrew_3_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M4_RS_MountWasher_4,hardware,316 stainless steel,8000.0,0.00012176813125314072,,Custom Rev B,Specified external hardware; nominal density
+M4_RS_MountScrew_4_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M5_VP_T200_StatorBase,thrusters,"Supplier component, mixed materials",,,M5_VP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M5_VP_T200_BaseInsert_1,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_BaseInsert_2,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_PottedStator,thrusters,"Supplier component, mixed materials",,,M5_VP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M5_VP_T200_Retainer,thrusters,"Supplier component, mixed materials",,,M5_VP,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M5_VP_T200_DuctAndFoot,thrusters,"Polycarbonate, 10% glass filled",,,M5_VP,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M5_VP_T200_M3Insert_1,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_M3Insert_2,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_M3Insert_3,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_M3Insert_4,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_M6Insert,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_NoseCone,thrusters,"Polycarbonate, 10% glass filled",,,M5_VP,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M5_VP_T200_NoseScrew,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_Propeller,thrusters,Polycarbonate propeller,,,M5_VP,Manufacturer T200.STEP; repaired blade topology,Current propeller material per May 2026 change notice
+M5_VP_T200_PropellerScrew,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_CoreScrew_1,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_CoreScrew_2,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_DuctScrew_1,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_DuctScrew_2,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_DuctScrew_3,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_T200_DuctScrew_4,thrusters,316 stainless steel,8000.0,,M5_VP,Manufacturer T200.STEP,Specified external hardware; nominal density
+M5_VP_MountWasher_0,hardware,316 stainless steel,8000.0,0.0010358710624828545,,Custom Rev B,Specified external hardware; nominal density
+M5_VP_MountScrew_0_M6x20,hardware,316 stainless steel,8000.0,0.006112568123330574,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M5_VP_MountWasher_1,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M5_VP_MountScrew_1_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M5_VP_MountWasher_2,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M5_VP_MountScrew_2_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M5_VP_MountWasher_3,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M5_VP_MountScrew_3_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M5_VP_MountWasher_4,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M5_VP_MountScrew_4_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M6_VS_T200_StatorBase,thrusters,"Supplier component, mixed materials",,,M6_VS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M6_VS_T200_BaseInsert_1,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_BaseInsert_2,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_PottedStator,thrusters,"Supplier component, mixed materials",,,M6_VS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M6_VS_T200_Retainer,thrusters,"Supplier component, mixed materials",,,M6_VS,Manufacturer T200.STEP,Supplier assembly; no single bulk material assigned
+M6_VS_T200_DuctAndFoot,thrusters,"Polycarbonate, 10% glass filled",,,M6_VS,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M6_VS_T200_M3Insert_1,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_M3Insert_2,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_M3Insert_3,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_M3Insert_4,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_M6Insert,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_NoseCone,thrusters,"Polycarbonate, 10% glass filled",,,M6_VS,Manufacturer T200.STEP,T200 nozzle/nose material from revision history
+M6_VS_T200_NoseScrew,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_Propeller,thrusters,Polycarbonate propeller,,,M6_VS,Manufacturer T200.STEP; repaired blade topology,Current propeller material per May 2026 change notice
+M6_VS_T200_PropellerScrew,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_CoreScrew_1,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_CoreScrew_2,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_DuctScrew_1,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_DuctScrew_2,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_DuctScrew_3,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_T200_DuctScrew_4,thrusters,316 stainless steel,8000.0,,M6_VS,Manufacturer T200.STEP,Specified external hardware; nominal density
+M6_VS_MountWasher_0,hardware,316 stainless steel,8000.0,0.0010358710624828545,,Custom Rev B,Specified external hardware; nominal density
+M6_VS_MountScrew_0_M6x20,hardware,316 stainless steel,8000.0,0.006112568123330574,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M6_VS_MountWasher_1,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M6_VS_MountScrew_1_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M6_VS_MountWasher_2,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M6_VS_MountScrew_2_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210663,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M6_VS_MountWasher_3,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M6_VS_MountScrew_3_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+M6_VS_MountWasher_4,hardware,316 stainless steel,8000.0,0.00012176813125314041,,Custom Rev B,Specified external hardware; nominal density
+M6_VS_MountScrew_4_M3x18,hardware,316 stainless steel,8000.0,0.0012150680906210661,,316 SS nominal fastener; cosmetic root threads,Specified external hardware; nominal density
+E4_AcrylicTube_300,electronics_housing,Cast acrylic (PMMA),1180.0,,E4,WTE4_ACRYLIC_TUBES_BR-101052-XXX/BR-101052-300_RevB.STEP,Manufacturer material; nominal density
+E4_Front_LockingFlange,electronics_housing,"6061-T6 aluminum, anodized",2700.0,,E4,WTE4_FLANGE_RAILS_BR-100665/BR-101040_RevC.step,Manufacturer material; nominal density
+E4_Rear_LockingFlange,electronics_housing,"6061-T6 aluminum, anodized",2700.0,,E4,WTE4_FLANGE_RAILS_BR-100665/BR-101040_RevC.step,Manufacturer material; nominal density
+E4_Front_EndCap,electronics_housing,Cast acrylic (PMMA),1180.0,,E4,WTE4_END_CAP_ACRYLIC_BLANK_BR-102993-998/WTE4-P-END-CAP-BLANK-R1.step,Manufacturer material; nominal density
+E4_front_CapScrew_1_M3x18,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapWasher_1,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapScrew_2_M3x18,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapWasher_2,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapScrew_3_M3x18,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapWasher_3,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapScrew_4_M3x18,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapWasher_4,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapScrew_5_M3x18,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapWasher_5,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapScrew_6_M3x18,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_front_CapWasher_6,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_Rear_EndCap,electronics_housing,"6061-T6 aluminum, anodized",2700.0,,E4,WTE4_END_CAP_18xM10_BR-102993-003/WTE4-M-END-CAP-18-HOLE-R2.STEP,Manufacturer material; nominal density
+E4_rear_CapScrew_1_M3x12,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapWasher_1,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapScrew_2_M3x12,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapWasher_2,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapScrew_3_M3x12,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapWasher_3,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapScrew_4_M3x12,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapWasher_4,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapScrew_5_M3x12,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapWasher_5,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapScrew_6_M3x12,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_rear_CapWasher_6,hardware,316 stainless steel,8000.0,,E4,Custom Rev B,Specified external hardware; nominal density
+E4_BulkheadLiner_Aft,liners,"Neoprene liner, compressed fit",1230.0,0.007661928778711581,,Custom Rev B,Proposed nominal density; compressed thickness modeled
+E4_BulkheadLiner_Fore,liners,"Neoprene liner, compressed fit",1230.0,0.007661928778711581,,Custom Rev B,Proposed nominal density; compressed thickness modeled
+E3_AcrylicTube_300,battery_housing,Cast acrylic (PMMA),1180.0,,E3,WTE3_ACRYLIC_TUBES_BR-102649-XXX/BR-102649-300_RevA.STEP,Manufacturer material; nominal density
+E3_Front_LockingFlange,battery_housing,"6061-T6 aluminum, anodized",2700.0,,E3,WTE3_FLANGE_RAILS_BR-100647/BR-100416_RevC.step,Manufacturer material; nominal density
+E3_Rear_LockingFlange,battery_housing,"6061-T6 aluminum, anodized",2700.0,,E3,WTE3_FLANGE_RAILS_BR-100647/BR-100416_RevC.step,Manufacturer material; nominal density
+E3_Front_EndCap,battery_housing,Cast acrylic (PMMA),1180.0,,E3,WTE3_END_CAP_ACRYLIC_BLANK_BR-100949-998/WTE3-P-END-CAP-R1.STEP,Manufacturer material; nominal density
+E3_front_CapScrew_1_M3x16,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapWasher_1,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapScrew_2_M3x16,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapWasher_2,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapScrew_3_M3x16,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapWasher_3,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapScrew_4_M3x16,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapWasher_4,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapScrew_5_M3x16,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapWasher_5,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapScrew_6_M3x16,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_front_CapWasher_6,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_Rear_EndCap,battery_housing,"6061-T6 aluminum, anodized",2700.0,,E3,WTE3_END_CAP_4xM10_BR-100949-004/WTE3-M-END-CAP-4-HOLE-R1.STEP,Manufacturer material; nominal density
+E3_rear_CapScrew_1_M3x12,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapWasher_1,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapScrew_2_M3x12,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapWasher_2,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapScrew_3_M3x12,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapWasher_3,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapScrew_4_M3x12,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapWasher_4,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapScrew_5_M3x12,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapWasher_5,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapScrew_6_M3x12,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_rear_CapWasher_6,hardware,316 stainless steel,8000.0,,E3,Custom Rev B,Specified external hardware; nominal density
+E3_BulkheadLiner_Aft,liners,"Neoprene liner, compressed fit",1230.0,0.006880166914562854,,Custom Rev B,Proposed nominal density; compressed thickness modeled
+E3_BulkheadLiner_Fore,liners,"Neoprene liner, compressed fit",1230.0,0.006880166914562854,,Custom Rev B,Proposed nominal density; compressed thickness modeled
+Joint_01_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_02_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_03_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_04_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_05_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_06_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_07_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_08_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_09_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_10_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_11_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_12_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_13_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_14_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_15_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_16_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_17_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_18_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_19_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_20_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_21_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_22_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_23_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_24_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_25_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_26_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_27_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_28_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_29_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_30_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_31_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_32_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_33_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_34_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_35_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856835,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_36_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_37_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856836,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_38_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_39_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_40_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856836,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_41_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_42_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_43_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856836,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_44_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_45_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_46_No8x1_25,hardware,316 stainless steel,8000.0,0.003494295955856836,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_47_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568343,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+Joint_48_No8x1_25,hardware,316 stainless steel,8000.0,0.0034942959558568356,,#8 x 1-1/4 inch 316 SS; cosmetic thread root,Specified external hardware; nominal density
+SkidBolt_-1_-1_M5x25,hardware,316 stainless steel,8000.0,0.0048953278610005604,,Custom Rev B,Specified external hardware; nominal density
+SkidWasher_-1_-1,hardware,316 stainless steel,8000.0,0.00045182385543928393,,Custom Rev B,Specified external hardware; nominal density
+SkidNut_-1_-1_M5,hardware,316 stainless steel,8000.0,0.0013302784716759382,,Custom Rev B,Specified external hardware; nominal density
+SkidBolt_-1_1_M5x25,hardware,316 stainless steel,8000.0,0.0048953278610005604,,Custom Rev B,Specified external hardware; nominal density
+SkidWasher_-1_1,hardware,316 stainless steel,8000.0,0.00045182385543928393,,Custom Rev B,Specified external hardware; nominal density
+SkidNut_-1_1_M5,hardware,316 stainless steel,8000.0,0.0013302784716759382,,Custom Rev B,Specified external hardware; nominal density
+SkidBolt_1_-1_M5x25,hardware,316 stainless steel,8000.0,0.0048953278610005604,,Custom Rev B,Specified external hardware; nominal density
+SkidWasher_1_-1,hardware,316 stainless steel,8000.0,0.00045182385543928393,,Custom Rev B,Specified external hardware; nominal density
+SkidNut_1_-1_M5,hardware,316 stainless steel,8000.0,0.0013302784716759382,,Custom Rev B,Specified external hardware; nominal density
+SkidBolt_1_1_M5x25,hardware,316 stainless steel,8000.0,0.0048953278610005604,,Custom Rev B,Specified external hardware; nominal density
+SkidWasher_1_1,hardware,316 stainless steel,8000.0,0.00045182385543928393,,Custom Rev B,Specified external hardware; nominal density
+SkidNut_1_1_M5,hardware,316 stainless steel,8000.0,0.0013302784716759382,,Custom Rev B,Specified external hardware; nominal density
+HandleBolt_-1_M6x20,hardware,316 stainless steel,8000.0,0.006112568123330577,,Custom Rev B,Specified external hardware; nominal density
+HandleWasher_-1,hardware,316 stainless steel,8000.0,0.0010358710624828536,,Custom Rev B,Specified external hardware; nominal density
+HandleBolt_1_M6x20,hardware,316 stainless steel,8000.0,0.0061125681233305754,,Custom Rev B,Specified external hardware; nominal density
+HandleWasher_1,hardware,316 stainless steel,8000.0,0.0010358710624828538,,Custom Rev B,Specified external hardware; nominal density
+Foam_-1_-1_M6x55,hardware,Nylon 6/6 foam fasteners,1140.0,0.001959734004952684,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_-1_UpperWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.0012306317114317439,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_-1_LowerWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.00040547355141045663,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_-1_M6Nut,hardware,Nylon 6/6 foam fasteners,1140.0,0.0003817152418729936,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_1_M6x55,hardware,Nylon 6/6 foam fasteners,1140.0,0.001959734004952684,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_1_UpperWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.0012306317114317436,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_1_LowerWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.00040547355141045663,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_-1_1_M6Nut,hardware,Nylon 6/6 foam fasteners,1140.0,0.0003817152418729936,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_-1_M6x55,hardware,Nylon 6/6 foam fasteners,1140.0,0.001959734004952684,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_-1_UpperWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.0012306317114317439,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_-1_LowerWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.00040547355141045663,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_-1_M6Nut,hardware,Nylon 6/6 foam fasteners,1140.0,0.0003817152418729936,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_1_M6x55,hardware,Nylon 6/6 foam fasteners,1140.0,0.001959734004952684,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_1_UpperWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.0012306317114317439,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_1_LowerWasher,hardware,Nylon 6/6 foam fasteners,1140.0,0.00040547355141045663,,Custom Rev B,Rev A specified foam bolts; nominal density
+Foam_1_1_M6Nut,hardware,Nylon 6/6 foam fasteners,1140.0,0.0003817152418729936,,Custom Rev B,Rev A specified foam bolts; nominal density
+Ballast_-1_M6x45,hardware,316 stainless steel,8000.0,0.011653432785578734,,Custom Rev B,Specified external hardware; nominal density
+Ballast_-1_UpperWasher,hardware,316 stainless steel,8000.0,0.0028454284309505765,,Custom Rev B,Specified external hardware; nominal density
+Ballast_-1_LowerWasher,hardware,316 stainless steel,8000.0,0.0028454284309505752,,Custom Rev B,Specified external hardware; nominal density
+Ballast_-1_M6Nut,hardware,316 stainless steel,8000.0,0.002678703451740306,,Custom Rev B,Specified external hardware; nominal density
+Ballast_1_M6x45,hardware,316 stainless steel,8000.0,0.011653432785578734,,Custom Rev B,Specified external hardware; nominal density
+Ballast_1_UpperWasher,hardware,316 stainless steel,8000.0,0.0028454284309505774,,Custom Rev B,Specified external hardware; nominal density
+Ballast_1_LowerWasher,hardware,316 stainless steel,8000.0,0.002845428430950576,,Custom Rev B,Specified external hardware; nominal density
+Ballast_1_M6Nut,hardware,316 stainless steel,8000.0,0.002678703451740306,,Custom Rev B,Specified external hardware; nominal density
+I4_RemovableElectronicsTray,internals,ABS electronics tray,1040.0,,E4,Proposed mounting tray with ventilation holes,Proposed custom tray; nominal density
+I4_ComputeStack,internals,FR-4 PCB with electronic components,,,E4,Provisional electronics layout; replace with Electrical CAD,"Layout representation; mixed assembly, dimensions provisional"
+I4_CameraBoard,internals,FR-4 PCB with electronic components,,,E4,Provisional electronics layout; replace with Electrical CAD,"Layout representation; mixed assembly, dimensions provisional"
+I4_ESC_1,internals,FR-4 PCB with electronic components,,,E4,Provisional ESC layout envelope,"Layout representation; mixed assembly, dimensions provisional"
+I4_ESC_2,internals,FR-4 PCB with electronic components,,,E4,Provisional ESC layout envelope,"Layout representation; mixed assembly, dimensions provisional"
+I4_ESC_3,internals,FR-4 PCB with electronic components,,,E4,Provisional ESC layout envelope,"Layout representation; mixed assembly, dimensions provisional"
+I4_ESC_4,internals,FR-4 PCB with electronic components,,,E4,Provisional ESC layout envelope,"Layout representation; mixed assembly, dimensions provisional"
+I4_ESC_5,internals,FR-4 PCB with electronic components,,,E4,Provisional ESC layout envelope,"Layout representation; mixed assembly, dimensions provisional"
+I4_ESC_6,internals,FR-4 PCB with electronic components,,,E4,Provisional ESC layout envelope,"Layout representation; mixed assembly, dimensions provisional"
+I4_CameraLens,internals,"Supplier component, mixed materials",,,E4,Optical envelope; camera selection retained from Rev A,Supplier assembly; no single bulk material assigned
+I3_4S6P_BatteryPack,internals,"4S6P Li-ion battery pack, mixed materials",,,E3,Custom Rev B,Specified pack envelope; 1.15 kg included in enclosure budget
+E4_Port01_Thruster_M1_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port01_Thruster_M1_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port02_Thruster_M2_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port02_Thruster_M2_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port03_Thruster_M3_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port03_Thruster_M3_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port04_Thruster_M4_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port04_Thruster_M4_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port05_Thruster_M5_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port05_Thruster_M5_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port06_Thruster_M6_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port06_Thruster_M6_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port07_Tether_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port07_Tether_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port07_Tether_BulkheadSeal,ports,"Buna-N elastomer, 70A",,,E4,Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter,Vendor seal material; uncompressed seal geometry
+E4_Port08_BatteryPower_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port08_BatteryPower_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E4_Port09_Vent_Body,ports,"Vent assembly, supplier controlled materials",,,E4,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Supplier assembly; individual metal grades not inferred
+E4_Port09_Vent_Plug,ports,"Vent assembly, supplier controlled materials",,,E4,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Supplier assembly; individual metal grades not inferred
+E4_Port09_Vent_Seal1,ports,"Buna-N elastomer, 70A",,,E4,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Vendor seal material; uncompressed seal geometry
+E4_Port09_Vent_Seal2,ports,"Buna-N elastomer, 70A",,,E4,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Vendor seal material; uncompressed seal geometry
+E4_Port10_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port11_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port12_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port12_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E4_Port13_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port13_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E4_Port14_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port14_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E4_Port15_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port15_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E4_Port16_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port16_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E4_Port17_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port17_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E4_Port18_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E4_Port18_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E4,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E3_Port01_BatteryPower_Body,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E3_Port01_BatteryPower_CompressionPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,"Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells.",WetLink body/plug material; nominal density
+E3_Port01_BatteryPower_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E3_Port02_Vent_Body,ports,"Vent assembly, supplier controlled materials",,,E3,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Supplier assembly; individual metal grades not inferred
+E3_Port02_Vent_Plug,ports,"Vent assembly, supplier controlled materials",,,E3,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Supplier assembly; individual metal grades not inferred
+E3_Port02_Vent_Seal1,ports,"Buna-N elastomer, 70A",,,E3,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Vendor seal material; uncompressed seal geometry
+E3_Port02_Vent_Seal2,ports,"Buna-N elastomer, 70A",,,E3,Manufacturer VENT-M10-R1; external mounting thread represented at root diameter,Vendor seal material; uncompressed seal geometry
+E3_Port02_Vent_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E3_Port03_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E3_Port03_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density
+E3_Port04_SpareBlank_BlankPlug,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter,WetLink body/plug material; nominal density
+E3_Port04_SpareBlank_RetainingNut,ports,"7075-T6 aluminum, hard anodized",2810.0,,E3,Manufacturer WL-M10-NUT-R1,WetLink body/plug material; nominal density

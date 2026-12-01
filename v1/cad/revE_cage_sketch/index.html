@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARGUS Rev E Cage</title>
+<style>
+:root{--bg:#eef2f3;--surface:#fff;--ink:#173742;--muted:#55707a;--line:#d3dee1;--accent:#168b88;--stage:#e3eaec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;padding:20px}
+.wrap{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+h1{font-size:24px;margin:0}
+.muted{color:var(--muted);font-size:13.5px}
+.stage{position:relative;width:100%;aspect-ratio:16/10;max-height:78vh;background:var(--stage);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.tag{position:absolute;left:12px;top:10px;font:12px ui-monospace,Consolas,monospace;color:var(--muted);pointer-events:none}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font:13px ui-monospace,monospace}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface)}
+.seg button{font:600 13.5px Inter,system-ui,sans-serif;color:var(--ink);background:transparent;border:0;padding:7px 14px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.toggles{display:flex;flex-wrap:wrap;gap:6px 14px}
+.toggles label{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;cursor:pointer}
+.toggles input{accent-color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div>
+    <h1>ARGUS V1 Rev E cage frame</h1>
+    <div class="muted">Sketch, not a fabrication release. All HDPE parts 12.7 mm. mm, X forward, Y up, Z starboard. Drag to orbit, scroll to zoom.</div>
+  </div>
+  <div class="controls">
+    <div class="seg"><button id="btnD" aria-pressed="false">Rev D</button><button id="btnE" aria-pressed="true">Rev E cage</button></div>
+    <div class="toggles">
+      <label><input type="checkbox" id="tTubes" checked><span>Tubes</span></label>
+      <label><input type="checkbox" id="tThr" checked><span>Thrusters</span></label>
+      <label><input type="checkbox" id="tFoam"><span>Foam</span></label>
+      <label><input type="checkbox" id="tBal"><span>Ballast</span></label>
+      <label><input type="checkbox" id="tHandle"><span>Handle</span></label>
+    </div>
+    <div class="seg"><button data-view="iso" aria-pressed="true">Iso</button><button data-view="front">Front</button><button data-view="side">Side</button><button data-view="top">Top</button></div>
+  </div>
+  <div class="stage" id="stage"><canvas id="c"></canvas><div class="tag" id="tag"></div><div class="loading" id="loading">loading meshes…</div></div>
+  <div class="muted">Blue = tubes (4 in electronics, 3 in battery). Dark grey = T200 stand-ins at the Rev B/C mount positions (corner thrusters shown at the bottom of their 20 mm slot travel). Sheets and DXFs: ARGUS_V1_RevE_Cage_Sketch_Sheets.pdf, dxf/.</div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function(){
+  const stage=document.getElementById('stage'), canvas=document.getElementById('c'), loading=document.getElementById('loading'), tag=document.getElementById('tag');
+  const renderer=new THREE.WebGLRenderer({canvas,antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,2)); renderer.setClearColor(0xe3eaec,1); renderer.outputEncoding=THREE.sRGBEncoding;
+  const scene=new THREE.Scene();
+  const camera=new THREE.PerspectiveCamera(38,16/10,5,8000);
+  const controls=new THREE.OrbitControls(camera,canvas); controls.enableDamping=true;
+  scene.add(new THREE.HemisphereLight(0xffffff,0x9fb3bb,.9));
+  const key=new THREE.DirectionalLight(0xffffff,.7); key.position.set(500,800,400); scene.add(key);
+  const fill=new THREE.DirectionalLight(0xffffff,.35); fill.position.set(-700,300,-500); scene.add(fill);
+  const groups={};
+  const spec={
+    reve_frame:{color:0x3a5361,edges:true}, revd_frame:{color:0x3a5361,edges:true},
+    tubes:{color:0x8fd6e3,opacity:.38,edges:false}, thrusters:{color:0x2a3034,edges:false},
+    foam:{color:0xe9c64f,edges:true}, ballast:{color:0x5a636c,edges:false}, handle:{color:0x9aa3a8,edges:true},
+  };
+  const b64=(s,T)=>{const bin=atob(s);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new T(u.buffer);};
+  function build(data,o){
+    const root=new THREE.Group();
+    const mat=new THREE.MeshStandardMaterial({color:new THREE.Color(o.color).convertSRGBToLinear(),roughness:.72,metalness:.04,
+      transparent:!!o.opacity,opacity:o.opacity||1,depthWrite:!o.opacity,side:THREE.DoubleSide,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});
+    const lineMat=new THREE.LineBasicMaterial({color:0x10242b,transparent:true,opacity:.55});
+    data.parts.forEach(p=>{
+      const g=new THREE.BufferGeometry();
+      g.setAttribute('position',new THREE.BufferAttribute(b64(p.pos,Float32Array),3));
+      g.setIndex(new THREE.BufferAttribute(b64(p.idx,Uint32Array),1));
+      g.computeVertexNormals();
+      const m=new THREE.Mesh(g,mat);
+      if(o.edges) m.add(new THREE.LineSegments(new THREE.EdgesGeometry(g,28),lineMat));
+      root.add(m);
+    });
+    return root;
+  }
+  const names=Object.keys(spec); let done=0;
+  names.forEach(n=>{
+    fetch('viewer/'+n+'.json').then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{
+      groups[n]=build(d,spec[n]); scene.add(groups[n]);
+      if(++done===names.length){loading.remove(); apply(); frame('iso');}
+    }).catch(()=>{loading.textContent='Could not load '+n+'.json';});
+  });
+  let rev='E';
+  const t={tubes:tTubes,thrusters:tThr,foam:tFoam,ballast:tBal,handle:tHandle};
+  function apply(){
+    const vis=(n,v)=>{if(groups[n]) groups[n].visible=v;};
+    vis('reve_frame',rev==='E'); vis('revd_frame',rev==='D');
+    for(const k in t) vis(k,t[k].checked);
+    tag.textContent=rev==='E'?'REV E CAGE SKETCH':'REV D SKETCH';
+    btnD.setAttribute('aria-pressed',rev==='D'); btnE.setAttribute('aria-pressed',rev==='E');
+  }
+  btnD.onclick=()=>{rev='D';apply();}; btnE.onclick=()=>{rev='E';apply();};
+  Object.values(t).forEach(i=>i.addEventListener('change',apply));
+  const target=new THREE.Vector3(0,135,0);
+  const views={iso:[620,520,560],front:[1000,135,0],side:[0,135,1000],top:[0.01,1100,0]};
+  function frame(v){
+    const p=views[v]; const dir=new THREE.Vector3(...p).sub(target).normalize();
+    const dist=innerWidth<760?1250:820;
+    camera.position.copy(target).addScaledVector(dir,dist); camera.up.set(0,1,0); if(v==='top') camera.up.set(1,0,0);
+    controls.target.copy(target); controls.update();
+    document.querySelectorAll('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===v));
+  }
+  document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>frame(b.dataset.view));
+  function size(){const w=stage.clientWidth,h=stage.clientHeight; renderer.setSize(w,h,false); camera.aspect=w/h; camera.updateProjectionMatrix();}
+  new ResizeObserver(size).observe(stage); size();
+  (function loop(){requestAnimationFrame(loop); controls.update(); renderer.render(scene,camera);})();
+  window.__argus={frame,setRev:r=>{rev=r;apply();},groups};
+})();
+</script>
+</body>
+</html>

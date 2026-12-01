@@ -1,0 +1,30 @@
+{
+  "needed": true,
+  "source_invalid_faces": [
+    265,
+    268
+  ],
+  "donor_face": 262,
+  "method": "Rigid copies of intact blade surface at +/-120 deg; sew original boundary topology",
+  "sewing_tolerance_mm": 0.01,
+  "free_edges": 0,
+  "closed_shell": true,
+  "valid": true,
+  "source_bbox": [
+    -25.400000100000003,
+    -30.083269977068756,
+    -37.74231268769776,
+    4.816000100000003,
+    38.084651564598495,
+    32.43653446619749
+  ],
+  "repaired_bbox": [
+    -25.400000100000003,
+    -30.083269977068756,
+    -37.74231268769776,
+    4.816000100000003,
+    38.084651564598495,
+    32.43653446619749
+  ],
+  "note": "Invalid source volume is not a valid mass reference. Full T200 mass remains supplier 0.427 kg."
+}

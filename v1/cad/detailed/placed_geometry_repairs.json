@@ -1,0 +1,32 @@
+[
+  {
+    "part": "M1_FP_T200_DuctAndFoot",
+    "method": "ShapeFix on placed cylinder-face boundary wires; STEP pcurve normalization",
+    "bbox_difference_mm": 1.0000536576626473e-07,
+    "faces_before": 481,
+    "faces_after": 481,
+    "valid": true,
+    "closed": true
+  },
+  {
+    "part": "M2_FS_T200_DuctAndFoot",
+    "method": "Mounting rotation baked through standalone STEP pcurve normalization",
+    "bbox_difference_mm": 1.0000536576626473e-07,
+    "valid": true,
+    "closed": true
+  },
+  {
+    "part": "M3_RP_T200_DuctAndFoot",
+    "method": "Mounting rotation baked through standalone STEP pcurve normalization",
+    "bbox_difference_mm": 0.027566638214594263,
+    "valid": true,
+    "closed": true
+  },
+  {
+    "part": "M4_RS_T200_DuctAndFoot",
+    "method": "Mounting rotation baked through standalone STEP pcurve normalization",
+    "bbox_difference_mm": 9.999958194839564e-08,
+    "valid": true,
+    "closed": true
+  }
+]

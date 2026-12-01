@@ -1,0 +1,643 @@
+{
+ "date": "2026-11-30",
+ "script": "v1/cad/check_revE_plate_fe.py",
+ "units": "mm, N, MPa",
+ "material": {
+  "E": 800.0,
+  "nu": 0.46,
+  "yield": 22.0,
+  "allow_long_term": 7.0,
+  "t_mm": 12.7,
+  "shear_correction": 0.8333333333333334,
+  "note": "E lower-bound short-term; 7 MPa long-term (creep) allowable"
+ },
+ "design_load_N": 388.0,
+ "element": "Mindlin-Reissner Q4 bilinear, DOF (w, psi_x, psi_y), SRI: bending 2x2, shear 1x1",
+ "mesh": {
+  "h_mm": 5.0,
+  "rule": "cell exists if its centre is inside outline - windows - slots",
+  "parts": {
+   "P2_TopLoop": {
+    "cells": 2580,
+    "edge_connected_components": 1,
+    "corner_only_contacts": 0
+   },
+   "P1_BottomLadder": {
+    "cells": 2456,
+    "edge_connected_components": 1,
+    "corner_only_contacts": 0
+   }
+  }
+ },
+ "solver": "direct block-tridiagonal Cholesky (numpy), exact; relative residual reported per case",
+ "validation": {
+  "plate": "simply supported square 300 x 300 x 12.7, E 800, nu 0.3, mesh 60 x 60 (h 5 mm)",
+  "D_Nmm": 150064.7,
+  "dof": 11163,
+  "hard_SS": {
+   "a_uniform_pressure": {
+    "q_MPa": 0.01,
+    "w_fe_mm": 2.2129,
+    "w_timoshenko_mm": 2.19145,
+    "error_pct": 0.98,
+    "w_mindlin_exact_mm": 2.21182,
+    "error_vs_mindlin_pct": 0.05,
+    "reaction_sum_N": -900.0,
+    "residual": 1.9023104169776796e-11
+   },
+   "b_centre_load": {
+    "P_N": 100.0,
+    "spread": "uniform over one 5 x 5 mm element area at the centre",
+    "w_fe_mm": 0.7223,
+    "w_timoshenko_mm": 0.6957,
+    "error_pct": 3.82,
+    "reaction_sum_N": -100.0,
+    "residual": 1.3303232374055045e-12
+   }
+  },
+  "soft_SS": {
+   "a_uniform_pressure": {
+    "q_MPa": 0.01,
+    "w_fe_mm": 2.29274,
+    "w_timoshenko_mm": 2.19145,
+    "error_pct": 4.62,
+    "w_mindlin_exact_mm": 2.21182,
+    "error_vs_mindlin_pct": 3.66,
+    "reaction_sum_N": -900.0,
+    "residual": 2.0284904665821816e-11
+   },
+   "b_centre_load": {
+    "P_N": 100.0,
+    "spread": "uniform over one 5 x 5 mm element area at the centre",
+    "w_fe_mm": 0.74131,
+    "w_timoshenko_mm": 0.6957,
+    "error_pct": 6.56,
+    "reaction_sum_N": -100.0,
+    "residual": 1.3344034638324682e-12
+   }
+  },
+  "note": "Timoshenko values are Kirchhoff (thin-plate); a Mindlin plate is ~1 % more flexible here (shear), so a small positive error is expected. hard_SS (w = 0 and edge-tangent slope = 0) is the Mindlin equivalent of the Kirchhoff SS edge; soft_SS (w = 0 only) shown for reference."
+ },
+ "validation_pass_5pct": true,
+ "LC1": {
+  "description": "top loop lifted by the handle: +388 N split over the two handle bolts (D16 washer patches); w = 0 at the 20 joint screws (D8 patches), rotations free; box below assumed rigid",
+  "case": "LC1",
+  "part": "P2_TopLoop",
+  "mesh_h_mm": 5.0,
+  "elements": 2580,
+  "nodes": 2883,
+  "dof": 8649,
+  "raster_area_mm2": 64500.0,
+  "true_area_mm2": 64155.0,
+  "solver": "direct block Cholesky",
+  "relative_residual": 3.219931907176773e-12,
+  "solve_s": 1.45,
+  "load_total_N": 388.0,
+  "reaction_total_N": -388.0,
+  "max_deflection_mm": 4.318,
+  "max_deflection_at": "X +20.0, Z -5.0",
+  "max_vm_MPa": 4.16,
+  "max_vm_at": "X +22.5, Z -102.5",
+  "max_vm_excl_patches_MPa": 4.16,
+  "max_vm_excl_patches_at": "X +22.5, Z -102.5",
+  "excl_rule": "element centres within 10 mm of any load or support patch centre",
+  "hourglass_max_mm": 0.07068,
+  "support_patch_radius_mm": 4.0,
+  "margin_all": {
+   "vs_yield_22": {
+    "factor": 5.29,
+    "MS": 4.29
+   },
+   "vs_creep_7": {
+    "factor": 1.68,
+    "MS": 0.68
+   }
+  },
+  "margin_excl": {
+   "vs_yield_22": {
+    "factor": 5.29,
+    "MS": 4.29
+   },
+   "vs_creep_7": {
+    "factor": 1.68,
+    "MS": 0.68
+   }
+  },
+  "w_at_handle_bolts_mm": [
+   2.783,
+   2.783
+  ],
+  "support_patches": [
+   {
+    "hole": "H1",
+    "use": "joint_side",
+    "x": 50.0,
+    "z": 123.65,
+    "nodes": 2,
+    "reaction_N": -106.97,
+    "pullout_N": 106.97
+   },
+   {
+    "hole": "H2",
+    "use": "joint_side",
+    "x": 50.0,
+    "z": -123.65,
+    "nodes": 2,
+    "reaction_N": -106.97,
+    "pullout_N": 106.97
+   },
+   {
+    "hole": "H3",
+    "use": "joint_side",
+    "x": -50.0,
+    "z": 123.65,
+    "nodes": 2,
+    "reaction_N": -106.97,
+    "pullout_N": 106.97
+   },
+   {
+    "hole": "H4",
+    "use": "joint_side",
+    "x": -50.0,
+    "z": -123.65,
+    "nodes": 2,
+    "reaction_N": -106.97,
+    "pullout_N": 106.97
+   },
+   {
+    "hole": "H5",
+    "use": "joint_side",
+    "x": 95.0,
+    "z": 123.65,
+    "nodes": 2,
+    "reaction_N": 106.14,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H6",
+    "use": "joint_side",
+    "x": 95.0,
+    "z": -123.65,
+    "nodes": 2,
+    "reaction_N": 106.14,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H7",
+    "use": "joint_side",
+    "x": -95.0,
+    "z": 123.65,
+    "nodes": 2,
+    "reaction_N": 106.14,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H8",
+    "use": "joint_side",
+    "x": -95.0,
+    "z": -123.65,
+    "nodes": 2,
+    "reaction_N": 106.14,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H9",
+    "use": "joint_corner",
+    "x": 166.12,
+    "z": 89.9,
+    "nodes": 2,
+    "reaction_N": 5.92,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H10",
+    "use": "joint_corner",
+    "x": 166.12,
+    "z": -89.9,
+    "nodes": 2,
+    "reaction_N": 5.92,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H11",
+    "use": "joint_corner",
+    "x": -166.12,
+    "z": 89.9,
+    "nodes": 2,
+    "reaction_N": 5.92,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H12",
+    "use": "joint_corner",
+    "x": -166.12,
+    "z": -89.9,
+    "nodes": 2,
+    "reaction_N": 5.92,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H13",
+    "use": "joint_corner",
+    "x": 144.9,
+    "z": 111.12,
+    "nodes": 2,
+    "reaction_N": 0.73,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H14",
+    "use": "joint_corner",
+    "x": 144.9,
+    "z": -111.12,
+    "nodes": 2,
+    "reaction_N": 0.73,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H15",
+    "use": "joint_corner",
+    "x": -144.9,
+    "z": 111.12,
+    "nodes": 2,
+    "reaction_N": 0.73,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H16",
+    "use": "joint_corner",
+    "x": -144.9,
+    "z": -111.12,
+    "nodes": 2,
+    "reaction_N": 0.73,
+    "pullout_N": 0.0
+   },
+   {
+    "hole": "H17",
+    "use": "joint_cradle",
+    "x": 90.0,
+    "z": 90.0,
+    "nodes": 1,
+    "reaction_N": -102.83,
+    "pullout_N": 102.83
+   },
+   {
+    "hole": "H18",
+    "use": "joint_cradle",
+    "x": 90.0,
+    "z": -90.0,
+    "nodes": 1,
+    "reaction_N": -102.83,
+    "pullout_N": 102.83
+   },
+   {
+    "hole": "H19",
+    "use": "joint_cradle",
+    "x": -90.0,
+    "z": 90.0,
+    "nodes": 1,
+    "reaction_N": -102.83,
+    "pullout_N": 102.83
+   },
+   {
+    "hole": "H20",
+    "use": "joint_cradle",
+    "x": -90.0,
+    "z": -90.0,
+    "nodes": 1,
+    "reaction_N": -102.83,
+    "pullout_N": 102.83
+   }
+  ],
+  "max_screw_pullout_N": 106.97,
+  "max_screw_pullout_at": "H1 joint_side (50, 123.65)",
+  "screws_in_compression": [
+   "H5",
+   "H6",
+   "H7",
+   "H8",
+   "H9",
+   "H10",
+   "H11",
+   "H12",
+   "H13",
+   "H14",
+   "H15",
+   "H16"
+  ],
+  "pullout_factor_vs_400N": 3.74,
+  "reaction_sign": "negative reaction = screw pulled out of the panel edge (plate held down)",
+  "load_patches": [
+   {
+    "hole": "H25",
+    "nodes": 9
+   },
+   {
+    "hole": "H26",
+    "nodes": 9
+   }
+  ]
+ },
+ "LC2": {
+  "description": "bottom ladder on its skids: -388 N spread equally over the 20 joint holes (D8 patches); w = 0 at all nodes in X -115..115, |Z| 96..114; rotations free; linear (tensile support reactions allowed and reported)",
+  "case": "LC2",
+  "part": "P1_BottomLadder",
+  "mesh_h_mm": 5.0,
+  "elements": 2456,
+  "nodes": 2807,
+  "dof": 8421,
+  "raster_area_mm2": 61400.0,
+  "true_area_mm2": 62041.0,
+  "solver": "direct block Cholesky",
+  "relative_residual": 9.080944266569833e-13,
+  "solve_s": 0.87,
+  "load_total_N": -388.0,
+  "reaction_total_N": 388.0,
+  "max_deflection_mm": -0.634,
+  "max_deflection_at": "X +190.0, Z +0.0",
+  "max_vm_MPa": 1.43,
+  "max_vm_at": "X +117.5, Z +102.5",
+  "max_vm_excl_patches_MPa": 1.43,
+  "max_vm_excl_patches_at": "X +117.5, Z +102.5",
+  "excl_rule": "element centres within 10 mm of any load or support patch centre",
+  "hourglass_max_mm": 0.00369,
+  "support_patch_radius_mm": 4.0,
+  "margin_all": {
+   "vs_yield_22": {
+    "factor": 15.36,
+    "MS": 14.36
+   },
+   "vs_creep_7": {
+    "factor": 4.89,
+    "MS": 3.89
+   }
+  },
+  "margin_excl": {
+   "vs_yield_22": {
+    "factor": 15.36,
+    "MS": 14.36
+   },
+   "vs_creep_7": {
+    "factor": 4.89,
+    "MS": 3.89
+   }
+  },
+  "support_patches": [
+   {
+    "skid": "skid_S",
+    "nodes": 141,
+    "reaction_N": 194.0
+   },
+   {
+    "skid": "skid_P",
+    "nodes": 141,
+    "reaction_N": 194.0
+   }
+  ],
+  "tensile_support_nodes": 196,
+  "tensile_reaction_sum_N": -328.6,
+  "max_tensile_node_N": -12.481,
+  "max_tensile_node_at": "X +110.0, Z +105.0",
+  "reaction_sign": "positive = skid pushes the plate up (compression); negative = tensile (lift-off)",
+  "load_patches": [
+   {
+    "hole": "H1",
+    "nodes": 2
+   },
+   {
+    "hole": "H2",
+    "nodes": 2
+   },
+   {
+    "hole": "H3",
+    "nodes": 2
+   },
+   {
+    "hole": "H4",
+    "nodes": 2
+   },
+   {
+    "hole": "H5",
+    "nodes": 2
+   },
+   {
+    "hole": "H6",
+    "nodes": 2
+   },
+   {
+    "hole": "H7",
+    "nodes": 2
+   },
+   {
+    "hole": "H8",
+    "nodes": 2
+   },
+   {
+    "hole": "H9",
+    "nodes": 2
+   },
+   {
+    "hole": "H10",
+    "nodes": 2
+   },
+   {
+    "hole": "H11",
+    "nodes": 2
+   },
+   {
+    "hole": "H12",
+    "nodes": 2
+   },
+   {
+    "hole": "H13",
+    "nodes": 2
+   },
+   {
+    "hole": "H14",
+    "nodes": 2
+   },
+   {
+    "hole": "H15",
+    "nodes": 2
+   },
+   {
+    "hole": "H16",
+    "nodes": 2
+   },
+   {
+    "hole": "H17",
+    "nodes": 1
+   },
+   {
+    "hole": "H18",
+    "nodes": 1
+   },
+   {
+    "hole": "H19",
+    "nodes": 1
+   },
+   {
+    "hole": "H20",
+    "nodes": 1
+   }
+  ],
+  "max_vm_excl_patches_and_skid_strips_MPa": 1.03,
+  "max_vm_excl_patches_and_skid_strips_at": "X +127.5, Z +92.5"
+ },
+ "sensitivity": {
+  "LC1_h2.5": {
+   "dof": 32883,
+   "raster_area_mm2": 64700.0,
+   "max_deflection_mm": 3.659,
+   "max_vm_MPa": 4.06,
+   "max_vm_at": "X +48.8, Z +121.2 (2.7 mm from H1 joint_side at (50, 123.65))",
+   "max_vm_excl_patches_MPa": 3.99,
+   "max_vm_excl_patches_at": "X +28.8, Z +101.2",
+   "max_screw_pullout_N": 101.07,
+   "relative_residual": 6.21420941678794e-12,
+   "w_at_handle_bolts_mm": [
+    2.345,
+    2.345
+   ],
+   "support_patches": {
+    "H1": -101.07,
+    "H2": -101.07,
+    "H3": -101.07,
+    "H4": -101.07,
+    "H5": 82.22,
+    "H6": 82.22,
+    "H7": 82.22,
+    "H8": 82.22,
+    "H9": 5.81,
+    "H10": 5.81,
+    "H11": 5.81,
+    "H12": 5.81,
+    "H13": 1.44,
+    "H14": 1.44,
+    "H15": 1.44,
+    "H16": 1.44,
+    "H17": -85.4,
+    "H18": -85.4,
+    "H19": -85.4,
+    "H20": -85.4
+   }
+  },
+  "LC1_h5_D12_support_patches": {
+   "dof": 8649,
+   "raster_area_mm2": 64500.0,
+   "max_deflection_mm": 3.831,
+   "max_vm_MPa": 4.24,
+   "max_vm_at": "X +22.5, Z +102.5",
+   "max_vm_excl_patches_MPa": 4.24,
+   "max_vm_excl_patches_at": "X +22.5, Z +102.5",
+   "max_screw_pullout_N": 93.94,
+   "relative_residual": 2.6436135236406938e-12,
+   "w_at_handle_bolts_mm": [
+    2.452,
+    2.452
+   ],
+   "support_patches": {
+    "H1": -93.94,
+    "H2": -93.94,
+    "H3": -93.94,
+    "H4": -93.94,
+    "H5": 77.29,
+    "H6": 77.29,
+    "H7": 77.29,
+    "H8": 77.29,
+    "H9": 4.62,
+    "H10": 4.62,
+    "H11": 4.62,
+    "H12": 4.62,
+    "H13": 3.12,
+    "H14": 3.12,
+    "H15": 3.12,
+    "H16": 3.12,
+    "H17": -88.08,
+    "H18": -88.08,
+    "H19": -88.08,
+    "H20": -88.08
+   }
+  },
+  "LC2_h2.5": {
+   "dof": 32205,
+   "raster_area_mm2": 62700.0,
+   "max_deflection_mm": -0.599,
+   "max_vm_MPa": 1.56,
+   "max_vm_at": "X -116.2, Z +91.2",
+   "max_vm_excl_patches_MPa": 1.56,
+   "max_vm_excl_patches_at": "X -116.2, Z +91.2",
+   "tensile_reaction_sum_N": -418.24,
+   "relative_residual": 2.426208313957523e-12,
+   "support_patches": [
+    {
+     "skid": "skid_S",
+     "nodes": 651,
+     "reaction_N": 194.0
+    },
+    {
+     "skid": "skid_P",
+     "nodes": 651,
+     "reaction_N": 194.0
+    }
+   ],
+   "max_vm_excl_patches_and_skid_strips_MPa": 1.08
+  },
+  "LC2_h5_compression_only_skids": {
+   "dof": 8421,
+   "raster_area_mm2": 61400.0,
+   "max_deflection_mm": -0.674,
+   "max_vm_MPa": 1.38,
+   "max_vm_at": "X +117.5, Z -107.5",
+   "max_vm_excl_patches_MPa": 1.38,
+   "max_vm_excl_patches_at": "X +117.5, Z -107.5",
+   "tensile_reaction_sum_N": -96.55,
+   "relative_residual": 9.937142555861042e-13,
+   "support_patches": [
+    {
+     "skid": "skid_S",
+     "nodes": 26,
+     "reaction_N": 194.0
+    },
+    {
+     "skid": "skid_P",
+     "nodes": 26,
+     "reaction_N": 194.0
+    }
+   ],
+   "contact": {
+    "converged": true,
+    "iterations": 5,
+    "contact_nodes": 52,
+    "strip_nodes": 282,
+    "bolt_nodes": 4,
+    "skid_bolt_tension_N": {
+     "H21 (70, 105)": 24.14,
+     "H22 (70, -105)": 24.14,
+     "H23 (-70, 105)": 24.14,
+     "H24 (-70, -105)": 24.14
+    },
+    "rule": "compression-only skid contact, skid bolt nodes (D8 head) bilateral"
+   },
+   "max_vm_excl_patches_and_skid_strips_MPa": 1.02
+  }
+ },
+ "assumptions": [
+  "Bolt and screw holes (D4.8, D5.5, D6.6) are smaller than an element and are not modelled (solid); windows and the ballast slots are modelled by the cell-centre rule.",
+  "Ballast slots (6.6 wide) come out 10 mm wide at h = 5 mm (two cell rows): slightly conservative.",
+  "Window edges at Z 64 (top) / 69 (bottom) rasterise to 65 / 70 (webs 1 mm thinner); R15 window corners, R60 corners and scallops are stair-stepped, so re-entrant raster corners raise local peaks.",
+  "Element-centre bending stress only (6M/t^2); no in-plane membrane, no hole stress concentration, no bearing/contact at screws; transverse shear stress is zero at the surface.",
+  "Point-like supports/loads (1-9 nodes) give mesh-dependent local peaks; hence the exclusion zones.",
+  "Handle and handle bracket stiffness not included (the rib between the handle bolts is free to bend).",
+  "Linear elastic, small deflection; E = 800 MPa lower bound gives upper-bound deflections."
+ ],
+ "notes": [
+  "LC1 deflection depends on how much rotational restraint the D8 screw patches give (1-2 nodes at h 5, 8-9 at h 2.5, 4-5 with a D12 patch): see 'sensitivity'. The h 5 / D8 value is the softest, so conservative. Stress and screw pull-out change little.",
+  "LC1 max deflection is at the free centre rib (X -20..20) between the handle bolts; a stiff handle bracket bolted at both points would reduce it. Deflection at the handle bolts is reported separately.",
+  "LC1 outer side screws (X +/-95) and the corner screws come out in compression (the plate pries on the panel edges); the pull-out goes to the inner side screws (X +/-50) and the cradle screws.",
+  "LC2 linear bonded skid strips carry a moment couple, so many strip nodes are tensile; the 'LC2_h5_compression_only_skids' run (active set, skid bolts bilateral) shows the effect on w and stress.",
+  "LC2 peak stress sits at the ends of the skid strips (X +/-115), the root of the corner/end overhang; a beam hand check of that overhang gives the same order (~1.3 MPa), so it is not just an artefact.",
+  "w-hourglass (SRI zero-energy mode) amplitude reported per case; it stays a few % of max |w| or less."
+ ],
+ "runtime_s": 48.2
+}

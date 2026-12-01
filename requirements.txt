@@ -1,0 +1,12 @@
+# Python environment used for the ARGUS V1 CAD and analysis scripts (Python 3.12, Windows)
+cadquery==2.6.1          # 3D solids, STEP export (pulls in cadquery-ocp)
+shapely==2.2.0           # 2D part outlines, cutouts, web checks (Rev C/D/E)
+ezdxf==1.4.4             # 1:1 DXF export for the router / SolidWorks
+numpy==2.5.3             # plate FE solver, allocation matrices
+matplotlib==3.11.1       # drawing sheets, plots
+playwright==1.62.0       # headless screenshots of the 3D viewers (render_revE_iso.py)
+pymupdf                  # PDF assembly / page renders
+python-docx              # md_to_docx.py and report exports
+openpyxl                 # hydrostatics template, T200 performance data
+scipy                    # Planning/Propulsion_Kickoff verify_engineering.py
+pillow                   # image handling

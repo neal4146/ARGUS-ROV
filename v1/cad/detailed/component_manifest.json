@@ -1,0 +1,7029 @@
+[
+  {
+    "name": "P1_BottomPlate",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.9766923227681514,
+    "mass_included_in": null,
+    "bbox": [
+      -185.0,
+      0.0,
+      -130.0,
+      185.0,
+      12.7,
+      130.0
+    ],
+    "volume_mm3": 1022714.4741027764,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P2_TopPlate",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.9929658772880994,
+    "mass_included_in": null,
+    "bbox": [
+      -185.0,
+      252.69999999999993,
+      -130.0,
+      185.0,
+      265.4,
+      130.0
+    ],
+    "volume_mm3": 1039754.8453278528,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P3_SidePanel_Starboard",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.5944743307082195,
+    "mass_included_in": null,
+    "bbox": [
+      -125.0,
+      12.7,
+      117.3,
+      125.0,
+      252.7,
+      130.0
+    ],
+    "volume_mm3": 622486.2101656749,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P3_SidePanel_Port",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.5944743307082195,
+    "mass_included_in": null,
+    "bbox": [
+      -125.0,
+      12.7,
+      -130.0,
+      125.0,
+      252.7,
+      -117.3
+    ],
+    "volume_mm3": 622486.2101656749,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P4_CornerPanel_FS",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.14376492410775638,
+    "mass_included_in": null,
+    "bbox": [
+      133.34207434926716,
+      12.7,
+      78.34207434926716,
+      177.6776695296637,
+      252.7,
+      122.67766952966369
+    ],
+    "volume_mm3": 150539.18754738886,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P4_CornerPanel_FP",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.1437649241077564,
+    "mass_included_in": null,
+    "bbox": [
+      133.34207434926716,
+      12.7,
+      -122.67766952966369,
+      177.6776695296637,
+      252.7,
+      -78.34207434926716
+    ],
+    "volume_mm3": 150539.1875473889,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P4_CornerPanel_RS",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.14376492410775638,
+    "mass_included_in": null,
+    "bbox": [
+      -177.6776695296637,
+      12.7,
+      78.34207434926716,
+      -133.34207434926716,
+      252.7,
+      122.67766952966369
+    ],
+    "volume_mm3": 150539.18754738886,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P4_CornerPanel_RP",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.14376492410775638,
+    "mass_included_in": null,
+    "bbox": [
+      -177.6776695296637,
+      12.7,
+      -122.67766952966369,
+      -133.34207434926716,
+      252.7,
+      -78.34207434926716
+    ],
+    "volume_mm3": 150539.18754738886,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P5_Bulkhead_Fore",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.45764889915975315,
+    "mass_included_in": null,
+    "bbox": [
+      83.65,
+      12.7,
+      -117.3,
+      96.35,
+      252.7,
+      117.3
+    ],
+    "volume_mm3": 479213.5069735635,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P5_Bulkhead_Aft",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.45764889915975315,
+    "mass_included_in": null,
+    "bbox": [
+      -96.35,
+      12.7,
+      -117.3,
+      -83.65,
+      252.7,
+      117.3
+    ],
+    "volume_mm3": 479213.5069735635,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P6_Foam_Fore",
+    "material": "foam",
+    "group": "buoyancy",
+    "mass_kg": 0.1556448702685877,
+    "mass_included_in": null,
+    "bbox": [
+      30.0,
+      265.4,
+      -115.0,
+      148.00000000000045,
+      295.4,
+      115.0
+    ],
+    "volume_mm3": 810650.3659822277,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P6_Foam_Aft",
+    "material": "foam",
+    "group": "buoyancy",
+    "mass_kg": 0.1556448702685879,
+    "mass_included_in": null,
+    "bbox": [
+      -148.00000000000045,
+      265.4,
+      -115.00000000000057,
+      -30.0,
+      295.4,
+      115.00000000000057
+    ],
+    "volume_mm3": 810650.3659822287,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P7_Ballast_Starboard",
+    "material": "lead",
+    "group": "ballast",
+    "mass_kg": 0.3033148042114806,
+    "mass_included_in": null,
+    "bbox": [
+      -25.0,
+      12.7,
+      72.5,
+      25.0,
+      34.7,
+      97.5
+    ],
+    "volume_mm3": 26747.337232052967,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P9_Skid_Starboard",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.04807858546672996,
+    "mass_included_in": null,
+    "bbox": [
+      -115.0,
+      -12.7,
+      96.0,
+      115.0,
+      0.0,
+      114.0
+    ],
+    "volume_mm3": 50344.068551549695,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P7_Ballast_Port",
+    "material": "lead",
+    "group": "ballast",
+    "mass_kg": 0.3033148042114806,
+    "mass_included_in": null,
+    "bbox": [
+      -25.0,
+      12.7,
+      -97.5,
+      25.0,
+      34.7,
+      -72.5
+    ],
+    "volume_mm3": 26747.337232052967,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P9_Skid_Port",
+    "material": "HDPE",
+    "group": "frame",
+    "mass_kg": 0.04807858546672996,
+    "mass_included_in": null,
+    "bbox": [
+      -115.0,
+      -12.7,
+      -114.0,
+      115.0,
+      0.0,
+      -96.0
+    ],
+    "volume_mm3": 50344.068551549695,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "P8_FormedHandle",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.1565544785388615,
+    "mass_included_in": null,
+    "bbox": [
+      -12.0,
+      265.4,
+      -77.0,
+      12.0,
+      305.4000001,
+      77.0
+    ],
+    "volume_mm3": 19569.309817357687,
+    "source": "Proposed formed handle; strength rating not established"
+  },
+  {
+    "name": "M1_FP_T200_StatorBase",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      173.4289755442563,
+      89.01223361834619,
+      -160.86748901202535,
+      243.04723437928791,
+      176.3877663816538,
+      -91.24923017699373
+    ],
+    "volume_mm3": 47705.43866370388,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_BaseInsert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      222.08523154982086,
+      114.3365307202134,
+      -112.21123300646079,
+      229.65127430851692,
+      119.31346927978657,
+      -104.64519024776473
+    ],
+    "volume_mm3": 73.64506853541833,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_BaseInsert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      222.08523154982086,
+      146.0865307202134,
+      -112.21123300646079,
+      229.65127430851692,
+      151.06346927978657,
+      -104.64519024776473
+    ],
+    "volume_mm3": 73.64506853541818,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_PottedStator",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      190.04826910890088,
+      118.24999999999999,
+      -144.24819544738082,
+      247.194445454623,
+      147.14999999999998,
+      -92.57999388671774
+    ],
+    "volume_mm3": 13689.072693379181,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_Retainer",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      224.5516114725974,
+      117.78885139181934,
+      -124.83190266445158,
+      234.98874412028627,
+      147.59341174372287,
+      -114.39477001676266
+    ],
+    "volume_mm3": 316.54261133831596,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_DuctAndFoot",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      149.91367769386406,
+      84.39644976975237,
+      -183.5748696428546,
+      247.36288940059848,
+      181.0035502302522,
+      -86.93357515568114
+    ],
+    "volume_mm3": 97228.80533585986,
+    "source": "Manufacturer T200.STEP; placed cylindrical boundary wires healed"
+  },
+  {
+    "name": "M1_FP_T200_M3Insert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      158.37365430327094,
+      120.71919502847679,
+      -110.86898638384834,
+      165.86898638384835,
+      125.68080497152319,
+      -103.37365430327095
+    ],
+    "volume_mm3": 64.12333496928547,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_M3Insert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      165.0911687245431,
+      130.21919502847678,
+      -104.15147196257614,
+      172.58650080512055,
+      135.1808049715232,
+      -96.65613988199875
+    ],
+    "volume_mm3": 64.1233349692855,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_M3Insert_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      158.37365430327094,
+      139.71919502847678,
+      -110.86898638384834,
+      165.86898638384835,
+      144.6808049715232,
+      -103.37365430327095
+    ],
+    "volume_mm3": 64.12333496928548,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_M3Insert_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      151.6561398819987,
+      130.21919502847678,
+      -117.58650080512054,
+      159.15147196257615,
+      135.1808049715232,
+      -110.09116872454315
+    ],
+    "volume_mm3": 64.12333496928545,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_M6Insert",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      156.47982386419164,
+      126.95773124347352,
+      -114.17703038530072,
+      169.17703024953624,
+      138.44226875652646,
+      -101.47982399995614
+    ],
+    "volume_mm3": 355.25694610486687,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_NoseCone",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      214.1093726150786,
+      112.6974999,
+      -120.36349418218362,
+      249.70471019412577,
+      152.70250009999998,
+      -84.59175436215591
+    ],
+    "volume_mm3": 4554.479332503918,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_NoseScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      219.8588658303476,
+      130.6999999,
+      -108.74354231016851,
+      224.6280159289076,
+      134.70000009999998,
+      -103.92400003161819
+    ],
+    "volume_mm3": 31.129420602952102,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_Propeller",
+    "material": "PC",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      174.89381692057515,
+      102.61673002293125,
+      -158.47892301788897,
+      230.46621487383445,
+      170.78465156459848,
+      -103.83024968244725
+    ],
+    "volume_mm3": 8326.455716342965,
+    "source": "Manufacturer T200.STEP; repaired blade topology",
+    "volume_integration_tolerance": 1e-08
+  },
+  {
+    "name": "M1_FP_T200_PropellerScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      186.00019897911196,
+      129.8499999,
+      -134.82588139556597,
+      192.69363128302095,
+      135.55000009999998,
+      -128.13244909165698
+    ],
+    "volume_mm3": 54.53935702763141,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_CoreScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      223.91195798597167,
+      145.82500000000005,
+      -110.42207481244408,
+      234.17675760811045,
+      151.3250000000001,
+      -100.1197069481711
+    ],
+    "volume_mm3": 104.56025926472601,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_CoreScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      223.89348155291532,
+      114.07499999999989,
+      -110.39588216924362,
+      234.1767576081105,
+      119.5749999999999,
+      -100.11970694817114
+    ],
+    "volume_mm3": 104.56025926472604,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_DuctScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      173.1953634398345,
+      129.95,
+      -99.54900037934235,
+      184.42209790473328,
+      135.45,
+      -88.32226591444353
+    ],
+    "volume_mm3": 61.674945513171465,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_DuctScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      206.83478104083633,
+      167.68839129022697,
+      -127.46168351544537,
+      212.33478104083633,
+      180.688391490227,
+      -121.96168351544537
+    ],
+    "volume_mm3": 61.674945513171544,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_DuctScrew_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      234.23550719446416,
+      129.95,
+      -160.589144133972,
+      245.46224165936297,
+      135.45,
+      -149.3624096690732
+    ],
+    "volume_mm3": 61.674945513171515,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_T200_DuctScrew_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M1_FP",
+    "bbox": [
+      206.8347810408363,
+      84.71160850977299,
+      -127.46168351544537,
+      212.3347810408363,
+      97.71160870977297,
+      -121.96168351544537
+    ],
+    "volume_mm3": 61.674945513171515,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M1_FP_MountWasher_0",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828553,
+    "mass_included_in": null,
+    "bbox": [
+      145.6457323419131,
+      126.69999999999999,
+      -100.26238456605013,
+      155.26238456605014,
+      138.7,
+      -90.64573234191307
+    ],
+    "volume_mm3": 129.48388281035693,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M1_FP_MountScrew_0_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0061125681233305754,
+    "mass_included_in": null,
+    "bbox": [
+      143.98758469671802,
+      127.44999999999999,
+      -110.72756492761104,
+      165.72756492761107,
+      137.95,
+      -88.98758479671798
+    ],
+    "volume_mm3": 764.0710154163219,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M1_FP_MountWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314078,
+    "mass_included_in": null,
+    "bbox": [
+      154.90883117545687,
+      129.2,
+      -91.77710319181158,
+      160.21213203435596,
+      136.2,
+      -86.47380233291246
+    ],
+    "volume_mm3": 15.221016406642597,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M1_FP_MountScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      154.34669904110092,
+      129.85,
+      -102.50744859631743,
+      170.94247743886186,
+      135.55000009999998,
+      -85.9116702985565
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M1_FP_MountWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314078,
+    "mass_included_in": null,
+    "bbox": [
+      141.47380233291247,
+      129.2,
+      -105.21213203435597,
+      146.77710319181156,
+      136.2,
+      -99.90883117545685
+    ],
+    "volume_mm3": 15.221016406642597,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M1_FP_MountScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210666,
+    "mass_included_in": null,
+    "bbox": [
+      140.9116701985565,
+      129.85,
+      -115.94247743886184,
+      157.50744859631743,
+      135.55000009999998,
+      -99.34669914110091
+    ],
+    "volume_mm3": 151.8835113276333,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M1_FP_MountWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314072,
+    "mass_included_in": null,
+    "bbox": [
+      148.19131675418467,
+      119.69999999999999,
+      -98.49461761308378,
+      153.49461761308376,
+      126.69999999999999,
+      -93.19131675418465
+    ],
+    "volume_mm3": 15.221016406642592,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M1_FP_MountScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      147.62918461982872,
+      120.3499999,
+      -109.22496301758964,
+      164.22496301758966,
+      126.04999999999998,
+      -92.62918471982871
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M1_FP_MountWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314078,
+    "mass_included_in": null,
+    "bbox": [
+      148.19131675418467,
+      138.7,
+      -98.49461761308378,
+      153.49461761308376,
+      145.7,
+      -93.19131675418465
+    ],
+    "volume_mm3": 15.221016406642597,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M1_FP_MountScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      147.62918461982872,
+      139.3499999,
+      -109.22496301758964,
+      164.22496301758966,
+      145.04999999999998,
+      -92.62918471982871
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M2_FS_T200_StatorBase",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      173.4289755442563,
+      89.01223361834619,
+      91.24923017699373,
+      243.04723437928791,
+      176.3877663816538,
+      160.86748901202535
+    ],
+    "volume_mm3": 47705.43866370385,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_BaseInsert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      222.08523154982086,
+      146.0865307202134,
+      104.64519024776473,
+      229.65127430851692,
+      151.06346927978657,
+      112.21123300646079
+    ],
+    "volume_mm3": 73.64506853541815,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_BaseInsert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      222.08523154982086,
+      114.3365307202134,
+      104.64519024776473,
+      229.65127430851692,
+      119.31346927978657,
+      112.21123300646079
+    ],
+    "volume_mm3": 73.64506853541823,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_PottedStator",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      190.04826910890088,
+      118.24999999999999,
+      92.57999388671774,
+      247.194445454623,
+      147.15000009999997,
+      144.24819544738082
+    ],
+    "volume_mm3": 13689.07269337918,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_Retainer",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      224.5516114725974,
+      117.80658825627712,
+      114.39477001676266,
+      234.98874412028627,
+      147.61114860818066,
+      124.83190266445158
+    ],
+    "volume_mm3": 316.5426113383162,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_DuctAndFoot",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      149.91367769386406,
+      84.39644976974007,
+      86.93357515568131,
+      247.36288940059853,
+      180.97598359205,
+      183.5748696428823
+    ],
+    "volume_mm3": 97228.81288972491,
+    "source": "Manufacturer T200.STEP; mounting rotation baked through standalone STEP pcurve normalization"
+  },
+  {
+    "name": "M2_FS_T200_M3Insert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      158.37365430327094,
+      139.71919502847678,
+      103.37365430327095,
+      165.86898638384835,
+      144.6808049715232,
+      110.86898638384834
+    ],
+    "volume_mm3": 64.12333496928554,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_M3Insert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      165.0911687245431,
+      130.21919502847678,
+      96.65613988199875,
+      172.58650080512055,
+      135.1808049715232,
+      104.15147196257614
+    ],
+    "volume_mm3": 64.12333496928558,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_M3Insert_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      158.37365430327094,
+      120.71919502847679,
+      103.37365430327095,
+      165.86898638384835,
+      125.68080497152319,
+      110.86898638384834
+    ],
+    "volume_mm3": 64.12333496928555,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_M3Insert_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      151.6561398819987,
+      130.21919502847678,
+      110.09116872454315,
+      159.15147196257615,
+      135.1808049715232,
+      117.58650080512054
+    ],
+    "volume_mm3": 64.12333496928554,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_M6Insert",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      156.47982386419164,
+      126.95773124347352,
+      101.47982399995614,
+      169.17703024953624,
+      138.44226875652646,
+      114.17703038530072
+    ],
+    "volume_mm3": 355.2569461048671,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_NoseCone",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      214.1093726150786,
+      112.6974999,
+      84.59175436215591,
+      249.70471019412577,
+      152.70250009999998,
+      120.36349418218362
+    ],
+    "volume_mm3": 4554.479332503922,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_NoseScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      219.8588658303476,
+      130.6999999,
+      103.92400003161819,
+      224.6280159289076,
+      134.70000009999998,
+      108.74354231016851
+    ],
+    "volume_mm3": 31.12942060295211,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_Propeller",
+    "material": "PC",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      174.89381692057515,
+      94.6153484354015,
+      103.83024968244725,
+      230.46621487383445,
+      162.78326997706873,
+      158.47892301788897
+    ],
+    "volume_mm3": 8326.455716342965,
+    "source": "Manufacturer T200.STEP; repaired blade topology",
+    "volume_integration_tolerance": 1e-08
+  },
+  {
+    "name": "M2_FS_T200_PropellerScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      186.00019897911196,
+      129.8499999,
+      128.13244909165698,
+      192.69363128302095,
+      135.55000009999998,
+      134.82588139556597
+    ],
+    "volume_mm3": 54.5393570276314,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_CoreScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      223.91195798597167,
+      114.07499999999987,
+      100.1197069481711,
+      234.17675760811045,
+      119.57499999999993,
+      110.42207481244408
+    ],
+    "volume_mm3": 104.560259264726,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_CoreScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      223.89348155291532,
+      145.82500000000007,
+      100.11970694817114,
+      234.1767576081105,
+      151.3250000000001,
+      110.39588216924362
+    ],
+    "volume_mm3": 104.560259264726,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_DuctScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      173.1953634398345,
+      129.95,
+      88.32226591444353,
+      184.42209790473328,
+      135.45,
+      99.54900037934235
+    ],
+    "volume_mm3": 61.6749455131715,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_DuctScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      206.83478104083633,
+      84.71160850977297,
+      121.96168351544537,
+      212.33478104083633,
+      97.71160870977297,
+      127.46168351544537
+    ],
+    "volume_mm3": 61.6749455131715,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_DuctScrew_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      234.23550719446416,
+      129.95,
+      149.3624096690732,
+      245.46224165936297,
+      135.45,
+      160.589144133972
+    ],
+    "volume_mm3": 61.674945513171494,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_T200_DuctScrew_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M2_FS",
+    "bbox": [
+      206.8347810408363,
+      167.68839129022697,
+      121.96168351544537,
+      212.3347810408363,
+      180.688391490227,
+      127.46168351544537
+    ],
+    "volume_mm3": 61.674945513171515,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M2_FS_MountWasher_0",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828553,
+    "mass_included_in": null,
+    "bbox": [
+      145.6457323419131,
+      126.69999999999999,
+      90.64573234191307,
+      155.26238456605014,
+      138.7,
+      100.26238456605013
+    ],
+    "volume_mm3": 129.48388281035693,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M2_FS_MountScrew_0_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0061125681233305754,
+    "mass_included_in": null,
+    "bbox": [
+      143.98758469671802,
+      127.44999999999999,
+      88.98758479671798,
+      165.72756492761107,
+      137.95,
+      110.72756492761104
+    ],
+    "volume_mm3": 764.0710154163219,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M2_FS_MountWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0001217681312531408,
+    "mass_included_in": null,
+    "bbox": [
+      154.90883117545687,
+      129.2,
+      86.47380233291246,
+      160.21213203435596,
+      136.2,
+      91.77710319181158
+    ],
+    "volume_mm3": 15.221016406642601,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M2_FS_MountScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      154.34669904110092,
+      129.8499999,
+      85.9116702985565,
+      170.94247743886186,
+      135.54999999999998,
+      102.50744859631743
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M2_FS_MountWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0001217681312531408,
+    "mass_included_in": null,
+    "bbox": [
+      141.47380233291247,
+      129.2,
+      99.90883117545685,
+      146.77710319181156,
+      136.2,
+      105.21213203435597
+    ],
+    "volume_mm3": 15.221016406642601,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M2_FS_MountScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210666,
+    "mass_included_in": null,
+    "bbox": [
+      140.9116701985565,
+      129.8499999,
+      99.34669914110091,
+      157.50744859631743,
+      135.54999999999998,
+      115.94247743886184
+    ],
+    "volume_mm3": 151.8835113276333,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M2_FS_MountWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0001217681312531408,
+    "mass_included_in": null,
+    "bbox": [
+      148.19131675418467,
+      138.7,
+      93.19131675418465,
+      153.49461761308376,
+      145.7,
+      98.49461761308378
+    ],
+    "volume_mm3": 15.221016406642601,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M2_FS_MountScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      147.62918461982872,
+      139.35,
+      92.62918471982871,
+      164.22496301758966,
+      145.05000009999998,
+      109.22496301758964
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M2_FS_MountWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314072,
+    "mass_included_in": null,
+    "bbox": [
+      148.19131675418467,
+      119.69999999999999,
+      93.19131675418465,
+      153.49461761308376,
+      126.69999999999999,
+      98.49461761308378
+    ],
+    "volume_mm3": 15.221016406642592,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M2_FS_MountScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      147.62918461982872,
+      120.3499999,
+      92.62918471982871,
+      164.22496301758966,
+      126.05000009999998,
+      109.22496301758964
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M3_RP_T200_StatorBase",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -215.86748901202535,
+      89.01223361834619,
+      -188.04723437928791,
+      -146.24923017699373,
+      176.3877663816538,
+      -118.4289755442563
+    ],
+    "volume_mm3": 47705.43866370388,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_BaseInsert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -167.21123300646082,
+      114.3365307202134,
+      -174.65127430851692,
+      -159.64519024776476,
+      119.31346927978657,
+      -167.08523154982086
+    ],
+    "volume_mm3": 73.6450685354183,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_BaseInsert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -167.21123300646082,
+      146.0865307202134,
+      -174.65127430851692,
+      -159.64519024776476,
+      151.06346927978657,
+      -167.08523154982086
+    ],
+    "volume_mm3": 73.64506853541815,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_PottedStator",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -199.2481954473808,
+      118.24999999999999,
+      -192.19444545462298,
+      -147.57999388671772,
+      147.14999999999998,
+      -135.04826910890085
+    ],
+    "volume_mm3": 13689.072693379185,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_Retainer",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -179.83190266445158,
+      117.78885139181934,
+      -179.98874412028627,
+      -169.39477001676266,
+      147.59341174372287,
+      -169.5516114725974
+    ],
+    "volume_mm3": 316.542611338316,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_DuctAndFoot",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -238.5748696428546,
+      84.424016407943,
+      -192.36288940056085,
+      -141.9335751556388,
+      181.0035502302522,
+      -94.91367779386
+    ],
+    "volume_mm3": 97228.81129398635,
+    "source": "Manufacturer T200.STEP; mounting rotation baked through standalone STEP pcurve normalization"
+  },
+  {
+    "name": "M3_RP_T200_M3Insert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -165.86898638384835,
+      120.71919502847679,
+      -110.86898638384834,
+      -158.37365430327094,
+      125.68080497152319,
+      -103.37365430327095
+    ],
+    "volume_mm3": 64.12333496928548,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_M3Insert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -159.15147196257615,
+      130.21919502847678,
+      -117.58650080512054,
+      -151.65613988199874,
+      135.1808049715232,
+      -110.09116872454315
+    ],
+    "volume_mm3": 64.12333496928548,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_M3Insert_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -165.86898638384835,
+      139.71919502847678,
+      -110.86898638384834,
+      -158.37365430327094,
+      144.6808049715232,
+      -103.37365430327095
+    ],
+    "volume_mm3": 64.12333496928551,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_M3Insert_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -172.58650080512055,
+      130.21919502847678,
+      -104.15147196257614,
+      -165.09116872454314,
+      135.1808049715232,
+      -96.65613988199875
+    ],
+    "volume_mm3": 64.12333496928551,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_M6Insert",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -169.17703038530072,
+      126.95773124347352,
+      -114.17703024953624,
+      -156.47982399995615,
+      138.44226875652646,
+      -101.47982386419164
+    ],
+    "volume_mm3": 355.256946104867,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_NoseCone",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -175.3634941821836,
+      112.6974999,
+      -194.70471019412577,
+      -139.5917543621559,
+      152.70250009999998,
+      -159.1093726150786
+    ],
+    "volume_mm3": 4554.479332503919,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_NoseScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -163.7435423101685,
+      130.6999999,
+      -169.6280159289076,
+      -158.9240000316182,
+      134.70000009999998,
+      -164.8588658303476
+    ],
+    "volume_mm3": 31.129420602952102,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_Propeller",
+    "material": "PC",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -213.47892301788897,
+      102.61673002293125,
+      -175.46621487383445,
+      -158.83024968244726,
+      170.78465156459848,
+      -119.89381692057513
+    ],
+    "volume_mm3": 8326.455716342965,
+    "source": "Manufacturer T200.STEP; repaired blade topology",
+    "volume_integration_tolerance": 1e-08
+  },
+  {
+    "name": "M3_RP_T200_PropellerScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -189.82588139556597,
+      129.8499999,
+      -137.69363128302095,
+      -183.13244909165695,
+      135.55000009999998,
+      -131.00019897911196
+    ],
+    "volume_mm3": 54.539357027631404,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_CoreScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -165.4220748124441,
+      145.82500000000005,
+      -179.17675760811045,
+      -155.1197069481711,
+      151.3250000000001,
+      -168.91195798597167
+    ],
+    "volume_mm3": 104.560259264726,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_CoreScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -165.3958821692436,
+      114.07499999999989,
+      -179.1767576081105,
+      -155.11970694817114,
+      119.5749999999999,
+      -168.89348155291532
+    ],
+    "volume_mm3": 104.56025926472608,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_DuctScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -154.54900037934235,
+      129.95,
+      -129.42209790473328,
+      -143.32226591444356,
+      135.45,
+      -118.19536343983448
+    ],
+    "volume_mm3": 61.6749455131715,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_DuctScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -182.46168351544537,
+      167.68839129022697,
+      -157.3347810408363,
+      -176.96168351544537,
+      180.688391490227,
+      -151.8347810408363
+    ],
+    "volume_mm3": 61.6749455131715,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_DuctScrew_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -215.589144133972,
+      129.95,
+      -190.46224165936297,
+      -204.3624096690732,
+      135.45,
+      -179.23550719446416
+    ],
+    "volume_mm3": 61.674945513171544,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_T200_DuctScrew_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M3_RP",
+    "bbox": [
+      -182.46168351544534,
+      84.71160850977299,
+      -157.33478104083628,
+      -176.96168351544534,
+      97.71160870977297,
+      -151.83478104083628
+    ],
+    "volume_mm3": 61.674945513171494,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M3_RP_MountWasher_0",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828553,
+    "mass_included_in": null,
+    "bbox": [
+      -155.26238456605014,
+      126.69999999999999,
+      -100.26238456605013,
+      -145.6457323419131,
+      138.7,
+      -90.64573234191307
+    ],
+    "volume_mm3": 129.48388281035693,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M3_RP_MountScrew_0_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0061125681233305754,
+    "mass_included_in": null,
+    "bbox": [
+      -165.72756492761107,
+      127.44999999999999,
+      -110.72756492761104,
+      -143.987584796718,
+      137.95,
+      -88.98758469671799
+    ],
+    "volume_mm3": 764.071015416322,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M3_RP_MountWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0001217681312531408,
+    "mass_included_in": null,
+    "bbox": [
+      -146.77710319181156,
+      129.2,
+      -105.21213203435597,
+      -141.47380233291247,
+      136.2,
+      -99.90883117545685
+    ],
+    "volume_mm3": 15.221016406642601,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M3_RP_MountScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.001215068090621066,
+    "mass_included_in": null,
+    "bbox": [
+      -157.5074485963174,
+      129.85,
+      -115.94247743886184,
+      -140.91167029855652,
+      135.55000009999998,
+      -99.34669904110092
+    ],
+    "volume_mm3": 151.88351132763322,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M3_RP_MountWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0001217681312531408,
+    "mass_included_in": null,
+    "bbox": [
+      -160.21213203435596,
+      129.2,
+      -91.77710319181158,
+      -154.90883117545687,
+      136.2,
+      -86.47380233291246
+    ],
+    "volume_mm3": 15.221016406642601,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M3_RP_MountScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -170.94247743886183,
+      129.8499999,
+      -102.50744859631743,
+      -154.34669914110094,
+      135.54999999999998,
+      -85.91167019855651
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M3_RP_MountWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314072,
+    "mass_included_in": null,
+    "bbox": [
+      -153.49461761308376,
+      119.69999999999999,
+      -98.49461761308378,
+      -148.19131675418467,
+      126.69999999999999,
+      -93.19131675418465
+    ],
+    "volume_mm3": 15.221016406642592,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M3_RP_MountScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -164.22496301758963,
+      120.3499999,
+      -109.22496301758964,
+      -147.62918471982874,
+      126.05000009999998,
+      -92.62918461982872
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M3_RP_MountWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0001217681312531408,
+    "mass_included_in": null,
+    "bbox": [
+      -153.49461761308376,
+      138.7,
+      -98.49461761308378,
+      -148.19131675418467,
+      145.7,
+      -93.19131675418465
+    ],
+    "volume_mm3": 15.221016406642601,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M3_RP_MountScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -164.22496301758963,
+      139.35,
+      -109.22496301758964,
+      -147.62918471982874,
+      145.05000009999998,
+      -92.62918461982872
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M4_RS_T200_StatorBase",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -215.86748901202535,
+      89.01223361834619,
+      118.4289755442563,
+      -146.24923017699373,
+      176.3877663816538,
+      188.04723437928791
+    ],
+    "volume_mm3": 47705.43866370386,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_BaseInsert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -167.21123300646082,
+      146.0865307202134,
+      167.08523154982086,
+      -159.64519024776476,
+      151.06346927978657,
+      174.65127430851692
+    ],
+    "volume_mm3": 73.6450685354182,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_BaseInsert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -167.21123300646082,
+      114.3365307202134,
+      167.08523154982086,
+      -159.64519024776476,
+      119.31346927978657,
+      174.65127430851692
+    ],
+    "volume_mm3": 73.64506853541822,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_PottedStator",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -199.2481954473808,
+      118.24999999999999,
+      135.04826910890085,
+      -147.57999388671772,
+      147.15000009999997,
+      192.19444545462298
+    ],
+    "volume_mm3": 13689.072693379183,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_Retainer",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -179.83190266445158,
+      117.80658825627712,
+      169.5516114725974,
+      -169.39477001676266,
+      147.61114860818066,
+      179.98874412028627
+    ],
+    "volume_mm3": 316.54261133831614,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_DuctAndFoot",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -238.5748696428546,
+      84.39644976974007,
+      94.913677793869,
+      -141.9335751556388,
+      180.97598359205,
+      192.36288940059848
+    ],
+    "volume_mm3": 97228.81198611317,
+    "source": "Manufacturer T200.STEP; mounting rotation baked through standalone STEP pcurve normalization"
+  },
+  {
+    "name": "M4_RS_T200_M3Insert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -165.86898638384835,
+      139.71919502847678,
+      103.37365430327095,
+      -158.37365430327094,
+      144.6808049715232,
+      110.86898638384834
+    ],
+    "volume_mm3": 64.12333496928558,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_M3Insert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -159.15147196257615,
+      130.21919502847678,
+      110.09116872454315,
+      -151.65613988199874,
+      135.1808049715232,
+      117.58650080512054
+    ],
+    "volume_mm3": 64.12333496928552,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_M3Insert_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -165.86898638384835,
+      120.71919502847679,
+      103.37365430327095,
+      -158.37365430327094,
+      125.68080497152319,
+      110.86898638384834
+    ],
+    "volume_mm3": 64.12333496928555,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_M3Insert_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -172.58650080512055,
+      130.21919502847678,
+      96.65613988199875,
+      -165.09116872454314,
+      135.1808049715232,
+      104.15147196257614
+    ],
+    "volume_mm3": 64.12333496928552,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_M6Insert",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -169.17703038530072,
+      126.95773124347352,
+      101.47982386419164,
+      -156.47982399995615,
+      138.44226875652646,
+      114.17703024953624
+    ],
+    "volume_mm3": 355.2569461048669,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_NoseCone",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -175.3634941821836,
+      112.6974999,
+      159.1093726150786,
+      -139.5917543621559,
+      152.70250009999998,
+      194.70471019412577
+    ],
+    "volume_mm3": 4554.479332503919,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_NoseScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -163.7435423101685,
+      130.6999999,
+      164.8588658303476,
+      -158.9240000316182,
+      134.70000009999998,
+      169.6280159289076
+    ],
+    "volume_mm3": 31.129420602952102,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_Propeller",
+    "material": "PC",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -213.47892301788897,
+      94.6153484354015,
+      119.89381692057513,
+      -158.83024968244726,
+      162.78326997706873,
+      175.46621487383445
+    ],
+    "volume_mm3": 8326.455716342965,
+    "source": "Manufacturer T200.STEP; repaired blade topology",
+    "volume_integration_tolerance": 1e-08
+  },
+  {
+    "name": "M4_RS_T200_PropellerScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -189.82588139556597,
+      129.8499999,
+      131.00019897911196,
+      -183.13244909165695,
+      135.55000009999998,
+      137.69363128302095
+    ],
+    "volume_mm3": 54.53935702763139,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_CoreScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -165.4220748124441,
+      114.07499999999987,
+      168.91195798597167,
+      -155.1197069481711,
+      119.57499999999993,
+      179.17675760811045
+    ],
+    "volume_mm3": 104.56025926472599,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_CoreScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -165.3958821692436,
+      145.82500000000007,
+      168.89348155291532,
+      -155.11970694817114,
+      151.3250000000001,
+      179.1767576081105
+    ],
+    "volume_mm3": 104.56025926472603,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_DuctScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -154.54900037934235,
+      129.95,
+      118.19536343983448,
+      -143.32226591444356,
+      135.45,
+      129.42209790473328
+    ],
+    "volume_mm3": 61.67494551317151,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_DuctScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -182.46168351544537,
+      84.71160850977297,
+      151.8347810408363,
+      -176.96168351544537,
+      97.71160870977297,
+      157.3347810408363
+    ],
+    "volume_mm3": 61.67494551317149,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_DuctScrew_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -215.589144133972,
+      129.95,
+      179.23550719446416,
+      -204.3624096690732,
+      135.45,
+      190.46224165936297
+    ],
+    "volume_mm3": 61.674945513171544,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_T200_DuctScrew_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M4_RS",
+    "bbox": [
+      -182.46168351544534,
+      167.68839129022697,
+      151.83478104083628,
+      -176.96168351544534,
+      180.688391490227,
+      157.33478104083628
+    ],
+    "volume_mm3": 61.67494551317151,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M4_RS_MountWasher_0",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828553,
+    "mass_included_in": null,
+    "bbox": [
+      -155.26238456605014,
+      126.69999999999999,
+      90.64573234191307,
+      -145.6457323419131,
+      138.7,
+      100.26238456605013
+    ],
+    "volume_mm3": 129.48388281035693,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M4_RS_MountScrew_0_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0061125681233305754,
+    "mass_included_in": null,
+    "bbox": [
+      -165.72756492761107,
+      127.44999999999999,
+      88.98758469671799,
+      -143.98758469671802,
+      137.95,
+      110.72756492761104
+    ],
+    "volume_mm3": 764.0710154163219,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M4_RS_MountWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314078,
+    "mass_included_in": null,
+    "bbox": [
+      -146.77710319181156,
+      129.2,
+      99.90883117545685,
+      -141.47380233291247,
+      136.2,
+      105.21213203435597
+    ],
+    "volume_mm3": 15.221016406642597,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M4_RS_MountScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -157.5074485963174,
+      129.8499999,
+      99.34669904110092,
+      -140.91167029855652,
+      135.55000009999998,
+      115.94247743886184
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M4_RS_MountWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314078,
+    "mass_included_in": null,
+    "bbox": [
+      -160.21213203435596,
+      129.2,
+      86.47380233291246,
+      -154.90883117545687,
+      136.2,
+      91.77710319181158
+    ],
+    "volume_mm3": 15.221016406642597,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M4_RS_MountScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -170.94247743886183,
+      129.8499999,
+      85.91167019855651,
+      -154.34669914110094,
+      135.55000009999998,
+      102.50744859631743
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M4_RS_MountWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314078,
+    "mass_included_in": null,
+    "bbox": [
+      -153.49461761308376,
+      138.7,
+      93.19131675418465,
+      -148.19131675418467,
+      145.7,
+      98.49461761308378
+    ],
+    "volume_mm3": 15.221016406642597,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M4_RS_MountScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -164.22496301758963,
+      139.3499999,
+      92.62918461982872,
+      -147.62918471982874,
+      145.05000009999998,
+      109.22496301758964
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M4_RS_MountWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314072,
+    "mass_included_in": null,
+    "bbox": [
+      -153.49461761308376,
+      119.69999999999999,
+      93.19131675418465,
+      -148.19131675418467,
+      126.69999999999999,
+      98.49461761308378
+    ],
+    "volume_mm3": 15.221016406642592,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M4_RS_MountScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -164.22496301758963,
+      120.3499999,
+      92.62918461982872,
+      -147.62918471982874,
+      126.05000009999998,
+      109.22496301758964
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M5_VP_T200_StatorBase",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -43.6877663816538,
+      102.74822327774798,
+      -222.6877663816538,
+      43.6877663816538,
+      148.08636904712972,
+      -135.3122336183462
+    ],
+    "volume_mm3": 47705.438663703884,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_BaseInsert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -18.36346927978659,
+      102.84822327774799,
+      -181.48846927978659,
+      -13.386530720213415,
+      108.848223477748,
+      -176.51153072021341
+    ],
+    "volume_mm3": 73.64506853541818,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_BaseInsert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      13.386530720213417,
+      102.84822327774799,
+      -181.48846927978659,
+      18.36346927978659,
+      108.848223477748,
+      -176.51153072021341
+    ],
+    "volume_mm3": 73.64506853541826,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_PottedStator",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -14.45,
+      81.748223377748,
+      -193.45,
+      14.450000000000005,
+      142.348223477748,
+      -164.54999990000002
+    ],
+    "volume_mm3": 13689.072693379183,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_Retainer",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -14.911148608180657,
+      110.248223377748,
+      -196.29832233798254,
+      14.893411743722861,
+      111.748223377748,
+      -183.03798779533386
+    ],
+    "volume_mm3": 316.54261133831596,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_DuctAndFoot",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -48.3035502302716,
+      122.85514578046971,
+      -227.30355023027155,
+      48.30355023027158,
+      190.766165477748,
+      -129.99999989999822
+    ],
+    "volume_mm3": 97228.87001930505,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_M3Insert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -11.98080497152321,
+      147.4999999,
+      -136.0000001,
+      -7.01919502847679,
+      152.5000001,
+      -129.99999883017045
+    ],
+    "volume_mm3": 64.1233349692855,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_M3Insert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -2.48080497152321,
+      137.9999999,
+      -136.0000001,
+      2.48080497152321,
+      143.0000001,
+      -129.99999883017045
+    ],
+    "volume_mm3": 64.12333496928548,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_M3Insert_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      7.01919502847679,
+      147.4999999,
+      -136.0000001,
+      11.98080497152321,
+      152.5000001,
+      -129.99999883017045
+    ],
+    "volume_mm3": 64.1233349692855,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_M3Insert_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -2.48080497152321,
+      156.9999999,
+      -136.0000001,
+      2.48080497152321,
+      162.0000001,
+      -129.99999883017045
+    ],
+    "volume_mm3": 64.12333496928551,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_M6Insert",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -5.742268756526472,
+      144.9717193587977,
+      -138.0000001,
+      5.742268756526471,
+      155.02828083320227,
+      -129.9999999
+    ],
+    "volume_mm3": 355.2569461048667,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_NoseCone",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -20.0025001,
+      77.34822327774799,
+      -198.97903841871485,
+      20.0025001,
+      102.76651615605728,
+      -159.27043202291284
+    ],
+    "volume_mm3": 4554.479332503916,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_NoseScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -2.0000001000000007,
+      104.948223277739,
+      -177.25000009999988,
+      2.0000001,
+      108.94822347773899,
+      -173.24977675411517
+    ],
+    "volume_mm3": 31.129420602952113,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_Propeller",
+    "material": "PC",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -30.083269977068753,
+      119.34822327774799,
+      -211.4365344661975,
+      38.0846515645985,
+      149.564223477748,
+      -141.25768731230224
+    ],
+    "volume_mm3": 8326.455716342965,
+    "source": "Manufacturer T200.STEP; repaired blade topology",
+    "volume_integration_tolerance": 1e-08
+  },
+  {
+    "name": "M5_VP_T200_PropellerScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -2.8500000999999906,
+      144.36422327774784,
+      -172.32500010000012,
+      2.850000100000009,
+      151.01422347774798,
+      -166.62499990000015
+    ],
+    "volume_mm3": 54.53935702763139,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_CoreScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      13.125000000000064,
+      96.57322327774844,
+      -181.74999999999997,
+      18.62500000000012,
+      107.573223477748,
+      -176.24999999999994
+    ],
+    "volume_mm3": 104.56025926472596,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_CoreScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -18.625000000000103,
+      96.57322327774844,
+      -181.75,
+      -13.125000000000089,
+      107.573223477748,
+      -176.24999999999994
+    ],
+    "volume_mm3": 104.56025926472604,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_DuctScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -2.7500000000000004,
+      126.126530164749,
+      -143.28759220180498,
+      2.75,
+      131.626530164749,
+      -130.287592001805
+    ],
+    "volume_mm3": 61.674945513171565,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_DuctScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      34.988391290227,
+      126.126530164749,
+      -181.75,
+      47.98839149022702,
+      131.626530164749,
+      -176.25
+    ],
+    "volume_mm3": 61.67494551317152,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_DuctScrew_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -2.75,
+      126.126530164749,
+      -226.98839149022697,
+      2.75,
+      131.626530164749,
+      -213.98839129022699
+    ],
+    "volume_mm3": 61.67494551317141,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_T200_DuctScrew_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M5_VP",
+    "bbox": [
+      -47.988391490227016,
+      126.126530164749,
+      -181.75,
+      -34.988391290227,
+      131.626530164749,
+      -176.25
+    ],
+    "volume_mm3": 61.67494551317153,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M5_VP_MountWasher_0",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828545,
+    "mass_included_in": null,
+    "bbox": [
+      -6.0,
+      144.0,
+      -117.3,
+      6.0,
+      156.0,
+      -115.7
+    ],
+    "volume_mm3": 129.4838828103568,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M5_VP_MountScrew_0_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.006112568123330574,
+    "mass_included_in": null,
+    "bbox": [
+      -5.25,
+      144.7499999,
+      -135.7,
+      5.25,
+      155.2500001,
+      -112.4
+    ],
+    "volume_mm3": 764.0710154163216,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M5_VP_MountWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      -3.5,
+      137.0,
+      -117.3,
+      3.5,
+      144.0,
+      -116.8
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M5_VP_MountScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      -2.85,
+      137.6499999,
+      -134.8,
+      2.8500001,
+      143.3500001,
+      -115.1499999
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M5_VP_MountWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      -3.5,
+      156.0,
+      -117.3,
+      3.5,
+      163.0,
+      -116.8
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M5_VP_MountScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      -2.85,
+      156.6499999,
+      -134.8,
+      2.8500001,
+      162.3500001,
+      -115.1499999
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M5_VP_MountWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      -13.0,
+      146.5,
+      -117.3,
+      -6.0,
+      153.5,
+      -116.8
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M5_VP_MountScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -12.35,
+      147.1499999,
+      -134.8,
+      -6.6499999,
+      152.8500001,
+      -115.1499999
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M5_VP_MountWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      6.0,
+      146.5,
+      -117.3,
+      13.0,
+      153.5,
+      -116.8
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M5_VP_MountScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      6.65,
+      147.1499999,
+      -134.8,
+      12.350000099999999,
+      152.8500001,
+      -115.1499999
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M6_VS_T200_StatorBase",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -43.6877663816538,
+      102.74822327774798,
+      135.3122336183462,
+      43.6877663816538,
+      148.08636904712972,
+      222.6877663816538
+    ],
+    "volume_mm3": 47705.438663703884,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_BaseInsert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      13.386530720213415,
+      102.84822327774799,
+      176.51153072021341,
+      18.36346927978659,
+      108.848223477748,
+      181.48846927978659
+    ],
+    "volume_mm3": 73.64506853541818,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_BaseInsert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -18.36346927978659,
+      102.84822327774799,
+      176.51153072021341,
+      -13.386530720213417,
+      108.848223477748,
+      181.48846927978659
+    ],
+    "volume_mm3": 73.64506853541826,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_PottedStator",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -14.450000000000005,
+      81.748223377748,
+      164.54999990000002,
+      14.45,
+      142.348223377748,
+      193.45
+    ],
+    "volume_mm3": 13689.072693379183,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_Retainer",
+    "material": "motor",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -14.893411743722861,
+      110.248223377748,
+      183.03798779533386,
+      14.911148608180657,
+      111.748223377748,
+      196.29832233798254
+    ],
+    "volume_mm3": 316.54261133831596,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_DuctAndFoot",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -48.30355023027158,
+      122.85514578046971,
+      129.99999989999822,
+      48.3035502302716,
+      190.766165477748,
+      227.30355023027155
+    ],
+    "volume_mm3": 97228.87001930505,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_M3Insert_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      7.01919502847679,
+      147.4999999,
+      129.99999883017045,
+      11.98080497152321,
+      152.5000001,
+      136.0000001
+    ],
+    "volume_mm3": 64.1233349692855,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_M3Insert_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -2.48080497152321,
+      137.9999999,
+      129.99999883017045,
+      2.48080497152321,
+      143.0000001,
+      136.0000001
+    ],
+    "volume_mm3": 64.12333496928548,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_M3Insert_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -11.98080497152321,
+      147.4999999,
+      129.99999883017045,
+      -7.01919502847679,
+      152.5000001,
+      136.0000001
+    ],
+    "volume_mm3": 64.1233349692855,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_M3Insert_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -2.48080497152321,
+      156.9999999,
+      129.99999883017045,
+      2.48080497152321,
+      162.0000001,
+      136.0000001
+    ],
+    "volume_mm3": 64.12333496928551,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_M6Insert",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -5.742268756526471,
+      144.9717193587977,
+      129.9999999,
+      5.742268756526472,
+      155.02828083320227,
+      138.0000001
+    ],
+    "volume_mm3": 355.2569461048667,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_NoseCone",
+    "material": "PCGF",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -20.0025001,
+      77.34822327774799,
+      159.27043202291284,
+      20.0025001,
+      102.76651615605728,
+      198.97903841871485
+    ],
+    "volume_mm3": 4554.479332503916,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_NoseScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -2.0000001,
+      104.948223277739,
+      173.24977675411517,
+      2.0000001000000007,
+      108.94822347773899,
+      177.25000009999988
+    ],
+    "volume_mm3": 31.129420602952113,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_Propeller",
+    "material": "PC",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -38.0846515645985,
+      119.34822327774799,
+      141.25768731230224,
+      30.083269977068753,
+      149.564223477748,
+      211.4365344661975
+    ],
+    "volume_mm3": 8326.455716342965,
+    "source": "Manufacturer T200.STEP; repaired blade topology",
+    "volume_integration_tolerance": 1e-08
+  },
+  {
+    "name": "M6_VS_T200_PropellerScrew",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -2.850000100000009,
+      144.36422327774784,
+      166.62499990000015,
+      2.8500000999999906,
+      151.01422347774798,
+      172.32500010000012
+    ],
+    "volume_mm3": 54.53935702763139,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_CoreScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -18.62500000000012,
+      96.57322327774844,
+      176.24999999999994,
+      -13.125000000000064,
+      107.573223477748,
+      181.74999999999997
+    ],
+    "volume_mm3": 104.56025926472596,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_CoreScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      13.125000000000089,
+      96.57322327774844,
+      176.24999999999994,
+      18.625000000000103,
+      107.573223477748,
+      181.75
+    ],
+    "volume_mm3": 104.56025926472604,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_DuctScrew_1",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -2.75,
+      126.126530164749,
+      130.287592001805,
+      2.7500000000000004,
+      131.626530164749,
+      143.28759220180498
+    ],
+    "volume_mm3": 61.674945513171565,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_DuctScrew_2",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -47.98839149022702,
+      126.126530164749,
+      176.25,
+      -34.988391290227,
+      131.626530164749,
+      181.75
+    ],
+    "volume_mm3": 61.67494551317152,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_DuctScrew_3",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      -2.75,
+      126.126530164749,
+      213.98839129022699,
+      2.75,
+      131.626530164749,
+      226.98839149022697
+    ],
+    "volume_mm3": 61.67494551317141,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_T200_DuctScrew_4",
+    "material": "SS316",
+    "group": "thrusters",
+    "mass_kg": null,
+    "mass_included_in": "M6_VS",
+    "bbox": [
+      34.988391290227,
+      126.126530164749,
+      176.25,
+      47.988391490227016,
+      131.626530164749,
+      181.75
+    ],
+    "volume_mm3": 61.67494551317153,
+    "source": "Manufacturer T200.STEP"
+  },
+  {
+    "name": "M6_VS_MountWasher_0",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828545,
+    "mass_included_in": null,
+    "bbox": [
+      -6.0,
+      144.0,
+      115.7,
+      6.0,
+      156.0,
+      117.3
+    ],
+    "volume_mm3": 129.4838828103568,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M6_VS_MountScrew_0_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.006112568123330574,
+    "mass_included_in": null,
+    "bbox": [
+      -5.2500001,
+      144.7499999,
+      112.4,
+      5.25,
+      155.2500001,
+      135.7
+    ],
+    "volume_mm3": 764.0710154163216,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M6_VS_MountWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      -3.5,
+      137.0,
+      116.8,
+      3.5,
+      144.0,
+      117.3
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M6_VS_MountScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      -2.85,
+      137.6499999,
+      115.1499999,
+      2.8500001,
+      143.3500001,
+      134.8
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M6_VS_MountWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      -3.5,
+      156.0,
+      116.8,
+      3.5,
+      163.0,
+      117.3
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M6_VS_MountScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210663,
+    "mass_included_in": null,
+    "bbox": [
+      -2.85,
+      156.6499999,
+      115.1499999,
+      2.8500001,
+      162.3500001,
+      134.8
+    ],
+    "volume_mm3": 151.88351132763327,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M6_VS_MountWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      6.0,
+      146.5,
+      116.8,
+      13.0,
+      153.5,
+      117.3
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M6_VS_MountScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      6.65,
+      147.1499999,
+      115.1499999,
+      12.350000099999999,
+      152.8500001,
+      134.8
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "M6_VS_MountWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00012176813125314041,
+    "mass_included_in": null,
+    "bbox": [
+      -13.0,
+      146.5,
+      116.8,
+      -6.0,
+      153.5,
+      117.3
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "M6_VS_MountScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0012150680906210661,
+    "mass_included_in": null,
+    "bbox": [
+      -12.35,
+      147.1499999,
+      115.1499999,
+      -6.6499999,
+      152.8500001,
+      134.8
+    ],
+    "volume_mm3": 151.88351132763324,
+    "source": "316 SS nominal fastener; cosmetic root threads"
+  },
+  {
+    "name": "E4_AcrylicTube_300",
+    "material": "acrylic",
+    "group": "electronics_housing",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -153.3500001,
+      129.84999989999994,
+      -57.15000010000003,
+      146.65000010000003,
+      244.1500001,
+      57.15000010000003
+    ],
+    "volume_mm3": 621981.5172093639,
+    "source": "WTE4_ACRYLIC_TUBES_BR-101052-XXX/BR-101052-300_RevB.STEP"
+  },
+  {
+    "name": "E4_Front_LockingFlange",
+    "material": "aluminum",
+    "group": "electronics_housing",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      127.5499999,
+      129.8499999,
+      -57.15,
+      154.55000010000003,
+      244.15,
+      57.15
+    ],
+    "volume_mm3": 38702.61559600206,
+    "source": "WTE4_FLANGE_RAILS_BR-100665/BR-101040_RevC.step"
+  },
+  {
+    "name": "E4_Rear_LockingFlange",
+    "material": "aluminum",
+    "group": "electronics_housing",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -161.25000010000002,
+      129.85,
+      -57.15,
+      -134.2499999,
+      244.1500001,
+      57.15
+    ],
+    "volume_mm3": 38702.61559600208,
+    "source": "WTE4_FLANGE_RAILS_BR-100665/BR-101040_RevC.step"
+  },
+  {
+    "name": "E4_Front_EndCap",
+    "material": "acrylic",
+    "group": "electronics_housing",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      154.55,
+      129.85000000000002,
+      -60.15,
+      167.25,
+      244.14999999999998,
+      60.15
+    ],
+    "volume_mm3": 132198.10140202928,
+    "source": "WTE4_END_CAP_ACRYLIC_BLANK_BR-102993-998/WTE4-P-END-CAP-BLANK-R1.step"
+  },
+  {
+    "name": "E4_front_CapScrew_1_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      149.75,
+      211.1499999,
+      -49.61537,
+      169.4000001,
+      216.8500001,
+      -43.915369899999995
+    ],
+    "volume_mm3": 151.88351132763322,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      167.25,
+      210.5,
+      -50.26537,
+      167.75,
+      217.5,
+      -43.26537
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapScrew_2_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      149.75,
+      157.1499999,
+      -49.61537,
+      169.4000001,
+      162.8500001,
+      -43.915369899999995
+    ],
+    "volume_mm3": 151.88351132763322,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      167.25,
+      156.5,
+      -50.26537,
+      167.75,
+      163.5,
+      -43.26537
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapScrew_3_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      149.75,
+      238.1499999,
+      -2.85,
+      169.4000001,
+      243.8500001,
+      2.8500001
+    ],
+    "volume_mm3": 151.88351132763322,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      167.25,
+      237.5,
+      -3.5,
+      167.75,
+      244.5,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapScrew_4_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      149.75,
+      130.1499999,
+      -2.85,
+      169.4000001,
+      135.8500001,
+      2.8500001
+    ],
+    "volume_mm3": 151.88351132763322,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      167.25,
+      129.5,
+      -3.5,
+      167.75,
+      136.5,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapScrew_5_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      149.75,
+      211.1499999,
+      43.915369999999996,
+      169.4000001,
+      216.8500001,
+      49.6153701
+    ],
+    "volume_mm3": 151.8835113276332,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapWasher_5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      167.25,
+      210.5,
+      43.26537,
+      167.75,
+      217.5,
+      50.26537
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapScrew_6_M3x18",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      149.75,
+      157.1499999,
+      43.915369999999996,
+      169.4000001,
+      162.8500001,
+      49.6153701
+    ],
+    "volume_mm3": 151.8835113276332,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_front_CapWasher_6",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      167.25,
+      156.5,
+      43.26537,
+      167.75,
+      163.5,
+      50.26537
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_Rear_EndCap",
+    "material": "aluminum",
+    "group": "electronics_housing",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.25,
+      129.85000000000002,
+      -60.15,
+      -157.25,
+      244.14999999999998,
+      60.15
+    ],
+    "volume_mm3": 63896.02348971999,
+    "source": "WTE4_END_CAP_18xM10_BR-102993-003/WTE4-M-END-CAP-18-HOLE-R2.STEP"
+  },
+  {
+    "name": "E4_rear_CapScrew_1_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -169.4000001,
+      157.1624999,
+      -49.593720000000005,
+      -155.75,
+      162.86250009999998,
+      -43.8937199
+    ],
+    "volume_mm3": 107.56015502492072,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.75,
+      156.5125,
+      -50.24372,
+      -167.25,
+      163.5125,
+      -43.24372
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapScrew_2_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -169.4000001,
+      211.13749990000002,
+      -49.593720000000005,
+      -155.75,
+      216.8375001,
+      -43.8937199
+    ],
+    "volume_mm3": 107.56015502492073,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.75,
+      210.4875,
+      -50.24372,
+      -167.25,
+      217.4875,
+      -43.24372
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapScrew_3_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -169.4000001,
+      130.17499990000002,
+      -2.85,
+      -155.75,
+      135.8750001,
+      2.8500001
+    ],
+    "volume_mm3": 107.56015502492072,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.75,
+      129.525,
+      -3.5,
+      -167.25,
+      136.525,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapScrew_4_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -169.4000001,
+      238.1249999,
+      -2.85,
+      -155.75,
+      243.82500009999998,
+      2.8500001
+    ],
+    "volume_mm3": 107.56015502492073,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.75,
+      237.475,
+      -3.5,
+      -167.25,
+      244.475,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642555,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapScrew_5_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -169.4000001,
+      157.1624999,
+      43.89372,
+      -155.75,
+      162.86250009999998,
+      49.593720100000006
+    ],
+    "volume_mm3": 107.56015502492073,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapWasher_5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.75,
+      156.5125,
+      43.24372,
+      -167.25,
+      163.5125,
+      50.24372
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapScrew_6_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -169.4000001,
+      211.13749990000002,
+      43.89372,
+      -155.75,
+      216.8375001,
+      49.593720100000006
+    ],
+    "volume_mm3": 107.56015502492073,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_rear_CapWasher_6",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -167.75,
+      210.4875,
+      43.24372,
+      -167.25,
+      217.4875,
+      50.24372
+    ],
+    "volume_mm3": 15.221016406642551,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_BulkheadLiner_Aft",
+    "material": "neoprene",
+    "group": "liners",
+    "mass_kg": 0.007661928778711581,
+    "mass_included_in": null,
+    "bbox": [
+      -96.35,
+      128.5,
+      -58.5,
+      -83.64999999999999,
+      245.5,
+      58.5
+    ],
+    "volume_mm3": 6229.210389196407,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_BulkheadLiner_Fore",
+    "material": "neoprene",
+    "group": "liners",
+    "mass_kg": 0.007661928778711581,
+    "mass_included_in": null,
+    "bbox": [
+      83.65,
+      128.5,
+      -58.5,
+      96.35000000000001,
+      245.5,
+      58.5
+    ],
+    "volume_mm3": 6229.210389196407,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_AcrylicTube_300",
+    "material": "acrylic",
+    "group": "battery_housing",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -151.5000001,
+      22.54999989999994,
+      -44.45000010000003,
+      148.5000001,
+      111.4500001,
+      44.45000010000003
+    ],
+    "volume_mm3": 467090.6131287408,
+    "source": "WTE3_ACRYLIC_TUBES_BR-102649-XXX/BR-102649-300_RevA.STEP"
+  },
+  {
+    "name": "E3_Front_LockingFlange",
+    "material": "aluminum",
+    "group": "battery_housing",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      129.3999999,
+      22.549999899999996,
+      -44.45,
+      156.40000010000003,
+      111.45,
+      44.45
+    ],
+    "volume_mm3": 29238.984431770914,
+    "source": "WTE3_FLANGE_RAILS_BR-100647/BR-100416_RevC.step"
+  },
+  {
+    "name": "E3_Rear_LockingFlange",
+    "material": "aluminum",
+    "group": "battery_housing",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -159.40000010000003,
+      22.549999999999997,
+      -44.45,
+      -132.3999999,
+      111.4500001,
+      44.45
+    ],
+    "volume_mm3": 29238.984431770903,
+    "source": "WTE3_FLANGE_RAILS_BR-100647/BR-100416_RevC.step"
+  },
+  {
+    "name": "E3_Front_EndCap",
+    "material": "acrylic",
+    "group": "battery_housing",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      156.4,
+      22.550000000000004,
+      -47.449999999999996,
+      165.4,
+      111.44999999999999,
+      47.449999999999996
+    ],
+    "volume_mm3": 56644.19805843967,
+    "source": "WTE3_END_CAP_ACRYLIC_BLANK_BR-100949-998/WTE3-P-END-CAP-R1.STEP"
+  },
+  {
+    "name": "E3_front_CapScrew_1_M3x16",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      149.9,
+      84.78749990000001,
+      -38.5952,
+      167.5500001,
+      90.48750009999999,
+      -32.895199899999994
+    ],
+    "volume_mm3": 133.10326679401427,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      165.4,
+      84.1375,
+      -39.2452,
+      165.9,
+      91.1375,
+      -32.2452
+    ],
+    "volume_mm3": 15.22101640664254,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapScrew_2_M3x16",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      149.9,
+      43.512499899999995,
+      -38.5952,
+      167.5500001,
+      49.2125001,
+      -32.895199899999994
+    ],
+    "volume_mm3": 133.10326679401425,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      165.4,
+      42.8625,
+      -39.2452,
+      165.9,
+      49.8625,
+      -32.2452
+    ],
+    "volume_mm3": 15.22101640664254,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapScrew_3_M3x16",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      149.9,
+      105.42499990000002,
+      -2.85,
+      167.5500001,
+      111.1250001,
+      2.8500001
+    ],
+    "volume_mm3": 133.10326679401425,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      165.4,
+      104.775,
+      -3.5,
+      165.9,
+      111.775,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642542,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapScrew_4_M3x16",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      149.9,
+      22.8749999,
+      -2.85,
+      167.5500001,
+      28.575000100000004,
+      2.8500001
+    ],
+    "volume_mm3": 133.10326679401422,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      165.4,
+      22.225,
+      -3.5,
+      165.9,
+      29.225,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642548,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapScrew_5_M3x16",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      149.9,
+      84.78749990000001,
+      32.895199999999996,
+      167.5500001,
+      90.48750009999999,
+      38.5952001
+    ],
+    "volume_mm3": 133.10326679401427,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapWasher_5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      165.4,
+      84.1375,
+      32.2452,
+      165.9,
+      91.1375,
+      39.2452
+    ],
+    "volume_mm3": 15.22101640664254,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapScrew_6_M3x16",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      149.9,
+      43.512499899999995,
+      32.895199999999996,
+      167.5500001,
+      49.2125001,
+      38.5952001
+    ],
+    "volume_mm3": 133.10326679401425,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_front_CapWasher_6",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      165.4,
+      42.8625,
+      32.2452,
+      165.9,
+      49.8625,
+      39.2452
+    ],
+    "volume_mm3": 15.221016406642544,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_Rear_EndCap",
+    "material": "aluminum",
+    "group": "battery_housing",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.4,
+      22.55000000000001,
+      -47.5,
+      -159.4,
+      111.44999999999999,
+      47.5
+    ],
+    "volume_mm3": 35785.86743678563,
+    "source": "WTE3_END_CAP_4xM10_BR-100949-004/WTE3-M-END-CAP-4-HOLE-R1.STEP"
+  },
+  {
+    "name": "E3_rear_CapScrew_1_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -167.5500001,
+      43.512499899999995,
+      -38.5952,
+      -153.9,
+      49.2125001,
+      -32.895199899999994
+    ],
+    "volume_mm3": 107.56015502492076,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.9,
+      42.8625,
+      -39.2452,
+      -165.4,
+      49.8625,
+      -32.2452
+    ],
+    "volume_mm3": 15.221016406642544,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapScrew_2_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -167.5500001,
+      84.78749990000001,
+      -38.5952,
+      -153.9,
+      90.48750009999999,
+      -32.895199899999994
+    ],
+    "volume_mm3": 107.56015502492075,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapWasher_2",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.9,
+      84.1375,
+      -39.2452,
+      -165.4,
+      91.1375,
+      -32.2452
+    ],
+    "volume_mm3": 15.22101640664254,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapScrew_3_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -167.5500001,
+      22.8749999,
+      -2.85,
+      -153.9,
+      28.575000100000004,
+      2.8500001
+    ],
+    "volume_mm3": 107.56015502492073,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapWasher_3",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.9,
+      22.225,
+      -3.5,
+      -165.4,
+      29.225,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642548,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapScrew_4_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -167.5500001,
+      105.42499990000002,
+      -2.85,
+      -153.9,
+      111.1250001,
+      2.8500001
+    ],
+    "volume_mm3": 107.56015502492076,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapWasher_4",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.9,
+      104.775,
+      -3.5,
+      -165.4,
+      111.775,
+      3.5
+    ],
+    "volume_mm3": 15.221016406642542,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapScrew_5_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -167.5500001,
+      43.512499899999995,
+      32.895199999999996,
+      -153.9,
+      49.2125001,
+      38.5952001
+    ],
+    "volume_mm3": 107.56015502492076,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapWasher_5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.9,
+      42.8625,
+      32.2452,
+      -165.4,
+      49.8625,
+      39.2452
+    ],
+    "volume_mm3": 15.22101640664254,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapScrew_6_M3x12",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -167.5500001,
+      84.78749990000001,
+      32.895199999999996,
+      -153.9,
+      90.48750009999999,
+      38.5952001
+    ],
+    "volume_mm3": 107.56015502492075,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_rear_CapWasher_6",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -165.9,
+      84.1375,
+      32.2452,
+      -165.4,
+      91.1375,
+      39.2452
+    ],
+    "volume_mm3": 15.22101640664254,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_BulkheadLiner_Aft",
+    "material": "neoprene",
+    "group": "liners",
+    "mass_kg": 0.006880166914562854,
+    "mass_included_in": null,
+    "bbox": [
+      -96.35,
+      21.0,
+      -46.0,
+      -83.64999999999999,
+      113.0,
+      46.0
+    ],
+    "volume_mm3": 5593.631637855979,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E3_BulkheadLiner_Fore",
+    "material": "neoprene",
+    "group": "liners",
+    "mass_kg": 0.006880166914562854,
+    "mass_included_in": null,
+    "bbox": [
+      83.65,
+      21.0,
+      -46.0,
+      96.35000000000001,
+      113.0,
+      46.0
+    ],
+    "volume_mm3": 5593.631637855979,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Joint_01_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      -104.05,
+      -3.0,
+      -127.7,
+      -95.95,
+      31.75,
+      -119.60000000000001
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_02_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -104.05000009999999,
+      233.64999999999998,
+      -127.7,
+      -95.95,
+      268.4,
+      -119.60000000000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_03_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      -104.05,
+      -3.0,
+      119.60000000000001,
+      -95.95,
+      31.75,
+      127.7
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_04_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -104.05000009999999,
+      233.64999999999998,
+      119.60000000000001,
+      -95.95,
+      268.4,
+      127.7
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_05_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -4.05,
+      -3.0,
+      -127.7,
+      4.05,
+      31.75,
+      -119.60000000000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_06_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -4.05,
+      233.64999999999998,
+      -127.7,
+      4.05,
+      268.4,
+      -119.60000000000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_07_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      -4.05,
+      -3.0,
+      119.60000000000001,
+      4.05,
+      31.75,
+      127.7
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_08_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      -4.05,
+      233.64999999999998,
+      119.60000000000001,
+      4.05,
+      268.4,
+      127.7
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_09_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      95.95,
+      -3.0,
+      -127.7,
+      104.05,
+      31.75,
+      -119.60000000000001
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_10_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      95.94999990000001,
+      233.64999999999998,
+      -127.7,
+      104.05,
+      268.4,
+      -119.60000000000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_11_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      95.95,
+      -3.0,
+      119.60000000000001,
+      104.05,
+      31.75,
+      127.7
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_12_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      95.94999990000001,
+      233.64999999999998,
+      119.60000000000001,
+      104.05,
+      268.4,
+      127.7
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_13_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -170.17000000000002,
+      -3.0,
+      -93.9500001,
+      -162.0699999,
+      31.75,
+      -85.85000000000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_14_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -170.17000000000002,
+      233.64999999999998,
+      -93.95,
+      -162.07,
+      268.4,
+      -85.85000000000001
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_15_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -170.17000000000002,
+      -3.0,
+      85.84999990000001,
+      -162.0699999,
+      31.75,
+      93.95
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_16_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -170.17000000000002,
+      233.64999999999998,
+      85.85000000000001,
+      -162.07,
+      268.4,
+      93.95
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_17_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      162.07,
+      -3.0,
+      -93.9500001,
+      170.1700001,
+      31.75,
+      -85.85000000000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_18_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      162.07,
+      233.64999999999998,
+      -93.95,
+      170.17000000000002,
+      268.4,
+      -85.85000000000001
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_19_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      162.07,
+      -3.0,
+      85.84999990000001,
+      170.1700001,
+      31.75,
+      93.95
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_20_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      162.07,
+      233.64999999999998,
+      85.85000000000001,
+      170.17000000000002,
+      268.4,
+      93.95
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_21_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -148.95000000000002,
+      -3.0,
+      -115.1700001,
+      -140.85,
+      31.75,
+      -107.06999990000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_22_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -148.9500001,
+      233.64999999999998,
+      -115.1700001,
+      -140.85,
+      268.4,
+      -107.07000000000001
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_23_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -148.95000000000002,
+      -3.0,
+      107.06999990000001,
+      -140.85,
+      31.75,
+      115.1700001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_24_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -148.9500001,
+      233.64999999999998,
+      107.06999990000001,
+      -140.85,
+      268.4,
+      115.17
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_25_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      140.85,
+      -3.0,
+      -115.1700001,
+      148.95000000000002,
+      31.75,
+      -107.06999990000001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_26_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      140.8499999,
+      233.64999999999998,
+      -115.1700001,
+      148.95000000000002,
+      268.4,
+      -107.07000000000001
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_27_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      140.85,
+      -3.0,
+      107.06999990000001,
+      148.95000000000002,
+      31.75,
+      115.1700001
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_28_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      140.8499999,
+      233.64999999999998,
+      107.06999990000001,
+      148.95000000000002,
+      268.4,
+      115.17
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_29_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      -3.0,
+      -94.05,
+      -85.95,
+      31.75,
+      -85.95
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_30_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05000009999999,
+      233.64999999999998,
+      -94.05,
+      -85.95,
+      268.4,
+      -85.95
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_31_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      -3.0,
+      85.95,
+      -85.95,
+      31.75,
+      94.05
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_32_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05000009999999,
+      233.64999999999998,
+      85.95,
+      -85.95,
+      268.4,
+      94.05
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_33_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      -3.0,
+      -94.05,
+      94.05,
+      31.75,
+      -85.95
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_34_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      85.94999990000001,
+      233.64999999999998,
+      -94.05,
+      94.05,
+      268.4,
+      -85.95
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_35_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856835,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      -3.0,
+      85.95,
+      94.05,
+      31.75,
+      94.05
+    ],
+    "volume_mm3": 436.7869944821044,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_36_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      85.94999990000001,
+      233.64999999999998,
+      85.95,
+      94.05,
+      268.4,
+      94.05
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_37_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856836,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      45.9499999,
+      -133.0,
+      -85.95,
+      54.0500001,
+      -98.25
+    ],
+    "volume_mm3": 436.7869944821045,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_38_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      125.94999990000001,
+      -133.0,
+      -85.95,
+      134.0500001,
+      -98.25
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_39_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      205.9499999,
+      -133.0,
+      -85.95,
+      214.0500001,
+      -98.25
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_40_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856836,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05000009999999,
+      45.9499999,
+      98.25,
+      -85.95,
+      54.0500001,
+      133.0
+    ],
+    "volume_mm3": 436.7869944821045,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_41_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      125.94999990000001,
+      98.25,
+      -85.95,
+      134.0500001,
+      133.0
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_42_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      -94.05,
+      205.9499999,
+      98.25,
+      -85.95,
+      214.0500001,
+      133.0
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_43_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856836,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      45.9499999,
+      -133.0,
+      94.05,
+      54.0500001,
+      -98.25
+    ],
+    "volume_mm3": 436.7869944821045,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_44_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      125.94999990000001,
+      -133.0,
+      94.05,
+      134.0500001,
+      -98.25
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_45_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      205.9499999,
+      -133.0,
+      94.05,
+      214.0500001,
+      -98.25
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_46_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.003494295955856836,
+    "mass_included_in": null,
+    "bbox": [
+      85.94999990000001,
+      45.9499999,
+      98.25,
+      94.05,
+      54.0500001,
+      133.0
+    ],
+    "volume_mm3": 436.7869944821045,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_47_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568343,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      125.94999990000001,
+      98.25,
+      94.05,
+      134.0500001,
+      133.0
+    ],
+    "volume_mm3": 436.7869944821043,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "Joint_48_No8x1_25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0034942959558568356,
+    "mass_included_in": null,
+    "bbox": [
+      85.95,
+      205.9499999,
+      98.25,
+      94.05,
+      214.0500001,
+      133.0
+    ],
+    "volume_mm3": 436.78699448210443,
+    "source": "#8 x 1-1/4 inch 316 SS; cosmetic thread root"
+  },
+  {
+    "name": "SkidBolt_-1_-1_M5x25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0048953278610005604,
+    "mass_included_in": null,
+    "bbox": [
+      -74.5,
+      -11.3,
+      -109.5000001,
+      -65.5,
+      16.45,
+      -100.4999999
+    ],
+    "volume_mm3": 611.91598262507,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidWasher_-1_-1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00045182385543928393,
+    "mass_included_in": null,
+    "bbox": [
+      -75.0,
+      12.7,
+      -110.0,
+      -65.0,
+      13.7,
+      -100.0
+    ],
+    "volume_mm3": 56.47798192991049,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidNut_-1_-1_M5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0013302784716759382,
+    "mass_included_in": null,
+    "bbox": [
+      -74.61880215351701,
+      -9.7,
+      -109.0,
+      -65.38119784648299,
+      -5.699999999999999,
+      -101.0
+    ],
+    "volume_mm3": 166.28480895949227,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidBolt_-1_1_M5x25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0048953278610005604,
+    "mass_included_in": null,
+    "bbox": [
+      -74.5,
+      -11.3,
+      100.4999999,
+      -65.5,
+      16.45,
+      109.5000001
+    ],
+    "volume_mm3": 611.91598262507,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidWasher_-1_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00045182385543928393,
+    "mass_included_in": null,
+    "bbox": [
+      -75.0,
+      12.7,
+      100.0,
+      -65.0,
+      13.7,
+      110.0
+    ],
+    "volume_mm3": 56.47798192991049,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidNut_-1_1_M5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0013302784716759382,
+    "mass_included_in": null,
+    "bbox": [
+      -74.61880215351701,
+      -9.7,
+      101.0,
+      -65.38119784648299,
+      -5.699999999999999,
+      109.0
+    ],
+    "volume_mm3": 166.28480895949227,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidBolt_1_-1_M5x25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0048953278610005604,
+    "mass_included_in": null,
+    "bbox": [
+      65.5,
+      -11.3,
+      -109.5000001,
+      74.5,
+      16.45,
+      -100.4999999
+    ],
+    "volume_mm3": 611.91598262507,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidWasher_1_-1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00045182385543928393,
+    "mass_included_in": null,
+    "bbox": [
+      65.0,
+      12.7,
+      -110.0,
+      75.0,
+      13.7,
+      -100.0
+    ],
+    "volume_mm3": 56.47798192991049,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidNut_1_-1_M5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0013302784716759382,
+    "mass_included_in": null,
+    "bbox": [
+      65.38119784648299,
+      -9.7,
+      -109.0,
+      74.61880215351701,
+      -5.699999999999999,
+      -101.0
+    ],
+    "volume_mm3": 166.28480895949227,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidBolt_1_1_M5x25",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0048953278610005604,
+    "mass_included_in": null,
+    "bbox": [
+      65.5,
+      -11.3,
+      100.4999999,
+      74.5,
+      16.45,
+      109.5000001
+    ],
+    "volume_mm3": 611.91598262507,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidWasher_1_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.00045182385543928393,
+    "mass_included_in": null,
+    "bbox": [
+      65.0,
+      12.7,
+      100.0,
+      75.0,
+      13.7,
+      110.0
+    ],
+    "volume_mm3": 56.47798192991049,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "SkidNut_1_1_M5",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0013302784716759382,
+    "mass_included_in": null,
+    "bbox": [
+      65.38119784648299,
+      -9.7,
+      101.0,
+      74.61880215351701,
+      -5.699999999999999,
+      109.0
+    ],
+    "volume_mm3": 166.28480895949227,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "HandleBolt_-1_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.006112568123330577,
+    "mass_included_in": null,
+    "bbox": [
+      -5.25,
+      247.79999999999998,
+      -70.25,
+      5.25,
+      271.1,
+      -59.7499999
+    ],
+    "volume_mm3": 764.0710154163222,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "HandleWasher_-1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828536,
+    "mass_included_in": null,
+    "bbox": [
+      -6.0,
+      251.1,
+      -71.0,
+      6.0,
+      252.7,
+      -59.0
+    ],
+    "volume_mm3": 129.4838828103567,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "HandleBolt_1_M6x20",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0061125681233305754,
+    "mass_included_in": null,
+    "bbox": [
+      -5.25,
+      247.79999999999998,
+      59.7499999,
+      5.2500001,
+      271.1,
+      70.25
+    ],
+    "volume_mm3": 764.071015416322,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "HandleWasher_1",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0010358710624828538,
+    "mass_included_in": null,
+    "bbox": [
+      -6.0,
+      251.1,
+      59.0,
+      6.0,
+      252.7,
+      71.0
+    ],
+    "volume_mm3": 129.48388281035673,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_-1_M6x55",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.001959734004952684,
+    "mass_included_in": null,
+    "bbox": [
+      -125.25,
+      242.0,
+      -85.25,
+      -114.75,
+      300.30000010000003,
+      -74.7499999
+    ],
+    "volume_mm3": 1719.0649166251615,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_-1_UpperWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0012306317114317439,
+    "mass_included_in": null,
+    "bbox": [
+      -135.0,
+      295.4,
+      -95.0,
+      -105.0,
+      297.0,
+      -65.0
+    ],
+    "volume_mm3": 1079.5015012559156,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_-1_LowerWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.00040547355141045663,
+    "mass_included_in": null,
+    "bbox": [
+      -129.0,
+      251.1,
+      -89.0,
+      -111.0,
+      252.7,
+      -71.0
+    ],
+    "volume_mm3": 355.6785538688216,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_-1_M6Nut",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0003817152418729936,
+    "mass_included_in": null,
+    "bbox": [
+      -125.77350269189625,
+      246.1,
+      -85.0,
+      -114.22649730810375,
+      251.1,
+      -75.0
+    ],
+    "volume_mm3": 334.8379314675382,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_1_M6x55",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.001959734004952684,
+    "mass_included_in": null,
+    "bbox": [
+      -125.25,
+      242.0,
+      74.75,
+      -114.75,
+      300.30000010000003,
+      85.2500001
+    ],
+    "volume_mm3": 1719.0649166251615,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_1_UpperWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0012306317114317436,
+    "mass_included_in": null,
+    "bbox": [
+      -135.0,
+      295.4,
+      65.0,
+      -105.0,
+      297.0,
+      95.0
+    ],
+    "volume_mm3": 1079.5015012559154,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_1_LowerWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.00040547355141045663,
+    "mass_included_in": null,
+    "bbox": [
+      -129.0,
+      251.1,
+      71.0,
+      -111.0,
+      252.7,
+      89.0
+    ],
+    "volume_mm3": 355.6785538688216,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_-1_1_M6Nut",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0003817152418729936,
+    "mass_included_in": null,
+    "bbox": [
+      -125.77350269189625,
+      246.1,
+      75.0,
+      -114.22649730810375,
+      251.1,
+      85.0
+    ],
+    "volume_mm3": 334.8379314675382,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_-1_M6x55",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.001959734004952684,
+    "mass_included_in": null,
+    "bbox": [
+      114.75,
+      242.0,
+      -85.25,
+      125.25,
+      300.30000010000003,
+      -74.7499999
+    ],
+    "volume_mm3": 1719.0649166251615,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_-1_UpperWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0012306317114317439,
+    "mass_included_in": null,
+    "bbox": [
+      105.0,
+      295.4,
+      -95.0,
+      135.0,
+      297.0,
+      -65.0
+    ],
+    "volume_mm3": 1079.5015012559156,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_-1_LowerWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.00040547355141045663,
+    "mass_included_in": null,
+    "bbox": [
+      111.0,
+      251.1,
+      -89.0,
+      129.0,
+      252.7,
+      -71.0
+    ],
+    "volume_mm3": 355.6785538688216,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_-1_M6Nut",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0003817152418729936,
+    "mass_included_in": null,
+    "bbox": [
+      114.22649730810375,
+      246.1,
+      -85.0,
+      125.77350269189625,
+      251.1,
+      -75.0
+    ],
+    "volume_mm3": 334.8379314675382,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_1_M6x55",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.001959734004952684,
+    "mass_included_in": null,
+    "bbox": [
+      114.75,
+      242.0,
+      74.75,
+      125.25,
+      300.30000010000003,
+      85.2500001
+    ],
+    "volume_mm3": 1719.0649166251615,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_1_UpperWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0012306317114317439,
+    "mass_included_in": null,
+    "bbox": [
+      105.0,
+      295.4,
+      65.0,
+      135.0,
+      297.0,
+      95.0
+    ],
+    "volume_mm3": 1079.5015012559156,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_1_LowerWasher",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.00040547355141045663,
+    "mass_included_in": null,
+    "bbox": [
+      111.0,
+      251.1,
+      71.0,
+      129.0,
+      252.7,
+      89.0
+    ],
+    "volume_mm3": 355.6785538688216,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Foam_1_1_M6Nut",
+    "material": "nylon",
+    "group": "hardware",
+    "mass_kg": 0.0003817152418729936,
+    "mass_included_in": null,
+    "bbox": [
+      114.22649730810375,
+      246.1,
+      75.0,
+      125.77350269189625,
+      251.1,
+      85.0
+    ],
+    "volume_mm3": 334.8379314675382,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_-1_M6x45",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.011653432785578734,
+    "mass_included_in": null,
+    "bbox": [
+      -5.25,
+      -8.699999999999996,
+      -90.25,
+      5.2500001,
+      39.60000000000001,
+      -79.75
+    ],
+    "volume_mm3": 1456.6790981973418,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_-1_UpperWasher",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0028454284309505765,
+    "mass_included_in": null,
+    "bbox": [
+      -9.0,
+      34.7,
+      -94.0,
+      9.0,
+      36.300000000000004,
+      -76.0
+    ],
+    "volume_mm3": 355.67855386882206,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_-1_LowerWasher",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0028454284309505752,
+    "mass_included_in": null,
+    "bbox": [
+      -9.0,
+      -1.6,
+      -94.0,
+      9.0,
+      0.0,
+      -76.0
+    ],
+    "volume_mm3": 355.6785538688219,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_-1_M6Nut",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.002678703451740306,
+    "mass_included_in": null,
+    "bbox": [
+      -5.773502691896257,
+      -6.6,
+      -90.0,
+      5.773502691896257,
+      -1.5999999999999996,
+      -80.0
+    ],
+    "volume_mm3": 334.8379314675382,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_1_M6x45",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.011653432785578734,
+    "mass_included_in": null,
+    "bbox": [
+      -5.25,
+      -8.699999999999996,
+      79.75,
+      5.2500001,
+      39.60000000000001,
+      90.25
+    ],
+    "volume_mm3": 1456.6790981973418,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_1_UpperWasher",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.0028454284309505774,
+    "mass_included_in": null,
+    "bbox": [
+      -9.0,
+      34.7,
+      76.0,
+      9.0,
+      36.300000000000004,
+      94.0
+    ],
+    "volume_mm3": 355.6785538688222,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_1_LowerWasher",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.002845428430950576,
+    "mass_included_in": null,
+    "bbox": [
+      -9.0,
+      -1.6,
+      76.0,
+      9.0,
+      0.0,
+      94.0
+    ],
+    "volume_mm3": 355.678553868822,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "Ballast_1_M6Nut",
+    "material": "SS316",
+    "group": "hardware",
+    "mass_kg": 0.002678703451740306,
+    "mass_included_in": null,
+    "bbox": [
+      -5.773502691896257,
+      -6.6,
+      80.0,
+      5.773502691896257,
+      -1.5999999999999996,
+      90.0
+    ],
+    "volume_mm3": 334.8379314675382,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "I4_RemovableElectronicsTray",
+    "material": "ABS",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -118.0,
+      153.0,
+      -34.0,
+      118.0,
+      156.0,
+      34.0
+    ],
+    "volume_mm3": 46925.084148824986,
+    "source": "Proposed mounting tray with ventilation holes"
+  },
+  {
+    "name": "I4_ComputeStack",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -90.5,
+      164.0,
+      -28.0,
+      -5.5,
+      184.0,
+      28.0
+    ],
+    "volume_mm3": 95199.99999999997,
+    "source": "Provisional electronics layout; replace with Electrical CAD"
+  },
+  {
+    "name": "I4_CameraBoard",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      97.0,
+      179.0,
+      -15.0,
+      117.0,
+      209.0,
+      15.0
+    ],
+    "volume_mm3": 18000.0,
+    "source": "Provisional electronics layout; replace with Electrical CAD"
+  },
+  {
+    "name": "I4_ESC_1",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      20.0,
+      158.0,
+      -26.0,
+      44.0,
+      166.0,
+      -12.0
+    ],
+    "volume_mm3": 2688.0,
+    "source": "Provisional ESC layout envelope"
+  },
+  {
+    "name": "I4_ESC_2",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      20.0,
+      158.0,
+      -7.0,
+      44.0,
+      166.0,
+      7.0
+    ],
+    "volume_mm3": 2688.0,
+    "source": "Provisional ESC layout envelope"
+  },
+  {
+    "name": "I4_ESC_3",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      20.0,
+      158.0,
+      12.0,
+      44.0,
+      166.0,
+      26.0
+    ],
+    "volume_mm3": 2688.0,
+    "source": "Provisional ESC layout envelope"
+  },
+  {
+    "name": "I4_ESC_4",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      53.0,
+      158.0,
+      -26.0,
+      77.0,
+      166.0,
+      -12.0
+    ],
+    "volume_mm3": 2688.0,
+    "source": "Provisional ESC layout envelope"
+  },
+  {
+    "name": "I4_ESC_5",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      53.0,
+      158.0,
+      -7.0,
+      77.0,
+      166.0,
+      7.0
+    ],
+    "volume_mm3": 2688.0,
+    "source": "Provisional ESC layout envelope"
+  },
+  {
+    "name": "I4_ESC_6",
+    "material": "FR4",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      53.0,
+      158.0,
+      12.0,
+      77.0,
+      166.0,
+      26.0
+    ],
+    "volume_mm3": 2688.0,
+    "source": "Provisional ESC layout envelope"
+  },
+  {
+    "name": "I4_CameraLens",
+    "material": "motor",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      117.0,
+      179.0,
+      -8.0,
+      129.0,
+      195.0,
+      8.0
+    ],
+    "volume_mm3": 2412.743157956961,
+    "source": "Optical envelope; camera selection retained from Rev A"
+  },
+  {
+    "name": "I3_4S6P_BatteryPack",
+    "material": "battery",
+    "group": "internals",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -73.0,
+      29.9,
+      -37.1,
+      73.0,
+      104.1,
+      37.1
+    ],
+    "volume_mm3": 631321.453471819,
+    "source": "Custom Rev B"
+  },
+  {
+    "name": "E4_Port01_Thruster_M1_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      152.43053,
+      -34.569469999999995,
+      -147.25,
+      168.43053,
+      -18.56947
+    ],
+    "volume_mm3": 3300.8282042278097,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port01_Thruster_M1_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      153.43053,
+      -34.652373768654755,
+      -185.25,
+      167.43053,
+      -18.486566231345236
+    ],
+    "volume_mm3": 797.3288029183992,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port02_Thruster_M2_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      152.43053,
+      18.56947,
+      -147.25,
+      168.43053,
+      34.569469999999995
+    ],
+    "volume_mm3": 3300.8282042278097,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port02_Thruster_M2_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      153.43053,
+      18.48656623134524,
+      -185.25,
+      167.43053,
+      34.65237376865476
+    ],
+    "volume_mm3": 797.3288029183991,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port03_Thruster_M3_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      205.56947,
+      18.56947,
+      -147.25,
+      221.56947,
+      34.569469999999995
+    ],
+    "volume_mm3": 3300.8282042278097,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port03_Thruster_M3_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      206.56947,
+      18.48656623134524,
+      -185.25,
+      220.56947,
+      34.65237376865476
+    ],
+    "volume_mm3": 797.328802918399,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port04_Thruster_M4_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      205.56947,
+      -34.569469999999995,
+      -147.25,
+      221.56947,
+      -18.56947
+    ],
+    "volume_mm3": 3300.8282042278097,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port04_Thruster_M4_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      206.56947,
+      -34.652373768654755,
+      -185.25,
+      220.56947,
+      -18.486566231345236
+    ],
+    "volume_mm3": 797.328802918399,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port05_Thruster_M5_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      169.2749,
+      -44.29457,
+      -147.25,
+      185.2749,
+      -28.29457
+    ],
+    "volume_mm3": 3300.8282042278092,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port05_Thruster_M5_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      170.2749,
+      -44.37747376865476,
+      -185.25,
+      184.2749,
+      -28.21166623134524
+    ],
+    "volume_mm3": 797.3288029183989,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port06_Thruster_M6_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      169.2749,
+      28.29457,
+      -147.25,
+      185.2749,
+      44.29457
+    ],
+    "volume_mm3": 3300.8282042278092,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port06_Thruster_M6_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      170.2749,
+      28.21166623134524,
+      -185.25,
+      184.2749,
+      44.37747376865476
+    ],
+    "volume_mm3": 797.3288029183989,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port07_Tether_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -179.2500001,
+      188.7250999,
+      28.294569899999992,
+      -147.2499999,
+      204.7251001,
+      44.29457010000001
+    ],
+    "volume_mm3": 3504.4199827240172,
+    "source": "Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port07_Tether_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25000009999997,
+      190.7250999,
+      30.794569899999995,
+      -179.24999989999998,
+      202.7251001,
+      41.7945701
+    ],
+    "volume_mm3": 500.93086952730744,
+    "source": "Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port07_Tether_BulkheadSeal",
+    "material": "BunaN",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -168.5000001,
+      189.5369,
+      29.106370000000002,
+      -166.72199990000001,
+      203.9133001,
+      43.48277
+    ],
+    "volume_mm3": 98.26948056141184,
+    "source": "Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port08_BatteryPower_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.25,
+      215.29457,
+      1.7250999999999994,
+      -147.25,
+      231.29457,
+      17.725099999999998
+    ],
+    "volume_mm3": 3300.8282042278097,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port08_BatteryPower_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -191.25,
+      216.29457,
+      1.64219623134524,
+      -185.25,
+      230.29457,
+      17.808003768654757
+    ],
+    "volume_mm3": 797.328802918399,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E4_Port09_Vent_Body",
+    "material": "vent_mixed",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -187.2500001,
+      215.2945699,
+      -17.725100100000006,
+      -147.2499999,
+      231.2945701,
+      -1.7250998999999922
+    ],
+    "volume_mm3": 2215.9782287594876,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port09_Vent_Plug",
+    "material": "vent_mixed",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -192.2500001,
+      214.30151702569754,
+      -18.725100100000002,
+      -170.5,
+      232.28762297430248,
+      -0.7250998999999959
+    ],
+    "volume_mm3": 2637.5828916076684,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port09_Vent_Seal1",
+    "material": "BunaN",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -185.70000009999998,
+      216.04456989999997,
+      -16.975099999999983,
+      -184.1999999,
+      230.54456999999996,
+      -2.475099999999985
+    ],
+    "volume_mm3": 72.17148218296576,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port09_Vent_Seal2",
+    "material": "BunaN",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -182.70000009999993,
+      216.04457,
+      -16.975099999999998,
+      -181.19999989999994,
+      230.5445701,
+      -2.4750999000000005
+    ],
+    "volume_mm3": 72.17148218296575,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port10_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      188.7250999,
+      -44.29457010000001,
+      -147.2499999,
+      204.7251001,
+      -28.2945699
+    ],
+    "volume_mm3": 2295.4133580250764,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port11_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      141.9499999,
+      -8.000000100000005,
+      -147.2499999,
+      157.95000009999998,
+      8.0000001
+    ],
+    "volume_mm3": 2295.4133580250777,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port12_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      162.1556299,
+      -17.725100100000006,
+      -147.2499999,
+      178.1556301,
+      -1.7250998999999994
+    ],
+    "volume_mm3": 2295.413358025076,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port12_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      162.1556299,
+      -17.918847384978715,
+      -149.2499999,
+      178.1556301,
+      -0.7250998999999995
+    ],
+    "volume_mm3": 1117.8431496827443,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E4_Port13_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      162.1556299,
+      1.725099899999994,
+      -147.2499999,
+      178.1556301,
+      17.7251001
+    ],
+    "volume_mm3": 2295.4133580250764,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port13_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      162.1556299,
+      1.5313526150212848,
+      -149.2499999,
+      178.1556301,
+      18.7251001
+    ],
+    "volume_mm3": 1117.843149682744,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E4_Port14_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      195.8443699,
+      1.725099899999994,
+      -147.2499999,
+      211.8443701,
+      17.7251001
+    ],
+    "volume_mm3": 2295.4133580250773,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port14_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      195.8443699,
+      1.5313526150212848,
+      -149.2499999,
+      211.8443701,
+      18.7251001
+    ],
+    "volume_mm3": 1117.8431496827448,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E4_Port15_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      195.8443699,
+      -17.725100100000006,
+      -147.2499999,
+      211.8443701,
+      -1.7250998999999994
+    ],
+    "volume_mm3": 2295.4133580250764,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port15_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      195.8443699,
+      -17.918847384978715,
+      -149.2499999,
+      211.8443701,
+      -0.7250998999999995
+    ],
+    "volume_mm3": 1117.843149682745,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E4_Port16_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      178.9999999,
+      11.450199899999994,
+      -147.2499999,
+      195.0000001,
+      27.4502001
+    ],
+    "volume_mm3": 2295.4133580250777,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port16_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      178.9999999,
+      11.256452615021285,
+      -149.2499999,
+      195.0000001,
+      28.4502001
+    ],
+    "volume_mm3": 1117.8431496827448,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E4_Port17_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      178.9999999,
+      -27.450200100000004,
+      -147.2499999,
+      195.0000001,
+      -11.4501999
+    ],
+    "volume_mm3": 2295.4133580250773,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port17_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      178.9999999,
+      -27.643947384978716,
+      -149.2499999,
+      195.0000001,
+      -10.4501999
+    ],
+    "volume_mm3": 1117.8431496827452,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E4_Port18_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -175.25000009999997,
+      178.9999999,
+      -8.000000100000005,
+      -147.2499999,
+      195.0000001,
+      8.0000001
+    ],
+    "volume_mm3": 2295.4133580250764,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E4_Port18_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E4",
+    "bbox": [
+      -157.2500001,
+      178.9999999,
+      -8.193747384978714,
+      -149.2499999,
+      195.0000001,
+      9.0000001
+    ],
+    "volume_mm3": 1117.8431496827448,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E3_Port01_BatteryPower_Body",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -183.4,
+      46.27208,
+      -20.727919999999997,
+      -145.4,
+      62.27208,
+      -4.727919999999999
+    ],
+    "volume_mm3": 3300.8282042278083,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E3_Port01_BatteryPower_CompressionPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -189.4,
+      47.272079999999995,
+      -20.810823768654757,
+      -183.4,
+      61.27208,
+      -4.64501623134524
+    ],
+    "volume_mm3": 797.3288029183989,
+    "source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "name": "E3_Port01_BatteryPower_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -159.4000001,
+      46.2720799,
+      -20.921667384978715,
+      -151.3999999,
+      62.272080100000004,
+      -3.7279198999999994
+    ],
+    "volume_mm3": 1117.8431496827443,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E3_Port02_Vent_Body",
+    "material": "vent_mixed",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -185.4000001,
+      46.27207989999999,
+      4.727919899999992,
+      -145.3999999,
+      62.27208010000001,
+      20.727920100000006
+    ],
+    "volume_mm3": 2215.9782287594867,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E3_Port02_Vent_Plug",
+    "material": "vent_mixed",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -190.4000001,
+      45.27902702569753,
+      3.7279198999999976,
+      -168.64999999999998,
+      63.26513297430249,
+      21.727920100000006
+    ],
+    "volume_mm3": 2637.58289160767,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E3_Port02_Vent_Seal1",
+    "material": "BunaN",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -183.85000009999996,
+      47.022079999999974,
+      5.4779200000000134,
+      -182.34999989999997,
+      61.522079999999974,
+      19.97792000000001
+    ],
+    "volume_mm3": 72.17148218296579,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E3_Port02_Vent_Seal2",
+    "material": "BunaN",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -180.85000009999996,
+      47.02208,
+      5.477919999999999,
+      -179.34999989999997,
+      61.52208,
+      19.9779201
+    ],
+    "volume_mm3": 72.17148218296572,
+    "source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E3_Port02_Vent_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -159.4000001,
+      46.2720799,
+      4.534172615021284,
+      -151.3999999,
+      62.272080100000004,
+      21.7279201
+    ],
+    "volume_mm3": 1117.8431496827443,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E3_Port03_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -173.40000009999997,
+      71.7279199,
+      4.727919899999994,
+      -145.3999999,
+      87.72792009999999,
+      20.7279201
+    ],
+    "volume_mm3": 2295.4133580250777,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E3_Port03_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -159.4000001,
+      71.7279199,
+      4.534172615021284,
+      -151.3999999,
+      87.72792009999999,
+      21.7279201
+    ],
+    "volume_mm3": 1117.843149682745,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  },
+  {
+    "name": "E3_Port04_SpareBlank_BlankPlug",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -173.40000009999997,
+      71.7279199,
+      -20.727920100000006,
+      -145.3999999,
+      87.72792009999999,
+      -4.727919899999999
+    ],
+    "volume_mm3": 2295.4133580250777,
+    "source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "name": "E3_Port04_SpareBlank_RetainingNut",
+    "material": "Al7075",
+    "group": "ports",
+    "mass_kg": null,
+    "mass_included_in": "E3",
+    "bbox": [
+      -159.4000001,
+      71.7279199,
+      -20.921667384978715,
+      -151.3999999,
+      87.72792009999999,
+      -3.7279198999999994
+    ],
+    "volume_mm3": 1117.8431496827443,
+    "source": "Manufacturer WL-M10-NUT-R1"
+  }
+]

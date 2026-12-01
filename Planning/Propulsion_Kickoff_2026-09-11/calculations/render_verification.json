@@ -1,0 +1,18 @@
+{
+  "ARGUS_Propulsion_Review": {
+    "pages": 14,
+    "extracted_characters": 65986
+  },
+  "Decision_Memo": {
+    "pages": 1,
+    "extracted_characters": 3536
+  },
+  "Hull_Interface_v1": {
+    "pages": 1,
+    "extracted_characters": 2918
+  },
+  "Electrical_Budget_v1": {
+    "pages": 2,
+    "extracted_characters": 4824
+  }
+}

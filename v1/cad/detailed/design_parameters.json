@@ -1,0 +1,622 @@
+{
+  "RevA": {
+    "t": 12.7,
+    "panel_y": [
+      12.7,
+      252.7
+    ],
+    "bottom_y": [
+      0.0,
+      12.7
+    ],
+    "top_y": [
+      252.7,
+      265.4
+    ],
+    "plate_outline_xz": [
+      [
+        135.0,
+        130.0
+      ],
+      [
+        185.0,
+        80.0
+      ],
+      [
+        185.0,
+        -80.0
+      ],
+      [
+        135.0,
+        -130.0
+      ],
+      [
+        -135.0,
+        -130.0
+      ],
+      [
+        -185.0,
+        -80.0
+      ],
+      [
+        -185.0,
+        80.0
+      ],
+      [
+        -135.0,
+        130.0
+      ]
+    ],
+    "joint_d": 4.8,
+    "m6_clearance_d": 6.6,
+    "m3_clearance_d": 3.4,
+    "mount_pitch_radius": 9.5,
+    "pilot_d": 3.2,
+    "pilot_depth": 30.0,
+    "side_joint_x": [
+      -100.0,
+      0.0,
+      100.0
+    ],
+    "side_center_z": 123.65,
+    "corner_plate_holes": [
+      [
+        166.12,
+        89.9
+      ],
+      [
+        144.9,
+        111.12
+      ]
+    ],
+    "bulkhead_center_x": 90.0,
+    "bulkhead_joint_z": 90.0,
+    "slot_end_x": [
+      -55.0,
+      55.0
+    ],
+    "slot_z": 85.0,
+    "side_x": [
+      -125.0,
+      125.0
+    ],
+    "side_z_abs": [
+      117.3,
+      130.0
+    ],
+    "vertical_mount_y": 150.0,
+    "bulkhead_side_joint_y": [
+      50.0,
+      130.0,
+      210.0
+    ],
+    "corner_width": 50.0,
+    "corner_mount_y": 132.7,
+    "corner_pilot_offset": 15.0,
+    "corners": {
+      "FS": {
+        "xz": [
+          160.0,
+          105.0
+        ],
+        "n": [
+          0.70711,
+          0.70711
+        ],
+        "d": [
+          0.70711,
+          -0.70711
+        ]
+      },
+      "FP": {
+        "xz": [
+          160.0,
+          -105.0
+        ],
+        "n": [
+          0.70711,
+          -0.70711
+        ],
+        "d": [
+          0.70711,
+          0.70711
+        ]
+      },
+      "RS": {
+        "xz": [
+          -160.0,
+          105.0
+        ],
+        "n": [
+          -0.70711,
+          0.70711
+        ],
+        "d": [
+          0.70711,
+          0.70711
+        ]
+      },
+      "RP": {
+        "xz": [
+          -160.0,
+          -105.0
+        ],
+        "n": [
+          -0.70711,
+          -0.70711
+        ],
+        "d": [
+          0.70711,
+          -0.70711
+        ]
+      }
+    },
+    "bulkhead_z": [
+      -117.3,
+      117.3
+    ],
+    "bulkhead_tube_holes": [
+      [
+        187.0,
+        0.0,
+        117.0
+      ],
+      [
+        67.0,
+        0.0,
+        92.0
+      ]
+    ],
+    "cable_hole_y": 187.0,
+    "cable_hole_z": 90.0,
+    "cable_hole_d": 25.0,
+    "foam_x_abs": [
+      30.0,
+      148.0
+    ],
+    "foam_y": [
+      265.4,
+      295.4
+    ],
+    "foam_z": [
+      -115.0,
+      115.0
+    ],
+    "foam_bolt_x": 120.0,
+    "foam_bolt_z": 80.0,
+    "ballast_x": [
+      -25.0,
+      25.0
+    ],
+    "ballast_y": [
+      12.7,
+      34.7
+    ],
+    "ballast_z_abs": [
+      72.5,
+      97.5
+    ],
+    "handle_x": [
+      -10.0,
+      10.0
+    ],
+    "handle_y": [
+      265.4,
+      305.4
+    ],
+    "handle_z": [
+      -75.0,
+      75.0
+    ],
+    "handle_bolt_z": 65.0,
+    "tether_bolt_x": -172.0,
+    "tether_bolt_z": 40.0,
+    "enclosures": {
+      "Enclosure4_Electronics": {
+        "d": 114.3,
+        "x": [
+          -169.25,
+          169.25
+        ],
+        "y": 187.0,
+        "z": 0.0,
+        "mass": 1.99
+      },
+      "Enclosure3_Battery": {
+        "d": 88.9,
+        "x": [
+          -165.4,
+          165.4
+        ],
+        "y": 67.0,
+        "z": 0.0,
+        "mass": 2.07
+      }
+    },
+    "t200_axis_offset": 49.0,
+    "t200_duct_r": 48.3,
+    "t200_duct_s": [
+      -47.25,
+      40.77
+    ],
+    "t200_nose_r": 20.0,
+    "t200_nose_s": [
+      -72.65,
+      -47.25
+    ],
+    "t200_foot_s": [
+      -15.0,
+      15.0
+    ],
+    "t200_foot_lateral": [
+      -15.0,
+      15.0
+    ],
+    "t200_foot_n": [
+      0.0,
+      8.0
+    ],
+    "thrusters": [
+      {
+        "name": "M1_FP",
+        "foot": [
+          160.0,
+          132.7,
+          -105.0
+        ],
+        "n": [
+          0.70711,
+          0.0,
+          -0.70711
+        ],
+        "nose": [
+          0.70711,
+          0.0,
+          0.70711
+        ],
+        "axis_check": [
+          194.6,
+          132.7,
+          -139.6
+        ]
+      },
+      {
+        "name": "M2_FS",
+        "foot": [
+          160.0,
+          132.7,
+          105.0
+        ],
+        "n": [
+          0.70711,
+          0.0,
+          0.70711
+        ],
+        "nose": [
+          0.70711,
+          0.0,
+          -0.70711
+        ],
+        "axis_check": [
+          194.6,
+          132.7,
+          139.6
+        ]
+      },
+      {
+        "name": "M3_RP",
+        "foot": [
+          -160.0,
+          132.7,
+          -105.0
+        ],
+        "n": [
+          -0.70711,
+          0.0,
+          -0.70711
+        ],
+        "nose": [
+          0.70711,
+          0.0,
+          -0.70711
+        ],
+        "axis_check": [
+          -194.6,
+          132.7,
+          -139.6
+        ]
+      },
+      {
+        "name": "M4_RS",
+        "foot": [
+          -160.0,
+          132.7,
+          105.0
+        ],
+        "n": [
+          -0.70711,
+          0.0,
+          0.70711
+        ],
+        "nose": [
+          0.70711,
+          0.0,
+          0.70711
+        ],
+        "axis_check": [
+          -194.6,
+          132.7,
+          139.6
+        ]
+      },
+      {
+        "name": "M5_VP",
+        "foot": [
+          0.0,
+          150.0,
+          -130.0
+        ],
+        "n": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "nose": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axis_check": [
+          0.0,
+          150.0,
+          -179.0
+        ]
+      },
+      {
+        "name": "M6_VS",
+        "foot": [
+          0.0,
+          150.0,
+          130.0
+        ],
+        "n": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "nose": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "axis_check": [
+          0.0,
+          150.0,
+          179.0
+        ]
+      }
+    ],
+    "density_g_cm3": {
+      "HDPE": 0.955,
+      "foam": 0.192,
+      "lead": 11.34
+    },
+    "t200_mass": 0.427,
+    "handle_mass": 0.12,
+    "service_rear_x": -320.0,
+    "interference_limit_mm3": 1.0,
+    "service_volume_tol_mm3": 1e-06,
+    "expected_x_length": [
+      519.0,
+      5.0
+    ],
+    "expected_z_width": [
+      455.0,
+      3.0
+    ],
+    "expected_y_bounds": [
+      0.0,
+      305.4
+    ],
+    "expected_y_tol": 1.0,
+    "axis_point_tol": 0.1,
+    "vector_tol": 0.001,
+    "cg_y_limits": [
+      120.0,
+      140.0
+    ],
+    "expected_hdpe_kg": [
+      5.1,
+      5.2
+    ],
+    "expected_total_kg": 12.9,
+    "expected_side_clearance": 7.8,
+    "cut_overrun": 1.0,
+    "geometry_tol": 1e-06,
+    "dxf_area_tol_mm2": 0.0001,
+    "step_volume_tol_mm3": 0.001,
+    "dxf_units_mm": 4,
+    "colors": {
+      "HDPE": [
+        0.2,
+        0.23,
+        0.26
+      ],
+      "foam": [
+        0.98,
+        0.83,
+        0.12
+      ],
+      "lead": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "thruster": [
+        1.0,
+        0.42,
+        0.05
+      ],
+      "Enclosure4_Electronics": [
+        0.52,
+        0.78,
+        0.88
+      ],
+      "Enclosure3_Battery": [
+        0.62,
+        0.67,
+        0.69
+      ],
+      "handle": [
+        0.45,
+        0.47,
+        0.49
+      ]
+    }
+  },
+  "RevB": {
+    "plate_window_x": 130.0,
+    "plate_window_z": 34.0,
+    "plate_window_centers_z": [
+      -34.0,
+      34.0
+    ],
+    "window_radius": 8.0,
+    "side_window_size": [
+      44.0,
+      62.0
+    ],
+    "side_window_centers": [
+      [
+        -47.0,
+        82.0
+      ],
+      [
+        47.0,
+        82.0
+      ],
+      [
+        -47.0,
+        204.0
+      ],
+      [
+        47.0,
+        204.0
+      ]
+    ],
+    "foam_joint_relief_r": 5.5,
+    "foam_joint_relief_depth": 4.5,
+    "source_t200_foot": [
+      5.251776622252,
+      0.0,
+      -49.0
+    ],
+    "propeller_sewing_tol": 0.01,
+    "tube_length": 300.0,
+    "tube_center_x": {
+      "4": -3.35,
+      "3": -1.5
+    },
+    "flange_insertion": 19.1,
+    "flange_length": 27.0,
+    "tube_y": {
+      "4": 187.0,
+      "3": 67.0
+    },
+    "tube_od": {
+      "4": 114.3,
+      "3": 88.9
+    },
+    "enclosure_assigned_mass": {
+      "4": 1.99,
+      "3": 2.07
+    },
+    "liner_radial_thickness": {
+      "4": 1.35,
+      "3": 1.55
+    },
+    "frame_screw_length": 31.75,
+    "frame_screw_root_d": 2.8,
+    "frame_screw_nominal_d": 4.2,
+    "frame_screw_head_d": 8.1,
+    "frame_screw_head_h": 3.0,
+    "m6": {
+      "d": 6.0,
+      "root_d": 4.8,
+      "length": 20.0,
+      "head_d": 10.5,
+      "head_h": 3.3,
+      "socket_af": 4.0,
+      "washer_od": 12.0,
+      "washer_id": 6.4,
+      "washer_h": 1.6
+    },
+    "m3": {
+      "d": 3.0,
+      "root_d": 2.35,
+      "length": 18.0,
+      "head_d": 5.7,
+      "head_h": 1.65,
+      "socket_af": 2.0,
+      "washer_od": 7.0,
+      "washer_id": 3.2,
+      "washer_h": 0.5
+    },
+    "handle_rod_r": 5.0,
+    "handle_foot_z": 65.0,
+    "handle_bend_r": 10.0,
+    "handle_leg_top_y": 290.4,
+    "handle_grip_y": 300.4,
+    "handle_pad_size": [
+      24.0,
+      5.0,
+      24.0
+    ],
+    "skid_size": [
+      230.0,
+      12.7,
+      18.0
+    ],
+    "skid_z": 105.0,
+    "skid_screw_x": 70.0,
+    "skid_clearance_d": 5.5,
+    "skid_nut_af": 8.0,
+    "skid_nut_h": 4.0,
+    "skid_nut_recess_d": 10.0,
+    "skid_nut_recess_depth": 7.0,
+    "skid_screw": {
+      "d": 5.0,
+      "root_d": 4.0,
+      "length": 25.0,
+      "head_d": 9.0,
+      "head_h": 2.75,
+      "socket_af": 3.0,
+      "washer_od": 10.0,
+      "washer_id": 5.3,
+      "washer_h": 1.0
+    },
+    "tray_x": [
+      -118.0,
+      118.0
+    ],
+    "tray_y": [
+      153.0,
+      156.0
+    ],
+    "tray_z": [
+      -34.0,
+      34.0
+    ],
+    "battery_x": [
+      -73.0,
+      73.0
+    ],
+    "battery_d": 74.2,
+    "mesh_tol": 0.35,
+    "mesh_angle": 0.22,
+    "collision_mm3": 1.0,
+    "tol": 1e-05,
+    "duct_normalization_bbox_tol": 0.05,
+    "propeller_volume_tol": 1e-08
+  }
+}

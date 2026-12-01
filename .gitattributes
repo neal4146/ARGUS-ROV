@@ -1,0 +1,18 @@
+* text=auto
+
+# CAD exchange files: no line-ending conversion, no text diffs
+*.step binary
+*.STEP binary
+*.stp binary
+*.brep binary
+*.dxf -diff
+*.SLDPRT binary
+*.SLDASM binary
+*.xlsx binary
+*.pdf binary
+
+# Generated viewer meshes and validation dumps: hide from language stats and diffs
+v1/cad/**/viewer/*.json linguist-generated=true -diff
+v1/cad/**/*metrics*.json linguist-generated=true
+v1/cad/detailed/*.json linguist-generated=true
+Deliverables/ARGUS_3D_CAD/*.json linguist-generated=true

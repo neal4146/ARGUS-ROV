@@ -1,0 +1,66 @@
+# ARGUS ROV — whitelist .gitignore
+# The project folder also holds team-internal documents, OneDrive mirrors,
+# vendor CAD and very large exports. Only the paths re-included below are
+# published. To publish something new, add a "!" line for it on purpose.
+
+# ---------- root: ignore everything, then re-include ----------
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/requirements.txt
+!/docs/
+!/v1/
+!/Deliverables/
+!/Planning/
+
+# ---------- everywhere ----------
+__pycache__/
+*.pyc
+.venv/
+~$*
+*.tmp
+.review_cache/
+Thumbs.db
+desktop.ini
+
+# ---------- v1 ----------
+# Word export duplicates the Markdown guide
+/v1/ARGUS_V1_Design_Guide.docx
+# AI prompt hand-offs (process notes, not design data)
+/v1/GPT_Prompt_V1_CAD.md
+/v1/cad/Fable_Prompt_*.md
+# Blue Robotics vendor CAD: download from bluerobotics.com instead
+/v1/cad/vendor/
+# Rev B detailed assembly: native SolidWorks, 118 MB STEP, zips, 51 MB viewer
+/v1/cad/detailed/argusframev1/
+/v1/cad/detailed/*.SLDASM
+/v1/cad/detailed/ARGUS_V1_RevB_Detailed.step
+/v1/cad/detailed/*.zip
+/v1/cad/detailed/ARGUS_V1_RevB_Interactive.html
+# Rev E full model with stand-ins (frame-only STEP is kept)
+/v1/cad/revE_cage_sketch/ARGUS_V1_RevE_Cage_Sketch.step
+# Starter assembly: 100 MB STEP + native files built on vendor models
+/v1/cad/start_assembly/ARGUS_V1_Start.step
+/v1/cad/start_assembly/solidworks/
+
+# ---------- Deliverables: curated ----------
+/Deliverables/*
+!/Deliverables/ARGUS_V1_PDR_Propulsion_Section6.pdf
+!/Deliverables/ARGUS_3D_CAD/
+/Deliverables/ARGUS_3D_CAD/*
+!/Deliverables/ARGUS_3D_CAD/README.md
+!/Deliverables/ARGUS_3D_CAD/*.png
+!/Deliverables/ARGUS_3D_CAD/*.py
+!/Deliverables/ARGUS_3D_CAD/*.csv
+!/Deliverables/ARGUS_3D_CAD/parameters.json
+!/Deliverables/ARGUS_3D_CAD/geometry_validation.json
+!/Deliverables/ARGUS_3D_CAD/viewer_validation.json
+!/Deliverables/ARGUS_3D_CAD/file_manifest.json
+
+# ---------- Planning: propulsion kickoff package only ----------
+/Planning/*
+!/Planning/Propulsion_Kickoff_2026-09-11/
+/Planning/Propulsion_Kickoff_2026-09-11/*.docx
+/Planning/Propulsion_Kickoff_2026-09-11/*.html
+/Planning/Propulsion_Kickoff_2026-09-11/evidence/

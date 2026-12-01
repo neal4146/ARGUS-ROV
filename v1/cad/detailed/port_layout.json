@@ -1,0 +1,200 @@
+[
+  {
+    "enclosure": "4",
+    "port": 1,
+    "role": "Thruster_M1",
+    "cap_u_mm": -26.56947,
+    "cap_v_mm": -26.56947,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 2,
+    "role": "Thruster_M2",
+    "cap_u_mm": 26.56947,
+    "cap_v_mm": -26.56947,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 3,
+    "role": "Thruster_M3",
+    "cap_u_mm": 26.56947,
+    "cap_v_mm": 26.56947,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 4,
+    "role": "Thruster_M4",
+    "cap_u_mm": -26.56947,
+    "cap_v_mm": 26.56947,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 5,
+    "role": "Thruster_M5",
+    "cap_u_mm": -36.29457,
+    "cap_v_mm": -9.7251,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 6,
+    "role": "Thruster_M6",
+    "cap_u_mm": 36.29457,
+    "cap_v_mm": -9.7251,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 7,
+    "role": "Tether",
+    "cap_u_mm": 36.29457,
+    "cap_v_mm": 9.7251,
+    "requires_nut": false,
+    "geometry_source": "Manufacturer WLP-M10-4.5MM-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 8,
+    "role": "BatteryPower",
+    "cap_u_mm": 9.7251,
+    "cap_v_mm": 36.29457,
+    "requires_nut": false,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "4",
+    "port": 9,
+    "role": "Vent",
+    "cap_u_mm": -9.7251,
+    "cap_v_mm": 36.29457,
+    "requires_nut": false,
+    "geometry_source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 10,
+    "role": "SpareBlank",
+    "cap_u_mm": -36.29457,
+    "cap_v_mm": 9.7251,
+    "requires_nut": false,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 11,
+    "role": "SpareBlank",
+    "cap_u_mm": 0.0,
+    "cap_v_mm": -37.05,
+    "requires_nut": false,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 12,
+    "role": "SpareBlank",
+    "cap_u_mm": -9.7251,
+    "cap_v_mm": -16.84437,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 13,
+    "role": "SpareBlank",
+    "cap_u_mm": 9.7251,
+    "cap_v_mm": -16.84437,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 14,
+    "role": "SpareBlank",
+    "cap_u_mm": 9.7251,
+    "cap_v_mm": 16.84437,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 15,
+    "role": "SpareBlank",
+    "cap_u_mm": -9.7251,
+    "cap_v_mm": 16.84437,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 16,
+    "role": "SpareBlank",
+    "cap_u_mm": 19.4502,
+    "cap_v_mm": 0.0,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 17,
+    "role": "SpareBlank",
+    "cap_u_mm": -19.4502,
+    "cap_v_mm": 0.0,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "4",
+    "port": 18,
+    "role": "SpareBlank",
+    "cap_u_mm": 0.0,
+    "cap_v_mm": 0.0,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "3",
+    "port": 1,
+    "role": "BatteryPower",
+    "cap_u_mm": -12.72792,
+    "cap_v_mm": -12.72792,
+    "requires_nut": true,
+    "geometry_source": "Proposed 6.5 mm WetLink interface: vendor mounting datum and overall length; simplified body, bore and threads. Public source has open shells."
+  },
+  {
+    "enclosure": "3",
+    "port": 2,
+    "role": "Vent",
+    "cap_u_mm": 12.72792,
+    "cap_v_mm": -12.72792,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer VENT-M10-R1; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "3",
+    "port": 3,
+    "role": "SpareBlank",
+    "cap_u_mm": 12.72792,
+    "cap_v_mm": 12.72792,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  },
+  {
+    "enclosure": "3",
+    "port": 4,
+    "role": "SpareBlank",
+    "cap_u_mm": -12.72792,
+    "cap_v_mm": 12.72792,
+    "requires_nut": true,
+    "geometry_source": "Manufacturer WL-M10-BLANK-PUBLIC; external mounting thread represented at root diameter"
+  }
+]

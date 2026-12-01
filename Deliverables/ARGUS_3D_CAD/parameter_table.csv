@@ -1,0 +1,77 @@
+﻿Parameter,Value,Units,Tag,Drives
+thruster_count,6,count,ASSUMED: proposed planning baseline,thruster count
+thruster_x_mm,200,mm,ASSUMED: proposed planning baseline,thruster x
+thruster_y_mm,160,mm,ASSUMED: proposed planning baseline,thruster y
+vertical_y_mm,110,mm,ASSUMED: proposed planning baseline,vertical y
+vector_angle_deg,45,degrees,ASSUMED: proposed planning baseline,vector angle
+frame_length_mm,460,mm,ASSUMED: proposed planning baseline,frame length
+frame_width_mm,340,mm,ASSUMED: proposed planning baseline,frame width
+frame_height_mm,260,mm,ASSUMED: proposed planning baseline,frame height
+plate_thickness_mm,6.35,mm,ASSUMED: proposed planning baseline,plate thickness
+plate_corner_radius_mm,8,mm,ASSUMED: review CAD choice,plate corner radius
+flow_opening_diameter_mm,120,mm,ASSUMED: review CAD choice,flow opening diameter
+ear_width_x_mm,180,mm,ASSUMED: review CAD choice,ear width x
+ear_depth_y_mm,50,mm,ASSUMED: review CAD choice,ear depth y
+ear_center_y_mm,185,mm,ASSUMED: review CAD choice,ear center y
+side_panel_inner_x_mm,80,mm,ASSUMED: review CAD choice,side panel inner x
+side_window_inner_x_mm,115,mm,ASSUMED: review CAD choice,side window inner x
+side_window_height_mm,150,mm,ASSUMED: review CAD choice,side window height
+plate_lightening_length_mm,90,mm,ASSUMED: review CAD choice,plate lightening length
+plate_lightening_width_mm,40,mm,ASSUMED: review CAD choice,plate lightening width
+plate_lightening_center_x_mm,142,mm,ASSUMED: review CAD choice,plate lightening center x
+plate_lightening_center_y_mm,92,mm,ASSUMED: review CAD choice,plate lightening center y
+tube_od_mm,110,mm,ASSUMED: review CAD choice,tube od
+tube_id_mm,101.6,mm,ASSUMED: review CAD choice,tube id
+tube_length_mm,300,mm,ASSUMED: review CAD choice,tube length
+endcap_thickness_mm,12,mm,ASSUMED: review CAD choice,endcap thickness
+clamp_x_mm,100,mm,ASSUMED: review CAD choice,clamp x
+clamp_width_mm,12,mm,ASSUMED: review CAD choice,clamp width
+clamp_outer_radius_mm,62,mm,ASSUMED: review CAD choice,clamp outer radius
+clamp_radial_clearance_mm,0.2,mm,ASSUMED: review CAD choice,clamp radial clearance
+clamp_pedestal_length_mm,36,mm,ASSUMED: review CAD choice,clamp pedestal length
+clamp_pedestal_width_mm,70,mm,ASSUMED: review CAD choice,clamp pedestal width
+clamp_pedestal_top_z_mm,-56,mm,ASSUMED: review CAD choice,clamp pedestal top z
+horizontal_mount_length_mm,40,mm,ASSUMED: review CAD choice,horizontal mount length
+horizontal_mount_width_mm,36,mm,ASSUMED: review CAD choice,horizontal mount width
+horizontal_post_width_mm,20,mm,ASSUMED: review CAD choice,horizontal post width
+mount_post_clearance_mm,0.5,mm,ASSUMED: review CAD choice,mount post clearance
+mount_floor_pad_width_mm,36,mm,ASSUMED: review CAD choice,mount floor pad width
+vertical_mount_width_mm,40,mm,ASSUMED: review CAD choice,vertical mount width
+vertical_rail_center_y_mm,190,mm,ASSUMED: review CAD choice,vertical rail center y
+vertical_rail_width_x_mm,32,mm,ASSUMED: review CAD choice,vertical rail width x
+vertical_rail_thickness_y_mm,12,mm,ASSUMED: review CAD choice,vertical rail thickness y
+vertical_bridge_thickness_z_mm,12,mm,ASSUMED: review CAD choice,vertical bridge thickness z
+foam_length_mm,160,mm,ASSUMED: review CAD choice,foam length
+foam_width_mm,80,mm,ASSUMED: review CAD choice,foam width
+foam_height_mm,35,mm,ASSUMED: review CAD choice,foam height
+foam_x_mm,95,mm,ASSUMED: review CAD choice,foam x
+ballast_length_mm,150,mm,ASSUMED: review CAD choice,ballast length
+ballast_width_mm,40,mm,ASSUMED: review CAD choice,ballast width
+ballast_height_mm,12,mm,ASSUMED: review CAD choice,ballast height
+battery_diameter_mm,74.2,mm,ASSUMED: review CAD choice,battery diameter
+battery_length_mm,146,mm,ASSUMED: review CAD choice,battery length
+battery_x_mm,-60,mm,ASSUMED: review CAD choice,battery x
+battery_z_mm,-10,mm,ASSUMED: review CAD choice,battery z
+electronics_tray_length_mm,110,mm,ASSUMED: review CAD choice,electronics tray length
+electronics_tray_width_mm,64,mm,ASSUMED: review CAD choice,electronics tray width
+electronics_tray_thickness_mm,3,mm,ASSUMED: review CAD choice,electronics tray thickness
+electronics_tray_x_mm,75,mm,ASSUMED: review CAD choice,electronics tray x
+electronics_tray_z_mm,-22,mm,ASSUMED: review CAD choice,electronics tray z
+controller_length_mm,85,mm,ASSUMED: review CAD choice,controller length
+controller_width_mm,56,mm,ASSUMED: review CAD choice,controller width
+controller_height_mm,20,mm,ASSUMED: review CAD choice,controller height
+controller_x_mm,75,mm,ASSUMED: review CAD choice,controller x
+esc_length_mm,40,mm,ASSUMED: review CAD choice,esc length
+esc_width_mm,22,mm,ASSUMED: review CAD choice,esc width
+esc_height_mm,7,mm,ASSUMED: review CAD choice,esc height
+esc_first_x_mm,-101,mm,ASSUMED: review CAD choice,esc first x
+esc_pitch_x_mm,46,mm,ASSUMED: review CAD choice,esc pitch x
+esc_y_mm,12,mm,ASSUMED: review CAD choice,esc y
+esc_z_mm,36,mm,ASSUMED: review CAD choice,esc z
+camera_cube_mm,24,mm,ASSUMED: review CAD choice,camera cube
+camera_x_mm,133,mm,ASSUMED: review CAD choice,camera x
+mesh_tolerance_mm,0.4,mm,ASSUMED: review CAD choice,mesh tolerance
+mesh_angular_tolerance_rad,0.3,radians,ASSUMED: review CAD choice,mesh angular tolerance
+source_shaft_reference_x_mm,-10.691029,mm,DERIVED FROM MANUFACTURER CAD,Axial envelope midpoint on source shaft
+source_foot_x_mm,5.2517766,mm,DERIVED FROM MANUFACTURER CAD,Mount foot axial centre
+source_foot_z_mm,-49,mm,DERIVED FROM MANUFACTURER CAD,Mount foot contact plane

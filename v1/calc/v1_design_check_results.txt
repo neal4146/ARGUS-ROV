@@ -1,0 +1,78 @@
+ARGUS V1 design check  (units: mm, kg, L, N)
+
+THRUSTERS  foot centre = centre of the M6 hole on the mounting face
+                ICD   foot X  foot Y  foot Z    axis X  axis Z  nose dir
+FP  front-port  M1     160.0   132.7  -105.0     194.6  -139.6  (+0.707, +0.000, +0.707)
+FS  front-stbd  M2     160.0   132.7   105.0     194.6   139.6  (+0.707, +0.000, -0.707)
+RP  rear-port   M3    -160.0   132.7  -105.0    -194.6  -139.6  (+0.707, +0.000, -0.707)
+RS  rear-stbd   M4    -160.0   132.7   105.0    -194.6   139.6  (+0.707, +0.000, +0.707)
+VP  vert-port   M5       0.0   150.0  -130.0       0.0  -179.0  (+0.000, -1.000, +0.000)
+VS  vert-stbd   M6       0.0   150.0   130.0       0.0   179.0  (+0.000, -1.000, +0.000)
+
+Yaw arm of each horizontal thruster: 236.4 mm
+
+ENVELOPE (thrusters included, handle excluded)
+  X -257 .. 262  -> length 519
+  Z -227 .. 227  -> width  455
+  Y 0 .. 295 to top of foam; 305 to top of handle
+
+CLEARANCE CHECKS
+     77.0  RP  rear-port: closest |Z| behind the rear end caps   (need > 57.15 so the main tube cap + tray slide straight out)
+     77.0  RS  rear-stbd: closest |Z| behind the rear end caps   (need > 57.15 so the main tube cap + tray slide straight out)
+      8.0  FP  front-port: closest distance to side panel   (need > 0)
+      8.0  FS  front-stbd: closest distance to side panel   (need > 0)
+      7.8  RP  rear-port: closest distance to side panel   (need > 0)
+      7.8  RS  rear-stbd: closest distance to side panel   (need > 0)
+     79.2  Vertical duct (|X|<=48.3) to nearest horizontal-thruster point, in X   (need > 0)
+      0.7  Vertical duct to plate edge / panel face   (need > 0 (flush mount))
+     77.8  Corner-panel inner face |Z| at the tube end-cap X   (need > 57.15)
+     15.5  Bulkhead web between tube holes   (need >= 12)
+      7.2  Bulkhead material above main hole   (need >= 6)
+      8.3  Bulkhead material below battery hole   (need >= 6)
+     15.8  Tube end caps inside plate outline (front/rear)   (need >= 10)
+     39.3  Nearest thruster to camera axis, degrees off-axis   (need > ~32 (half of ~64 deg in-water HFOV))
+
+MASS AND BUOYANCY BUDGET
+  item                                           mass    vol      Y
+  HDPE Bottom plate                              1.00   1.05      6
+  HDPE Top plate                                 1.00   1.05    259
+  HDPE Side panels (2)                           1.20   1.25    133
+  HDPE Corner panels (4)                         0.58   0.61    133
+  HDPE Bulkheads (2)                             0.94   0.99    125
+  HDPE Skids (2)                                 0.10   0.10     -6
+  Main enclosure 4in x 300 + electronics         1.99   3.58    187
+  Battery enclosure 3in x 300 + 18Ah pack        2.07   2.10     67
+  4 x T200 horizontal (1 m cable)                1.71   0.75    133
+  2 x T200 vertical (1 m cable)                  0.85   0.38    139
+  316 SS fasteners                               0.35   0.04    133
+  Handle (formed 316 rod)                        0.16   0.02    288
+  Bar30, strain relief, cable ties               0.20   0.08    170
+  Foam R-3312 (2 blocks)                         0.31   1.63    280
+  Lead ballast (2 bars, in slots)                0.73   0.06     24
+  TOTAL                                         13.20  13.69
+
+  Dry mass                13.20 kg
+  Displaced volume        13.69 L  -> buoyancy 13.65 kg
+  Net buoyancy            +0.45 kg = +4.4 N = 3.3 % of displaced weight
+  Lead ballast needed      0.73 kg at Y=24
+  CG height               129.2 mm
+  CB height               152.9 mm
+  CB above CG (BG)         23.7 mm   restoring 3.06 N m per rad   (guide target 15-30 mm)
+  Horizontal thrust line  132.7 mm  (+3.5 from CG)
+
+PITCH AT CRUISE   steady speed, thrust = drag; + = nose up
+  Front silhouette        0.098 m2, centroid (drag centre) Y = 146.0 mm
+  Drag centre above thrust line +13.3 mm  (foam and handle on top are the cause)
+  commissioning limit    surge  46.0 N  -> +11.5 deg
+  full throttle          surge 133.5 N  -> +35.3 deg
+  Tether drag adds       +1.0 deg per N of pull at the rear cap
+  Fix: thrust line at Y = 146.0 (+13.3 mm on the corner panels) -> +0.0 deg; camera clearance 38.0 deg (now 39.3), duct top Y 194 < panel top 253
+
+CONTROL AUTHORITY   full throttle @14.8 V | commissioning limit 1300-1700 us
+  Surge fwd (N)                    133.5  |    46.0
+  Surge rev (N)                    103.7  |    36.6
+  Sway (N)                         103.7  |    36.6
+  Yaw (N m)                         34.7  |    12.2
+  Heave down (N)                    94.4  |    32.6
+  Heave up (N, plus buoyancy)       73.3  |    25.9
+  Roll (N m)                        13.1  |     4.6

@@ -1,0 +1,106 @@
+{
+  "README.md": {
+    "bytes": 11293,
+    "sha256": "107f48327c23e970151ba007f90118cd84e805aa57dea765fab0cdf418d63aba"
+  },
+  "build_cad.py": {
+    "bytes": 19542,
+    "sha256": "f76d7381dd2a98a858716d412d63241ea884bca2d869c6478b627212c34b37fc"
+  },
+  "verify_export.py": {
+    "bytes": 1702,
+    "sha256": "a9b1811960acbe8969f836a4fa0923bc3d4a0d5f26732bf920aa0bc4606676d0"
+  },
+  "check_preview.py": {
+    "bytes": 2941,
+    "sha256": "30bd4ae35d43909cc8c50a47252b06eda65308ca3ee1b133a3bd5db3ab17ecac"
+  },
+  "package_cad.py": {
+    "bytes": 3262,
+    "sha256": "dcea68a22c9865134b7a2ae751410f230d6f47620a36e7134319b7d9ed0ebeec"
+  },
+  "viewer_template.html": {
+    "bytes": 13458,
+    "sha256": "5bb425383b262d3afe6f20a7d9b28101cfdba546d490a6c1cc011a1bf532429d"
+  },
+  "parameters.json": {
+    "bytes": 2109,
+    "sha256": "0d6297350bc415e94f3a36ea3cc556aa9696daa179f8edb9916df5d683d62a20"
+  },
+  "parameter_table.csv": {
+    "bytes": 5537,
+    "sha256": "07ea805ef09f5177953b4b27c780075bb6505ff1e3d1f5876196ec40509b4409"
+  },
+  "components.csv": {
+    "bytes": 10656,
+    "sha256": "65bd28ad7073542ec20458f5122241b371a3f26deb6c1432bc709649e132dd2e"
+  },
+  "thruster_coordinates.csv": {
+    "bytes": 447,
+    "sha256": "3c6ccf394ecff4ed1a8ec2d17b22d40460a87b11286fba364558299ce2d0c0be"
+  },
+  "geometry_validation.json": {
+    "bytes": 63687,
+    "sha256": "0174ef8d9589fd712cc15845e711b58241b7be0ae05f4b91707d0f32a306766f"
+  },
+  "viewer_validation.json": {
+    "bytes": 407,
+    "sha256": "ce0be505e435700fe47e9040ada4ec606f4e541a2e7759b05366b477dfc2d777"
+  },
+  "ARGUS_6Thruster_Assembly.step": {
+    "bytes": 12118136,
+    "sha256": "ca811bb0a033e0c8d4b474f044587a4a7e24a2e139c02c536108b32e033393fa"
+  },
+  "ARGUS_6Thruster_Interactive.html": {
+    "bytes": 7546273,
+    "sha256": "0e395af29a608d798cf960b7eb98dd6c04ae74f3f36c36e43d19d58cd5f24900"
+  },
+  "ARGUS_6Thruster_Preview.png": {
+    "bytes": 570450,
+    "sha256": "3433b5080e270896763ca4e5cf2063ded1ff5b28eaaf05adcd5af4399aa63848"
+  },
+  "ARGUS_6Thruster_Interior.png": {
+    "bytes": 657509,
+    "sha256": "92767caae3278e75842e37062e5cefce1cebcbc3ff154c8b7c53d4643c54c2c5"
+  },
+  "ARGUS_6Thruster_Top.png": {
+    "bytes": 481905,
+    "sha256": "7abbf15e5c908b524bbad68b55415cfff46eb0d983736a2e64884ff20747f80f"
+  },
+  "ARGUS_6Thruster_Model.png": {
+    "bytes": 291357,
+    "sha256": "938a8d8516e2cab85120cad30fadb464eb5da9173e3c6d3cf1604fadcec0a803"
+  },
+  "vendor/T200/T200.STEP": {
+    "bytes": 13928242,
+    "sha256": "f13582b63179681f30f0370369cb059c4c13b6fd283c51273bd4e75ef66eb460"
+  },
+  "vendor/three.min.js": {
+    "bytes": 669884,
+    "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+  },
+  "vendor/THREE_LICENSE.txt": {
+    "bytes": 1081,
+    "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+  },
+  "4Thruster_Fallback/ARGUS_4Thruster_Assembly.step": {
+    "bytes": 12021869,
+    "sha256": "67f1cf62ddf707e5aebf27caf4cb53b85b318c65187732a93a36aa325c71c683"
+  },
+  "4Thruster_Fallback/ARGUS_4Thruster_Interactive.html": {
+    "bytes": 7520541,
+    "sha256": "e54bfec851e40f9ce55cbdb5b407ddc37e96344d255a18fcae1bd2e5397af09e"
+  },
+  "4Thruster_Fallback/components.csv": {
+    "bytes": 7514,
+    "sha256": "496d591d397214a9e7ef612122008f28e3c156995680ee415a91460b40275a1a"
+  },
+  "4Thruster_Fallback/thruster_coordinates.csv": {
+    "bytes": 259,
+    "sha256": "37f6585630bf66ca125a1fd993bd8a89c7f96950118d00b69cd88a3784fdbb34"
+  },
+  "4Thruster_Fallback/geometry_validation.json": {
+    "bytes": 43798,
+    "sha256": "45066830cf46fd25d160e16b5db593c36bfe9b1646afb9b3b5709e444e1e183d"
+  }
+}

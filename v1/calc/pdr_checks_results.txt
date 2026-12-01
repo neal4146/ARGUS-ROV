@@ -1,0 +1,60 @@
+ARGUS V1 - PDR checks   (baseline: Rev B, v1_design_check.py)
+
+STABILITY BASELINE
+  Dry mass                                          13.20 kg    
+  BG (CB above CG)                                   23.7 mm    target 15-30
+  Restoring stiffness W*BG                           3.07 N m/rad
+  Tilt per 1 mm of CG offset in X or Z                2.4 deg   level +/-3 deg needs CG within ~1.2 mm of CB
+
+TRIM ADJUSTMENT RANGE  (sliding lead in the bottom-plate slots)
+  Ballast moment at full slide                       0.36 N m   
+  Pitch it can correct                             +/-6.7 deg   
+
+LOOSE ITEMS  (what tilts the vehicle if it is not positively located)
+  Main enclosure net lift                            1.58 kg    
+  Main tube free travel fwd / aft (end cap to bulkhead)  58 / 61 mm    only neoprene friction holds it
+    main tube slides 5 mm -> pitch                    1.4 deg   
+    main tube slides 10 mm -> pitch                   2.9 deg   
+    main tube slides 61 mm -> pitch                  17.1 deg   
+  Battery enclosure net lift                         0.02 kg    almost neutral, so tube slip barely matters
+  Battery pack free travel inside 3" tube           +/-58 mm    262 mm free vs 146 mm pack
+    pack slides 10 mm -> pitch                        2.1 deg   
+    pack slides 25 mm -> pitch                        5.3 deg   
+    pack slides 58 mm -> pitch                       12.0 deg   
+  Electronics CG 20 mm off the tube centre            3.6 deg   if half the 1.99 kg sits 20 mm off-centre
+
+PITCH AT CRUISE  (drag centre above thrust line -> nose up)
+    0.30 m/s: drag  4.4 N -> pitch                    1.1 deg   
+    0.50 m/s: drag 12.2 N -> pitch                    3.0 deg   
+    0.75 m/s: drag 27.5 N -> pitch                    6.8 deg   
+    1.00 m/s: drag 48.9 N -> pitch                   12.0 deg   
+    commissioning limit: 46 N -> speed 0.97 m/s, pitch     11.3 deg   
+    full throttle: 134 N -> speed 1.65 m/s, pitch     30.1 deg   
+    speed at commissioning limit if Cd = 0.8         1.08 m/s   requirement >= 0.3
+    speed at commissioning limit if Cd = 1.2         0.89 m/s   requirement >= 0.3
+
+FLOAT TEST PREDICTIONS  (test article with matched dummies)
+  Net buoyancy (design)                             +0.45 kg    pass band +0.28 to +0.70 (2-5 %)
+  If R-3312 is swapped for pink/blue XPS: same lift needs     1.36 L     vs 1.63 L (or keep the size, add 0.26 kg)
+  Inclining test: 200 g steel hung at side panel (Z=130)      4.1 deg   roll; BG = w*d/(W*tan(angle))
+  Inclining test: 500 g steel hung at side panel (Z=130)     10.3 deg   roll; BG = w*d/(W*tan(angle))
+  Tie-down line correction: a line of tension T at depth h below CB adds T*h to the
+  stiffness. With T = net buoyancy (4.4 N) at the skid (h ~ 166 mm) that is +24 %. Trim to within +/-50 g of neutral first.
+
+DUMMY TARGETS  (weigh each one hanging under a luggage scale in a bucket)
+  Main 4" enclosure dummy, in-water weight          -1.58 kg    (negative = floats; 4" Sch 40 PVC is the same 114.3 mm OD)
+  Battery 3" enclosure dummy, in-water weight       -0.02 kg    (3" Sch 40 PVC is the same 88.9 mm OD)
+  Each T200 dummy, in-water weight                 +0.239 kg    = 0.274 kg of steel in air if pure steel
+  Foam (both blocks), in-water weight               -1.31 kg    
+
+FRAME STRENGTH  (rough hand checks; coupon and proof tests confirm)
+  Handle design load (3 x weight)                     388 N     ~40 kg on a luggage scale
+  Per top-plate edge screw (18 screws)                 22 N     #8 in HDPE edge, expect several hundred N pull-out
+  Top-plate bending under a handle foot (pessimistic)      6.3 MPa   HDPE yield ~22 -> margin 3.5x
+  #8 x 1-1/4" thread engagement in the mating edge     19.1 mm    pilot is 30 deep; screw only reaches this far
+  Thruster thrust per mount (full throttle)            47 N     4 x M3 + 1 x M6 -> negligible
+
+POWER  (from Planning/.../Electrical_Budget_v1.md, 14.8 V)
+  6 thrusters at the 1300-1700 us limit + 15 W aux       26 A     cap 40 A
+  Endurance, 18 Ah pack, 20 % reserve, at 19 A avg       45 min   requirement 45
+  Unrestricted 6-thruster peak                        134 A     battery is 60 A continuous -> limits are mandatory
